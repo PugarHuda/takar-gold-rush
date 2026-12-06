@@ -1,0 +1,2287 @@
+{
+  "title": "Gold Rush dossier: Mount Leyshon",
+  "method": "Telegraph miners asked directly by id; structured rows from goldrush-qld-history's registered endpoint, tied to the paid answer; checks by Takar (lib/dossier.mjs). Figures are never merged or estimated.",
+  "generated_at": "2026-11-21T16:14:19.801Z",
+  "network": "Ethereum Sepolia testnet (test USDC)",
+  "dossier": {
+    "mine": "Mount Leyshon",
+    "identity": {
+      "history_site_no": 38940,
+      "survey_site_no": 38940,
+      "same_site": true,
+      "name": "Mount Leyshon",
+      "location": "23.8KM SOUTH OF CHARTERS TOWERS",
+      "status": "ABANDONED MINE",
+      "nearby_workings": 30,
+      "size_band": "50 - 150 TONNES"
+    },
+    "production": {
+      "gold": [
+        {
+          "t": 107.670417,
+          "amount": 107670.417,
+          "unit": "kg",
+          "from": 1986,
+          "to": 2002,
+          "entity": "Mount Leyshon",
+          "scope": "site_total",
+          "source": "MINOCC-2017:Total_Ores_Prod:38940",
+          "source_title": "Queensland Mineral Occurrence Data, MINOCC 2017 (Queensland Mineral Occurrence Data, ds000004; digital data version April 2017)",
+          "source_url": "https://geoscience.data.qld.gov.au/dataset/ds000004",
+          "record": "SITE_NO 38940",
+          "quote": "Total_Ores_Prod: 107670.417 KG Au 68900 KG Ag (Ore Amount 73133075 tonnes)"
+        },
+        {
+          "t": 24.793,
+          "amount": 24793,
+          "unit": "kg",
+          "from": 1986,
+          "to": 1991,
+          "entity": "Mount Leyshon",
+          "scope": "period",
+          "source": "MINOCC-2017:Production:38940:1",
+          "source_title": "Queensland Mineral Occurrence Data, MINOCC 2017 (Queensland Mineral Occurrence Data, ds000004; digital data version April 2017)",
+          "source_url": "https://geoscience.data.qld.gov.au/dataset/ds000004",
+          "record": "SITE_NO 38940, row 1",
+          "quote": "Production: 19300 KG SILVER METAL 24793 KG GOLD FINE (Ore Amount 15400000 T; Ore Type HARD ROCK ORE (OR REEF))"
+        },
+        {
+          "t": 6.115223,
+          "amount": 6115.223,
+          "unit": "kg",
+          "from": 1991,
+          "to": 1991,
+          "entity": "Mount Leyshon",
+          "scope": "period",
+          "source": "MINOCC-2017:Production:38940:2",
+          "source_title": "Queensland Mineral Occurrence Data, MINOCC 2017 (Queensland Mineral Occurrence Data, ds000004; digital data version April 2017)",
+          "source_url": "https://geoscience.data.qld.gov.au/dataset/ds000004",
+          "record": "SITE_NO 38940, row 2",
+          "quote": "Production: 6115.223 KG GOLD FINE 5100 KG SILVER METAL (Ore Amount 4032000 T; Ore Type HARD ROCK ORE (OR REEF))"
+        },
+        {
+          "t": 6.719118000000001,
+          "amount": 6719.118,
+          "unit": "kg",
+          "from": 1992,
+          "to": 1992,
+          "entity": "Mount Leyshon",
+          "scope": "period",
+          "source": "MINOCC-2017:Production:38940:3",
+          "source_title": "Queensland Mineral Occurrence Data, MINOCC 2017 (Queensland Mineral Occurrence Data, ds000004; digital data version April 2017)",
+          "source_url": "https://geoscience.data.qld.gov.au/dataset/ds000004",
+          "record": "SITE_NO 38940, row 3",
+          "quote": "Production: 6719.118 KG GOLD FINE 5600 KG SILVER METAL (Ore Amount 4626000 T; Ore Type HARD ROCK ORE (OR REEF))"
+        },
+        {
+          "t": 6.823469,
+          "amount": 6823.469,
+          "unit": "kg",
+          "from": 1993,
+          "to": 1993,
+          "entity": "Mount Leyshon",
+          "scope": "period",
+          "source": "MINOCC-2017:Production:38940:4",
+          "source_title": "Queensland Mineral Occurrence Data, MINOCC 2017 (Queensland Mineral Occurrence Data, ds000004; digital data version April 2017)",
+          "source_url": "https://geoscience.data.qld.gov.au/dataset/ds000004",
+          "record": "SITE_NO 38940, row 4",
+          "quote": "Production: 6823.469 KG GOLD FINE 5900 KG SILVER METAL (Ore Amount 4683000 T; Ore Type HARD ROCK ORE (OR REEF))"
+        },
+        {
+          "t": 7.26327,
+          "amount": 7263.27,
+          "unit": "kg",
+          "from": 1994,
+          "to": 1994,
+          "entity": "Mount Leyshon",
+          "scope": "period",
+          "source": "MINOCC-2017:Production:38940:5",
+          "source_title": "Queensland Mineral Occurrence Data, MINOCC 2017 (Queensland Mineral Occurrence Data, ds000004; digital data version April 2017)",
+          "source_url": "https://geoscience.data.qld.gov.au/dataset/ds000004",
+          "record": "SITE_NO 38940, row 5",
+          "quote": "Production: 7263.27 KG GOLD FINE 6800 KG SILVER METAL (Ore Amount 5644000 T; Ore Type HARD ROCK ORE (OR REEF))"
+        },
+        {
+          "t": 7.376169,
+          "amount": 7376.169,
+          "unit": "kg",
+          "from": 1995,
+          "to": 1995,
+          "entity": "Mount Leyshon",
+          "scope": "period",
+          "source": "MINOCC-2017:Production:38940:6",
+          "source_title": "Queensland Mineral Occurrence Data, MINOCC 2017 (Queensland Mineral Occurrence Data, ds000004; digital data version April 2017)",
+          "source_url": "https://geoscience.data.qld.gov.au/dataset/ds000004",
+          "record": "SITE_NO 38940, row 6",
+          "quote": "Production: 7376.169 KG GOLD FINE 6900 KG SILVER METAL (Ore Amount 5915000 T; Ore Type HARD ROCK ORE (OR REEF))"
+        },
+        {
+          "t": 5.9716819999999995,
+          "amount": 5971.682,
+          "unit": "kg",
+          "from": 1996,
+          "to": 1996,
+          "entity": "Mount Leyshon",
+          "scope": "period",
+          "source": "MINOCC-2017:Production:38940:7",
+          "source_title": "Queensland Mineral Occurrence Data, MINOCC 2017 (Queensland Mineral Occurrence Data, ds000004; digital data version April 2017)",
+          "source_url": "https://geoscience.data.qld.gov.au/dataset/ds000004",
+          "record": "SITE_NO 38940, row 7",
+          "quote": "Production: 5971.682 KG GOLD FINE 5600 KG SILVER METAL (Ore Amount 5070000 T; Ore Type HARD ROCK ORE (OR REEF))"
+        },
+        {
+          "t": 7.043771,
+          "amount": 7043.771,
+          "unit": "kg",
+          "from": 1997,
+          "to": 1997,
+          "entity": "Mount Leyshon",
+          "scope": "period",
+          "source": "MINOCC-2017:Production:38940:8",
+          "source_title": "Queensland Mineral Occurrence Data, MINOCC 2017 (Queensland Mineral Occurrence Data, ds000004; digital data version April 2017)",
+          "source_url": "https://geoscience.data.qld.gov.au/dataset/ds000004",
+          "record": "SITE_NO 38940, row 8",
+          "quote": "Production: 7043.771 KG GOLD FINE 6600 KG SILVER METAL (Ore Amount 5492000 T; Ore Type HARD ROCK ORE (OR REEF))"
+        },
+        {
+          "t": 7.620235,
+          "amount": 7620.235,
+          "unit": "kg",
+          "from": 1998,
+          "to": 1998,
+          "entity": "Mount Leyshon",
+          "scope": "period",
+          "source": "MINOCC-2017:Production:38940:9",
+          "source_title": "Queensland Mineral Occurrence Data, MINOCC 2017 (Queensland Mineral Occurrence Data, ds000004; digital data version April 2017)",
+          "source_url": "https://geoscience.data.qld.gov.au/dataset/ds000004",
+          "record": "SITE_NO 38940, row 9",
+          "quote": "Production: 7620.235 KG GOLD FINE 7100 KG SILVER METAL (Ore Amount 5475000 T; Ore Type HARD ROCK ORE (OR REEF))"
+        },
+        {
+          "t": 9.7842,
+          "amount": 9784.2,
+          "unit": "kg",
+          "from": 1998,
+          "to": 1999,
+          "entity": "Mount Leyshon",
+          "scope": "period",
+          "source": "MINOCC-2017:Production:38940:10",
+          "source_title": "Queensland Mineral Occurrence Data, MINOCC 2017 (Queensland Mineral Occurrence Data, ds000004; digital data version April 2017)",
+          "source_url": "https://geoscience.data.qld.gov.au/dataset/ds000004",
+          "record": "SITE_NO 38940, row 10",
+          "quote": "Production: 9784.2 KG GOLD BULLION 2 G/T (Ore Amount 5421000 T; Ore Type HARD ROCK ORE (OR REEF))"
+        },
+        {
+          "t": 8.80174,
+          "amount": 8801.74,
+          "unit": "kg",
+          "from": 1999,
+          "to": 2000,
+          "entity": "Mount Leyshon",
+          "scope": "period",
+          "source": "MINOCC-2017:Production:38940:11",
+          "source_title": "Queensland Mineral Occurrence Data, MINOCC 2017 (Queensland Mineral Occurrence Data, ds000004; digital data version April 2017)",
+          "source_url": "https://geoscience.data.qld.gov.au/dataset/ds000004",
+          "record": "SITE_NO 38940, row 11",
+          "quote": "Production: 8801.74 KG GOLD BULLION (Ore Amount 5705600 T; Ore Type HARD ROCK ORE (OR REEF))"
+        },
+        {
+          "t": 7.27078,
+          "amount": 7270.78,
+          "unit": "kg",
+          "from": 2000,
+          "to": 2001,
+          "entity": "Mount Leyshon",
+          "scope": "period",
+          "source": "MINOCC-2017:Production:38940:12",
+          "source_title": "Queensland Mineral Occurrence Data, MINOCC 2017 (Queensland Mineral Occurrence Data, ds000004; digital data version April 2017)",
+          "source_url": "https://geoscience.data.qld.gov.au/dataset/ds000004",
+          "record": "SITE_NO 38940, row 12",
+          "quote": "Production: 7270.78 KG GOLD BULLION (Ore Amount 5669475 T; Ore Type HARD ROCK ORE (OR REEF))"
+        },
+        {
+          "t": 2.0877600000000003,
+          "amount": 2087.76,
+          "unit": "kg",
+          "from": 2001,
+          "to": 2002,
+          "entity": "Mount Leyshon",
+          "scope": "period",
+          "source": "MINOCC-2017:Production:38940:13",
+          "source_title": "Queensland Mineral Occurrence Data, MINOCC 2017 (Queensland Mineral Occurrence Data, ds000004; digital data version April 2017)",
+          "source_url": "https://geoscience.data.qld.gov.au/dataset/ds000004",
+          "record": "SITE_NO 38940, row 13",
+          "quote": "Production: 2087.76 KG GOLD BULLION (Ore Amount T; Ore Type HARD ROCK ORE (OR REEF))"
+        }
+      ],
+      "sums": [
+        {
+          "register": "MINOCC-2017",
+          "rows": 13,
+          "sum_t": 107.7,
+          "site_total_t": 107.7,
+          "consistent": true,
+          "to": 2002
+        }
+      ],
+      "pairs": [],
+      "cumulative": [],
+      "band": {
+        "band": "large, 50-150 t",
+        "range_t": [
+          50,
+          150
+        ],
+        "total_t": 107.7,
+        "consistent": true
+      },
+      "band_source": "OathCast (live MINOCC)"
+    },
+    "closures": [
+      {
+        "year": 2002,
+        "sources": [
+          {
+            "source": "MINOCC-2017:MineHist:38940:2",
+            "title": "Queensland Mineral Occurrence Data, MINOCC 2017 (Queensland Mineral Occurrence Data, ds000004; digital data version April 2017)",
+            "url": "https://geoscience.data.qld.gov.au/dataset/ds000004",
+            "quote": "MineHist #2: Start Year 1986, End Year 2002, Large low grade potential discovered in 1980s. Normandy Mt Leyshon Limited commenced mining in 1986 open cutting the site of the historical mine workings. Mining concluded in June 2001 with stockpile milling continuing until Feb 2002.",
+            "entity": "Mount Leyshon"
+          }
+        ],
+        "reasons": [],
+        "status": "single source",
+        "reason": "no source states a reason"
+      }
+    ],
+    "years_worked": [
+      {
+        "periods": [
+          {
+            "seq": 1,
+            "start_year": 1872,
+            "end_year": 1916,
+            "comment": "Mosman, Clarke and Fraser discovery gold at Mount Leyshon in 1871. Mining commenced soon after with lode and alluvial operations completing by 1912.",
+            "mine_life_flag": null
+          },
+          {
+            "seq": 2,
+            "start_year": 1986,
+            "end_year": 2002,
+            "comment": "Large low grade potential discovered in 1980s. Normandy Mt Leyshon Limited commenced mining in 1986 open cutting the site of the historical mine workings. Mining concluded in June 2001 with stockpile milling continuing until Feb 2002.",
+            "mine_life_flag": null
+          }
+        ],
+        "entity": "Mount Leyshon",
+        "source_ref": "MINOCC-2017:MineHist:38940",
+        "source_table": "MineHist",
+        "record_id": "SITE_NO 38940",
+        "source_title": "Queensland Mineral Occurrence Data, MINOCC 2017 (Queensland Mineral Occurrence Data, ds000004; digital data version April 2017)",
+        "source_url": "https://geoscience.data.qld.gov.au/dataset/ds000004",
+        "quote": "MineHist: #1: 1872-1916 Mosman, Clarke and Fraser discovery gold at Mount Leyshon in 1871. Mining commenced soon after with lode and alluvial operations completing by 1912. | #2: 1986-2002 Large low grade potential discovered in 1980s. Normandy Mt Leyshon Limited commenced mining in 1986 open cutting the site of the historical mine workings. Mining concluded in June 2001 with stockpile milling continuing until Feb 2002."
+      }
+    ],
+    "ownership": [
+      {
+        "owner": "Leyshon Resources Limited",
+        "role": "principal holder of mining lease 10144 (MINOCC Tenure table, as at the 2017 release; no dates recorded)",
+        "from": null,
+        "to": null,
+        "entity": "Mount Leyshon",
+        "source": "MINOCC-2017:Tenure:38940",
+        "quote": "Tenure: Principal Holder Name LEYSHON RESOURCES LIMITED; MINING LEASE 10144"
+      },
+      {
+        "owner": "Mount Isa Mines Ltd",
+        "role": "exploration tenure EPM 152 (MINOCC Explorer table)",
+        "from": 1960,
+        "to": 1961,
+        "entity": "Mount Leyshon",
+        "source": "MINOCC-2017:Explorer:38940:1",
+        "quote": "Explorer: EPM 152, Start_Year 1960, End_Year 1961, Company Name MOUNT ISA MINES LTD"
+      }
+    ],
+    "references": [
+      {
+        "cr_numbers": [
+          497,
+          2823,
+          12412,
+          12413,
+          15066,
+          30415,
+          31111,
+          32302,
+          32990
+        ],
+        "source_ref": "MINOCC-2017:Company reports:38940",
+        "source_table": "Company reports",
+        "record_id": "SITE_NO 38940",
+        "source_title": "Queensland Mineral Occurrence Data, MINOCC 2017 (Queensland Mineral Occurrence Data, ds000004; digital data version April 2017)",
+        "source_url": "https://geoscience.data.qld.gov.au/dataset/ds000004",
+        "quote": "Company reports: CR 497, CR 2823, CR 12412, CR 12413, CR 15066, CR 30415, CR 31111, CR 32302, CR 32990"
+      }
+    ],
+    "gold_price": {
+      "year": 2002,
+      "then": "US$282 per ounce (Gold, monthly average per troy ounce (World Bank Pink Sheet, nominal US dollars) from 1960)",
+      "now": "US$4105 per ounce in October 2026 (Gold, monthly average per troy ounce (World Bank Pink Sheet, nominal US dollars) from 1960), single source",
+      "ratio": 14.6,
+      "note": "Nominal dollars, not adjusted for inflation; the closure-year figure may be an official price rather than a market one (see its text).",
+      "receipt": {
+        "miner": "Gold Rush Queensland Mine History",
+        "id": "7310050",
+        "intent": "RESEARCH_QUERY_GENERAL",
+        "signal": "0x11a7dc78b1471d5cb192730cebc7b3da72b75ee56145081d9667a28dcb1b8a18",
+        "cost": 0.01,
+        "shape": "intent"
+      },
+      "real": {
+        "cpi_then": 179.88,
+        "cpi_now": 337.511,
+        "inflation": 1.88,
+        "real_ratio": 7.76
+      },
+      "cpi_source": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=CPIAUCNS"
+    },
+    "control": [
+      {
+        "company": "Leyshon Resources Limited",
+        "verdict": "insufficient",
+        "active": null,
+        "legal_name": null,
+        "registration_id": null,
+        "other_differences": [],
+        "why": "fewer than two usable answers",
+        "miners": [],
+        "signals": [],
+        "cost": 0.01
+      },
+      {
+        "company": "Mount Isa Mines Ltd",
+        "verdict": "insufficient",
+        "active": null,
+        "legal_name": null,
+        "registration_id": null,
+        "other_differences": [],
+        "why": "fewer than two usable answers",
+        "miners": [
+          "20260828"
+        ],
+        "signals": [
+          "0xeb6b02e7d58aaaf709ff65b3618235e3809690247001935e2f39f0023b2a7a9f"
+        ],
+        "cost": 0.01
+      }
+    ],
+    "closure_research": [
+      {
+        "year": 2002,
+        "status": "single source",
+        "shared": [],
+        "answers": [
+          {
+            "miner": "TxLens",
+            "causes": [
+              "price, cost or capital"
+            ],
+            "quote": "The Mount Leyshon gold mine in Queensland ceased operations in 2002 after the company determined that the remaining ore reserves were too small to justify continued extraction, and falling gold prices made the project uneconomic.  The mine had been operating since the 1970s, but by the early 2000s t",
+            "signal": "0x235c15573909c20a021d5b4640d66edadad801c1738ebe3952ed02020765c98c"
+          }
+        ],
+        "cost": 0.02
+      }
+    ],
+    "tenure": {
+      "checked_at": "2026-11-22T07:09:05.038Z",
+      "source": "https://spatial-gis.information.qld.gov.au/arcgis/rest/services/Economy/MinesPermitsCurrent/MapServer (Queensland Government, open data), read directly",
+      "authorities": 4,
+      "holders": {
+        "Newmont Landco Pty Ltd": 4
+      },
+      "kinds": {
+        "ML granted": 1,
+        "ML granted (access)": 3
+      },
+      "native_title": {
+        "Granted before 1 January 1994": 2,
+        "Granted before 23 Dec 1996, intermediate period checked": 2
+      },
+      "expired_but_granted": 0,
+      "note": null,
+      "rows": [
+        {
+          "id": "ML 10144",
+          "kind": "ML granted",
+          "status": "Granted",
+          "holder": "Newmont Landco Pty Ltd",
+          "approved": "1993-09-30",
+          "expiry": "2029-09-30",
+          "native_title": "Granted before 1 January 1994",
+          "minerals": "CU,PB,ZN,AG,AU"
+        },
+        {
+          "id": "ML 10148",
+          "kind": "ML granted (access)",
+          "status": "Granted",
+          "holder": "Newmont Landco Pty Ltd",
+          "approved": "1993-07-15",
+          "expiry": "2029-07-31",
+          "native_title": "Granted before 1 January 1994",
+          "minerals": ""
+        },
+        {
+          "id": "ML 10172",
+          "kind": "ML granted (access)",
+          "status": "Granted",
+          "holder": "Newmont Landco Pty Ltd",
+          "approved": "1994-04-14",
+          "expiry": "2029-04-30",
+          "native_title": "Granted before 23 Dec 1996, intermediate period checked",
+          "minerals": "CU,PB,ZN,AG,AU"
+        },
+        {
+          "id": "ML 10173",
+          "kind": "ML granted (access)",
+          "status": "Granted",
+          "holder": "Newmont Landco Pty Ltd",
+          "approved": "1994-04-14",
+          "expiry": "2029-04-30",
+          "native_title": "Granted before 23 Dec 1996, intermediate period checked",
+          "minerals": "CU,PB,ZN,AG,AU"
+        }
+      ]
+    },
+    "nearby": {
+      "radius_km": 20,
+      "authorities": 43,
+      "holders": [
+        {
+          "holder": "SUNSHINE (RAVENSWOOD) PTY LTD",
+          "granted": 9,
+          "applications": 2
+        },
+        {
+          "holder": "Ballymore Resources Limited",
+          "granted": 4,
+          "applications": 1
+        },
+        {
+          "holder": "CITIGOLD CORPORATION LIMITED",
+          "granted": 4,
+          "applications": 1
+        },
+        {
+          "holder": "DEMETALLICA OPERATIONS PTY LTD",
+          "granted": 5,
+          "applications": 0
+        },
+        {
+          "holder": "PINNACLE GOLD PTY LTD",
+          "granted": 5,
+          "applications": 0
+        },
+        {
+          "holder": "BLACKJACK MILLING PTY LTD",
+          "granted": 3,
+          "applications": 0
+        },
+        {
+          "holder": "SWEETROCK ENTERPRISES PTY LTD",
+          "granted": 0,
+          "applications": 2
+        },
+        {
+          "holder": "BGM INVESTMENTS PTY LTD",
+          "granted": 2,
+          "applications": 0
+        },
+        {
+          "holder": "PICCADILLY GOLD MINE HOLDINGS LIMITED",
+          "granted": 1,
+          "applications": 0
+        },
+        {
+          "holder": "METALS & MINING PTY LTD",
+          "granted": 1,
+          "applications": 0
+        },
+        {
+          "holder": "MOUNTAINBLUE MINERAL PTY LTD",
+          "granted": 1,
+          "applications": 0
+        },
+        {
+          "holder": "NQ AUDITING PTY LTD",
+          "granted": 1,
+          "applications": 0
+        },
+        {
+          "holder": "BLUM, Gerard Christopher",
+          "granted": 0,
+          "applications": 1
+        }
+      ],
+      "newest": [
+        {
+          "id": "ML 100599",
+          "kind": "ML application",
+          "holder": "SWEETROCK ENTERPRISES PTY LTD",
+          "approved": null,
+          "lodged": "2026-11-06",
+          "expiry": null,
+          "minerals": "AU"
+        },
+        {
+          "id": "EPM 29215",
+          "kind": "EPM granted",
+          "holder": "SUNSHINE (RAVENSWOOD) PTY LTD",
+          "approved": "2026-10-23",
+          "lodged": "2025-04-01",
+          "expiry": "2031-10-22",
+          "minerals": "AMOC"
+        },
+        {
+          "id": "EPM 29537",
+          "kind": "EPM application",
+          "holder": "Ballymore Resources Limited",
+          "approved": null,
+          "lodged": "2026-05-01",
+          "expiry": null,
+          "minerals": "AMOC"
+        },
+        {
+          "id": "EPM 29541",
+          "kind": "EPM application",
+          "holder": "SWEETROCK ENTERPRISES PTY LTD",
+          "approved": null,
+          "lodged": "2026-05-01",
+          "expiry": null,
+          "minerals": "AMOC"
+        },
+        {
+          "id": "EPM 29049",
+          "kind": "EPM granted",
+          "holder": "SUNSHINE (RAVENSWOOD) PTY LTD",
+          "approved": "2026-02-16",
+          "lodged": "2024-06-06",
+          "expiry": "2031-02-15",
+          "minerals": "AMOC"
+        }
+      ]
+    },
+    "native_title": {
+      "checked_at": "2026-11-21T18:46:18.958Z",
+      "sources": [
+        "https://services2.arcgis.com/rzk7fNEt0xoEp3cX/arcgis/rest/services/NNTT_Custodial_AGOL/FeatureServer (National Native Title Tribunal)",
+        "https://spatial-gis.information.qld.gov.au/arcgis/rest/services/Boundaries/CulturalHeritageBoundaries/MapServer (Queensland Government)"
+      ],
+      "entries": [
+        {
+          "kind": "registered claim",
+          "name": "Jangga People #2",
+          "id": "QC2018/002",
+          "status": "Active",
+          "lodged": "2018-06-08",
+          "determined": null
+        },
+        {
+          "kind": "registered claim",
+          "name": "Gudjala People #3",
+          "id": "QC2023/001",
+          "status": "Active",
+          "lodged": "2023-03-30",
+          "determined": null
+        },
+        {
+          "kind": "claim application",
+          "name": "Jangga People #2",
+          "id": "QC2018/002",
+          "status": "Active",
+          "lodged": "2018-06-08",
+          "determined": null
+        },
+        {
+          "kind": "claim application",
+          "name": "Gudjala People #3",
+          "id": "QC2023/001",
+          "status": "Active",
+          "lodged": "2023-03-30",
+          "determined": null
+        },
+        {
+          "kind": "representative body area",
+          "name": "Northern Queensland Region",
+          "id": null,
+          "status": null,
+          "lodged": null,
+          "determined": null
+        },
+        {
+          "kind": "cultural heritage party",
+          "name": "Gudjala People",
+          "id": "QC2023/001",
+          "status": "REGISTERED",
+          "lodged": null,
+          "determined": null
+        },
+        {
+          "kind": "cultural heritage party",
+          "name": "Jangga People #2",
+          "id": "QC2018/002",
+          "status": "REGISTERED",
+          "lodged": null,
+          "determined": null
+        }
+      ],
+      "errors": [],
+      "active_claims": 4,
+      "note": "A registered native title claim covers this point. A lease's own native-title category describes the position when it was granted; today's claim still matters for any new grant or access. Confirm with the claimants' representative and a lawyer."
+    },
+    "heritage": [],
+    "cross_check": {
+      "source": "https://praman-desk.vercel.app/api/gold-rush/aggregate",
+      "claim": "Verified",
+      "tonnes": null,
+      "matches": [],
+      "note": "no usable consensus figure"
+    },
+    "land_check": {
+      "source": "https://goldrush.up.railway.app/ask?question=land%20and%20rights%20at%20site%2038940",
+      "miner": "7310050 goldrush-qld-history (NFT KING)",
+      "tenure": {
+        "ours": 4,
+        "theirs": 6,
+        "both": 3,
+        "only_ours": [
+          "ML 10148"
+        ],
+        "at_point_missed_by_us": [],
+        "their_list_truncated": false,
+        "only_ours_are_access_leases": true
+      },
+      "expiry": {
+        "same": 0,
+        "one_day_apart": [
+          "ML 10144",
+          "ML 10172",
+          "ML 10173"
+        ]
+      },
+      "renewal_lodged": 0,
+      "native_title_at_point": {
+        "both": [
+          "QC2018/002",
+          "QC2023/001"
+        ],
+        "only_theirs": [],
+        "only_ours": []
+      },
+      "checked_at": "2026-11-22T07:09:55.173Z",
+      "note": "3 of our 4 tenure IDs within 500 m are also in theirs (6 rows to 2 km); not in theirs: ML 10148 (access-area leases, a register layer their reading does not cover); native title QC2018/002, QC2023/001 at the site in both; 3 expiry date(s) one day apart (ML 10144, ML 10172, ML 10173): the register stores midnight Brisbane time (UTC+10), so a date cut in UTC lands on the day before; ours are read in Brisbane time"
+    },
+    "receipts_tie": {
+      "checked": 14,
+      "in_paid_answer": 1,
+      "rows": [
+        {
+          "source": "MINOCC-2017:Total_Ores_Prod:38940",
+          "amount": 107670.417,
+          "unit": "kg",
+          "in_paid_answer": true
+        },
+        {
+          "source": "MINOCC-2017:Production:38940:1",
+          "amount": 24793,
+          "unit": "kg",
+          "in_paid_answer": false
+        },
+        {
+          "source": "MINOCC-2017:Production:38940:2",
+          "amount": 6115.223,
+          "unit": "kg",
+          "in_paid_answer": false
+        },
+        {
+          "source": "MINOCC-2017:Production:38940:3",
+          "amount": 6719.118,
+          "unit": "kg",
+          "in_paid_answer": false
+        },
+        {
+          "source": "MINOCC-2017:Production:38940:4",
+          "amount": 6823.469,
+          "unit": "kg",
+          "in_paid_answer": false
+        },
+        {
+          "source": "MINOCC-2017:Production:38940:5",
+          "amount": 7263.27,
+          "unit": "kg",
+          "in_paid_answer": false
+        },
+        {
+          "source": "MINOCC-2017:Production:38940:6",
+          "amount": 7376.169,
+          "unit": "kg",
+          "in_paid_answer": false
+        },
+        {
+          "source": "MINOCC-2017:Production:38940:7",
+          "amount": 5971.682,
+          "unit": "kg",
+          "in_paid_answer": false
+        },
+        {
+          "source": "MINOCC-2017:Production:38940:8",
+          "amount": 7043.771,
+          "unit": "kg",
+          "in_paid_answer": false
+        },
+        {
+          "source": "MINOCC-2017:Production:38940:9",
+          "amount": 7620.235,
+          "unit": "kg",
+          "in_paid_answer": false
+        },
+        {
+          "source": "MINOCC-2017:Production:38940:10",
+          "amount": 9784.2,
+          "unit": "kg",
+          "in_paid_answer": false
+        },
+        {
+          "source": "MINOCC-2017:Production:38940:11",
+          "amount": 8801.74,
+          "unit": "kg",
+          "in_paid_answer": false
+        },
+        {
+          "source": "MINOCC-2017:Production:38940:12",
+          "amount": 7270.78,
+          "unit": "kg",
+          "in_paid_answer": false
+        },
+        {
+          "source": "MINOCC-2017:Production:38940:13",
+          "amount": 2087.76,
+          "unit": "kg",
+          "in_paid_answer": false
+        }
+      ]
+    },
+    "open_questions": [
+      "closure reason: the indexed sources give a closure year but quote no reason",
+      "why it stopped in 2002: no source quotes a reason; do not assume exhaustion",
+      "production rests on one register (MINOCC-2017); no second source to check it against",
+      "native title: A registered native title claim covers this point. A lease's own native-title category describes the position when it was granted; today's claim still matters for any new grant or access. Confirm with the claimants' representative and a lawyer.",
+      "who controls it: Leyshon Resources Limited could not be confirmed in two company registers (fewer than two usable answers); check ASIC directly",
+      "who controls it: Mount Isa Mines Ltd could not be confirmed in two company registers (fewer than two usable answers); check ASIC directly"
+    ],
+    "miner_conflicts": []
+  },
+  "receipts": [
+    {
+      "miner": "Gold Rush Queensland Mine History",
+      "id": "7310050",
+      "intent": "RESEARCH_QUERY_GENERAL",
+      "signal": "0x68944de83c280ca444a7784eaa4a49ccea52dddfa336143e91ecbda480173de4",
+      "cost": 0.01,
+      "shape": "intent",
+      "rank": "#13 of 30"
+    },
+    {
+      "miner": "OathCast Queensland Gold Mines",
+      "id": "64176",
+      "intent": "RESEARCH_QUERY_GENERAL",
+      "signal": "0x1fa7493e51c2f540a2acf204bc682598bd4ecb8f4d4d20288b40bdcfa2fbdc1e",
+      "cost": 0.01,
+      "shape": "intent",
+      "rank": "#15 of 30"
+    },
+    {
+      "miner": "Gold Rush Queensland Mine History",
+      "id": "7310050",
+      "intent": "RESEARCH_QUERY_GENERAL",
+      "signal": "0x11a7dc78b1471d5cb192730cebc7b3da72b75ee56145081d9667a28dcb1b8a18",
+      "cost": 0.01,
+      "shape": "intent",
+      "rank": "#13 of 30"
+    },
+    {
+      "miner": "Gold Rush Queensland Mine History",
+      "id": "7310050",
+      "intent": "RESEARCH_QUERY_GENERAL",
+      "signal": "0x537da18e8c257b3ff46e883578d1bb18e97e5af07c77c2dcd2947d9069e1cb58",
+      "cost": 0.01,
+      "shape": "intent",
+      "rank": "#13 of 30"
+    },
+    {
+      "miner": "Gold Rush Queensland Mine History",
+      "id": "7310050",
+      "intent": "RESEARCH_QUERY_GENERAL",
+      "signal": "0x537da18e8c257b3ff46e883578d1bb18e97e5af07c77c2dcd2947d9069e1cb58",
+      "cost": 0.01,
+      "shape": "intent",
+      "rank": null,
+      "shared": "latest gold price, bought once for this run"
+    }
+  ],
+  "paid_answers": {
+    "history": {
+      "answer": "Mount Leyshon, an abandoned gold mine located 23.8 km south of Charters Towers, produced a total of 107,670.417 kg of gold between 1986 and 2002, equivalent to approximately 3.46 Moz troy. The mine also produced 68,900 kg of silver and 73,133,075 tonnes of ore during the same period. The mine operated in two distinct periods: from 1872 to 1916 and from 1986 to 2002. It closed in 2002, though no specific reason for the closure is provided in the available records. Ownership of the site has changed over time, with Mount Isa Mines Ltd holding tenure from 1960 to 1961, and Leyshon Resources Limited being the current owner.",
+      "source_count": 2,
+      "sources": [
+        "https://spatial-gis.information.qld.gov.au/arcgis/rest/services/GeoscientificInformation/MiningResources/MapServer/16/query?where=site_no%3D38940&outFields=%2A&f=json",
+        "https://geoscience.data.qld.gov.au/dataset/ds000004"
+      ],
+      "brief": "Mount Leyshon: gold 107,670.417 kg (+13 more)"
+    },
+    "survey": {
+      "answer": "Mount Leyshon (Geological Survey of Queensland site 38940) is recorded as an abandoned mine on the Charters Towers 1:100,000 sheet (23.8km south of charters towers), at -20.2907, 146.2718, located to within 100 m. The survey classes its gold as large, 50-150 t, and also records silver (small). Within 5 km it records 30 other historical workings, 29 of them with gold; other commodities nearby: copper, lead, silver, zinc. The record gives a size band, not production figures, and holds no owners or closure dates.",
+      "source_count": 2,
+      "sources": [
+        "Geological Survey of Queensland, MINOCC historical workings (CC BY 4.0, State of Queensland), site 38940: https://spatial-gis.information.qld.gov.au/arcgis/rest/services/GeoscientificInformation/MiningResources/MapServer/16/query?where=site_no%3D38940&outFields=%2A&f=json",
+        "https://geoscience.data.qld.gov.au/dataset/ds000004"
+      ],
+      "brief": "Mount Leyshon: abandoned mine, gold large"
+    }
+  },
+  "structured_record": {
+    "answer": "Mount Leyshon (GSQ site 38940, 23.8km south of charters towers) is recorded by the Geological Survey of Queensland as abandoned mine, gold size band large, 50 - 150 t. Reported production: 107,670.417 kg gold, about 3.46 Moz troy (converted here; the survey records 107,670.417 kg) (1986 to 2002, Mount Leyshon, per GSQ MINOCC 2017 (Total_Ores_Prod, SITE_NO 38940)); 68,900 kg silver (1986 to 2002, Mount Leyshon, per GSQ MINOCC 2017 (Total_Ores_Prod, SITE_NO 38940)); 73,133,075 tonnes ore (1986 to 2002, Mount Leyshon, per GSQ MINOCC 2017 (Total_Ores_Prod, SITE_NO 38940)). GSQ MINOCC 2017 also lists 13 dated Production rows (gold: 24,793 kg 1986 to 1991; 6,115.223 kg 1991; 6,719.118 kg 1992; 6,823.469 kg 1993; 7,263.27 kg 1994; 7,376.169 kg 1995; 5,971.682 kg 1996; 7,043.771 kg 1997; 7,620.235 kg 1998; 9,784.2 kg 1998 to 1999; 8,801.74 kg 1999 to 2000; 7,270.78 kg 2000 to 2001; 2,087.76 kg 2001 to 2002); see production. Closure: 2002 (no reason quoted) [Mount Leyshon, unknown, per GSQ MINOCC 2017 (MineHist, SITE_NO 38940, row 2)]. Years worked per GSQ MINOCC 2017 (MineHist, SITE_NO 38940): 1872-1916, 1986-2002. Ownership and tenure: Leyshon Resources Limited per GSQ MINOCC 2017 (Tenure, SITE_NO 38940); Mount Isa Mines Ltd (1960 to 1961) per GSQ MINOCC 2017 (Explorer, SITE_NO 38940, row 1). GSQ MINOCC 2017 lists 9 company reports for this site: CR 497, CR 2823, CR 12412, CR 12413, CR 15066, CR 30415, CR 31111, CR 32302, .... Not found: closure reason: the indexed sources give a closure year but quote no reason.",
+    "source_count": 2,
+    "sources": [
+      "https://spatial-gis.information.qld.gov.au/arcgis/rest/services/GeoscientificInformation/MiningResources/MapServer/16/query?where=site_no%3D38940&outFields=%2A&f=json",
+      "https://geoscience.data.qld.gov.au/dataset/ds000004"
+    ],
+    "brief": "Mount Leyshon: gold 107,670.417 kg (+13 more)",
+    "site_no": 38940,
+    "site_name": "Mount Leyshon",
+    "matched_by": "name",
+    "gsq_record": {
+      "source_ref": "GSQ-MINOCC",
+      "source_url": "https://spatial-gis.information.qld.gov.au/arcgis/rest/services/GeoscientificInformation/MiningResources/MapServer/16/query?where=site_no%3D38940&outFields=%2A&f=json",
+      "mine_status": "ABANDONED MINE",
+      "size_band": "LARGE",
+      "size_definition": "50 - 150 TONNES",
+      "latitude": -20.290719,
+      "longitude": 146.271798,
+      "location_accuracy_m": 100,
+      "locality": "23.8KM SOUTH OF CHARTERS TOWERS",
+      "map_sheet_100k": "CHARTERS TOWERS",
+      "commodities": "Au(l);Ag(s)",
+      "record_current_to": "2010-12-02"
+    },
+    "production": [
+      {
+        "commodity": "gold",
+        "amount": 107670.417,
+        "unit": "kg",
+        "period_from": 1986,
+        "period_to": 2002,
+        "basis": "reported",
+        "qualifier": null,
+        "entity": "Mount Leyshon",
+        "scope": "site_total",
+        "commodity_code": "AU",
+        "ore_class": "ore (hard rock, dumps, tailings and other)",
+        "converted": {
+          "amount": 3461684,
+          "unit": "troy oz",
+          "basis": "explicit conversion for reading only: 1 troy oz = 31.1034768 g; the recorded value is 107670.417 kg"
+        },
+        "source_ref": "MINOCC-2017:Total_Ores_Prod:38940",
+        "source_table": "Total_Ores_Prod",
+        "record_id": "SITE_NO 38940",
+        "source_title": "Queensland Mineral Occurrence Data, MINOCC 2017 (Queensland Mineral Occurrence Data, ds000004; digital data version April 2017)",
+        "source_url": "https://geoscience.data.qld.gov.au/dataset/ds000004",
+        "quote": "Total_Ores_Prod: 107670.417 KG Au 68900 KG Ag (Ore Amount 73133075 tonnes)"
+      },
+      {
+        "commodity": "silver",
+        "amount": 68900,
+        "unit": "kg",
+        "period_from": 1986,
+        "period_to": 2002,
+        "basis": "reported",
+        "qualifier": null,
+        "entity": "Mount Leyshon",
+        "scope": "site_total",
+        "commodity_code": "AG",
+        "ore_class": "ore (hard rock, dumps, tailings and other)",
+        "source_ref": "MINOCC-2017:Total_Ores_Prod:38940",
+        "source_table": "Total_Ores_Prod",
+        "record_id": "SITE_NO 38940",
+        "source_title": "Queensland Mineral Occurrence Data, MINOCC 2017 (Queensland Mineral Occurrence Data, ds000004; digital data version April 2017)",
+        "source_url": "https://geoscience.data.qld.gov.au/dataset/ds000004",
+        "quote": "Total_Ores_Prod: 107670.417 KG Au 68900 KG Ag (Ore Amount 73133075 tonnes)"
+      },
+      {
+        "commodity": "ore",
+        "amount": 73133075,
+        "unit": "t",
+        "period_from": 1986,
+        "period_to": 2002,
+        "basis": "reported",
+        "qualifier": null,
+        "entity": "Mount Leyshon",
+        "scope": "site_total",
+        "commodity_code": "ORE",
+        "ore_class": "ore (hard rock, dumps, tailings and other)",
+        "source_ref": "MINOCC-2017:Total_Ores_Prod:38940",
+        "source_table": "Total_Ores_Prod",
+        "record_id": "SITE_NO 38940",
+        "source_title": "Queensland Mineral Occurrence Data, MINOCC 2017 (Queensland Mineral Occurrence Data, ds000004; digital data version April 2017)",
+        "source_url": "https://geoscience.data.qld.gov.au/dataset/ds000004",
+        "quote": "Total_Ores_Prod: 107670.417 KG Au 68900 KG Ag (Ore Amount 73133075 tonnes)"
+      },
+      {
+        "commodity": "silver",
+        "amount": 19300,
+        "unit": "kg",
+        "period_from": 1986,
+        "period_to": 1991,
+        "basis": "reported",
+        "qualifier": null,
+        "entity": "Mount Leyshon",
+        "scope": "period",
+        "form": "metal",
+        "ore_class": "HARD ROCK ORE (OR REEF)",
+        "ore_recorded": "15400000 T",
+        "comment": "(to1991)",
+        "source_ref": "MINOCC-2017:Production:38940:1",
+        "source_table": "Production",
+        "record_id": "SITE_NO 38940, row 1",
+        "source_title": "Queensland Mineral Occurrence Data, MINOCC 2017 (Queensland Mineral Occurrence Data, ds000004; digital data version April 2017)",
+        "source_url": "https://geoscience.data.qld.gov.au/dataset/ds000004",
+        "quote": "Production: 19300 KG SILVER METAL 24793 KG GOLD FINE (Ore Amount 15400000 T; Ore Type HARD ROCK ORE (OR REEF))"
+      },
+      {
+        "commodity": "gold",
+        "amount": 24793,
+        "unit": "kg",
+        "period_from": 1986,
+        "period_to": 1991,
+        "basis": "reported",
+        "qualifier": null,
+        "entity": "Mount Leyshon",
+        "scope": "period",
+        "form": "fine",
+        "ore_class": "HARD ROCK ORE (OR REEF)",
+        "ore_recorded": "15400000 T",
+        "comment": "(to1991)",
+        "converted": {
+          "amount": 797113,
+          "unit": "troy oz",
+          "basis": "explicit conversion for reading only: 1 troy oz = 31.1034768 g; the recorded value is 24793 kg"
+        },
+        "source_ref": "MINOCC-2017:Production:38940:1",
+        "source_table": "Production",
+        "record_id": "SITE_NO 38940, row 1",
+        "source_title": "Queensland Mineral Occurrence Data, MINOCC 2017 (Queensland Mineral Occurrence Data, ds000004; digital data version April 2017)",
+        "source_url": "https://geoscience.data.qld.gov.au/dataset/ds000004",
+        "quote": "Production: 19300 KG SILVER METAL 24793 KG GOLD FINE (Ore Amount 15400000 T; Ore Type HARD ROCK ORE (OR REEF))"
+      },
+      {
+        "commodity": "gold",
+        "amount": 6115.223,
+        "unit": "kg",
+        "period_from": 1991,
+        "period_to": 1991,
+        "basis": "reported",
+        "qualifier": null,
+        "entity": "Mount Leyshon",
+        "scope": "period",
+        "form": "fine",
+        "ore_class": "HARD ROCK ORE (OR REEF)",
+        "ore_recorded": "4032000 T",
+        "converted": {
+          "amount": 196609,
+          "unit": "troy oz",
+          "basis": "explicit conversion for reading only: 1 troy oz = 31.1034768 g; the recorded value is 6115.223 kg"
+        },
+        "source_ref": "MINOCC-2017:Production:38940:2",
+        "source_table": "Production",
+        "record_id": "SITE_NO 38940, row 2",
+        "source_title": "Queensland Mineral Occurrence Data, MINOCC 2017 (Queensland Mineral Occurrence Data, ds000004; digital data version April 2017)",
+        "source_url": "https://geoscience.data.qld.gov.au/dataset/ds000004",
+        "quote": "Production: 6115.223 KG GOLD FINE 5100 KG SILVER METAL (Ore Amount 4032000 T; Ore Type HARD ROCK ORE (OR REEF))"
+      },
+      {
+        "commodity": "silver",
+        "amount": 5100,
+        "unit": "kg",
+        "period_from": 1991,
+        "period_to": 1991,
+        "basis": "reported",
+        "qualifier": null,
+        "entity": "Mount Leyshon",
+        "scope": "period",
+        "form": "metal",
+        "ore_class": "HARD ROCK ORE (OR REEF)",
+        "ore_recorded": "4032000 T",
+        "source_ref": "MINOCC-2017:Production:38940:2",
+        "source_table": "Production",
+        "record_id": "SITE_NO 38940, row 2",
+        "source_title": "Queensland Mineral Occurrence Data, MINOCC 2017 (Queensland Mineral Occurrence Data, ds000004; digital data version April 2017)",
+        "source_url": "https://geoscience.data.qld.gov.au/dataset/ds000004",
+        "quote": "Production: 6115.223 KG GOLD FINE 5100 KG SILVER METAL (Ore Amount 4032000 T; Ore Type HARD ROCK ORE (OR REEF))"
+      },
+      {
+        "commodity": "gold",
+        "amount": 6719.118,
+        "unit": "kg",
+        "period_from": 1992,
+        "period_to": 1992,
+        "basis": "reported",
+        "qualifier": null,
+        "entity": "Mount Leyshon",
+        "scope": "period",
+        "form": "fine",
+        "ore_class": "HARD ROCK ORE (OR REEF)",
+        "ore_recorded": "4626000 T",
+        "converted": {
+          "amount": 216025,
+          "unit": "troy oz",
+          "basis": "explicit conversion for reading only: 1 troy oz = 31.1034768 g; the recorded value is 6719.118 kg"
+        },
+        "source_ref": "MINOCC-2017:Production:38940:3",
+        "source_table": "Production",
+        "record_id": "SITE_NO 38940, row 3",
+        "source_title": "Queensland Mineral Occurrence Data, MINOCC 2017 (Queensland Mineral Occurrence Data, ds000004; digital data version April 2017)",
+        "source_url": "https://geoscience.data.qld.gov.au/dataset/ds000004",
+        "quote": "Production: 6719.118 KG GOLD FINE 5600 KG SILVER METAL (Ore Amount 4626000 T; Ore Type HARD ROCK ORE (OR REEF))"
+      },
+      {
+        "commodity": "silver",
+        "amount": 5600,
+        "unit": "kg",
+        "period_from": 1992,
+        "period_to": 1992,
+        "basis": "reported",
+        "qualifier": null,
+        "entity": "Mount Leyshon",
+        "scope": "period",
+        "form": "metal",
+        "ore_class": "HARD ROCK ORE (OR REEF)",
+        "ore_recorded": "4626000 T",
+        "source_ref": "MINOCC-2017:Production:38940:3",
+        "source_table": "Production",
+        "record_id": "SITE_NO 38940, row 3",
+        "source_title": "Queensland Mineral Occurrence Data, MINOCC 2017 (Queensland Mineral Occurrence Data, ds000004; digital data version April 2017)",
+        "source_url": "https://geoscience.data.qld.gov.au/dataset/ds000004",
+        "quote": "Production: 6719.118 KG GOLD FINE 5600 KG SILVER METAL (Ore Amount 4626000 T; Ore Type HARD ROCK ORE (OR REEF))"
+      },
+      {
+        "commodity": "gold",
+        "amount": 6823.469,
+        "unit": "kg",
+        "period_from": 1993,
+        "period_to": 1993,
+        "basis": "reported",
+        "qualifier": null,
+        "entity": "Mount Leyshon",
+        "scope": "period",
+        "form": "fine",
+        "ore_class": "HARD ROCK ORE (OR REEF)",
+        "ore_recorded": "4683000 T",
+        "converted": {
+          "amount": 219380,
+          "unit": "troy oz",
+          "basis": "explicit conversion for reading only: 1 troy oz = 31.1034768 g; the recorded value is 6823.469 kg"
+        },
+        "source_ref": "MINOCC-2017:Production:38940:4",
+        "source_table": "Production",
+        "record_id": "SITE_NO 38940, row 4",
+        "source_title": "Queensland Mineral Occurrence Data, MINOCC 2017 (Queensland Mineral Occurrence Data, ds000004; digital data version April 2017)",
+        "source_url": "https://geoscience.data.qld.gov.au/dataset/ds000004",
+        "quote": "Production: 6823.469 KG GOLD FINE 5900 KG SILVER METAL (Ore Amount 4683000 T; Ore Type HARD ROCK ORE (OR REEF))"
+      },
+      {
+        "commodity": "silver",
+        "amount": 5900,
+        "unit": "kg",
+        "period_from": 1993,
+        "period_to": 1993,
+        "basis": "reported",
+        "qualifier": null,
+        "entity": "Mount Leyshon",
+        "scope": "period",
+        "form": "metal",
+        "ore_class": "HARD ROCK ORE (OR REEF)",
+        "ore_recorded": "4683000 T",
+        "source_ref": "MINOCC-2017:Production:38940:4",
+        "source_table": "Production",
+        "record_id": "SITE_NO 38940, row 4",
+        "source_title": "Queensland Mineral Occurrence Data, MINOCC 2017 (Queensland Mineral Occurrence Data, ds000004; digital data version April 2017)",
+        "source_url": "https://geoscience.data.qld.gov.au/dataset/ds000004",
+        "quote": "Production: 6823.469 KG GOLD FINE 5900 KG SILVER METAL (Ore Amount 4683000 T; Ore Type HARD ROCK ORE (OR REEF))"
+      },
+      {
+        "commodity": "gold",
+        "amount": 7263.27,
+        "unit": "kg",
+        "period_from": 1994,
+        "period_to": 1994,
+        "basis": "reported",
+        "qualifier": null,
+        "entity": "Mount Leyshon",
+        "scope": "period",
+        "form": "fine",
+        "ore_class": "HARD ROCK ORE (OR REEF)",
+        "ore_recorded": "5644000 T",
+        "converted": {
+          "amount": 233520,
+          "unit": "troy oz",
+          "basis": "explicit conversion for reading only: 1 troy oz = 31.1034768 g; the recorded value is 7263.27 kg"
+        },
+        "source_ref": "MINOCC-2017:Production:38940:5",
+        "source_table": "Production",
+        "record_id": "SITE_NO 38940, row 5",
+        "source_title": "Queensland Mineral Occurrence Data, MINOCC 2017 (Queensland Mineral Occurrence Data, ds000004; digital data version April 2017)",
+        "source_url": "https://geoscience.data.qld.gov.au/dataset/ds000004",
+        "quote": "Production: 7263.27 KG GOLD FINE 6800 KG SILVER METAL (Ore Amount 5644000 T; Ore Type HARD ROCK ORE (OR REEF))"
+      },
+      {
+        "commodity": "silver",
+        "amount": 6800,
+        "unit": "kg",
+        "period_from": 1994,
+        "period_to": 1994,
+        "basis": "reported",
+        "qualifier": null,
+        "entity": "Mount Leyshon",
+        "scope": "period",
+        "form": "metal",
+        "ore_class": "HARD ROCK ORE (OR REEF)",
+        "ore_recorded": "5644000 T",
+        "source_ref": "MINOCC-2017:Production:38940:5",
+        "source_table": "Production",
+        "record_id": "SITE_NO 38940, row 5",
+        "source_title": "Queensland Mineral Occurrence Data, MINOCC 2017 (Queensland Mineral Occurrence Data, ds000004; digital data version April 2017)",
+        "source_url": "https://geoscience.data.qld.gov.au/dataset/ds000004",
+        "quote": "Production: 7263.27 KG GOLD FINE 6800 KG SILVER METAL (Ore Amount 5644000 T; Ore Type HARD ROCK ORE (OR REEF))"
+      },
+      {
+        "commodity": "gold",
+        "amount": 7376.169,
+        "unit": "kg",
+        "period_from": 1995,
+        "period_to": 1995,
+        "basis": "reported",
+        "qualifier": null,
+        "entity": "Mount Leyshon",
+        "scope": "period",
+        "form": "fine",
+        "ore_class": "HARD ROCK ORE (OR REEF)",
+        "ore_recorded": "5915000 T",
+        "converted": {
+          "amount": 237149,
+          "unit": "troy oz",
+          "basis": "explicit conversion for reading only: 1 troy oz = 31.1034768 g; the recorded value is 7376.169 kg"
+        },
+        "source_ref": "MINOCC-2017:Production:38940:6",
+        "source_table": "Production",
+        "record_id": "SITE_NO 38940, row 6",
+        "source_title": "Queensland Mineral Occurrence Data, MINOCC 2017 (Queensland Mineral Occurrence Data, ds000004; digital data version April 2017)",
+        "source_url": "https://geoscience.data.qld.gov.au/dataset/ds000004",
+        "quote": "Production: 7376.169 KG GOLD FINE 6900 KG SILVER METAL (Ore Amount 5915000 T; Ore Type HARD ROCK ORE (OR REEF))"
+      },
+      {
+        "commodity": "silver",
+        "amount": 6900,
+        "unit": "kg",
+        "period_from": 1995,
+        "period_to": 1995,
+        "basis": "reported",
+        "qualifier": null,
+        "entity": "Mount Leyshon",
+        "scope": "period",
+        "form": "metal",
+        "ore_class": "HARD ROCK ORE (OR REEF)",
+        "ore_recorded": "5915000 T",
+        "source_ref": "MINOCC-2017:Production:38940:6",
+        "source_table": "Production",
+        "record_id": "SITE_NO 38940, row 6",
+        "source_title": "Queensland Mineral Occurrence Data, MINOCC 2017 (Queensland Mineral Occurrence Data, ds000004; digital data version April 2017)",
+        "source_url": "https://geoscience.data.qld.gov.au/dataset/ds000004",
+        "quote": "Production: 7376.169 KG GOLD FINE 6900 KG SILVER METAL (Ore Amount 5915000 T; Ore Type HARD ROCK ORE (OR REEF))"
+      },
+      {
+        "commodity": "gold",
+        "amount": 5971.682,
+        "unit": "kg",
+        "period_from": 1996,
+        "period_to": 1996,
+        "basis": "reported",
+        "qualifier": null,
+        "entity": "Mount Leyshon",
+        "scope": "period",
+        "form": "fine",
+        "ore_class": "HARD ROCK ORE (OR REEF)",
+        "ore_recorded": "5070000 T",
+        "converted": {
+          "amount": 191994,
+          "unit": "troy oz",
+          "basis": "explicit conversion for reading only: 1 troy oz = 31.1034768 g; the recorded value is 5971.682 kg"
+        },
+        "source_ref": "MINOCC-2017:Production:38940:7",
+        "source_table": "Production",
+        "record_id": "SITE_NO 38940, row 7",
+        "source_title": "Queensland Mineral Occurrence Data, MINOCC 2017 (Queensland Mineral Occurrence Data, ds000004; digital data version April 2017)",
+        "source_url": "https://geoscience.data.qld.gov.au/dataset/ds000004",
+        "quote": "Production: 5971.682 KG GOLD FINE 5600 KG SILVER METAL (Ore Amount 5070000 T; Ore Type HARD ROCK ORE (OR REEF))"
+      },
+      {
+        "commodity": "silver",
+        "amount": 5600,
+        "unit": "kg",
+        "period_from": 1996,
+        "period_to": 1996,
+        "basis": "reported",
+        "qualifier": null,
+        "entity": "Mount Leyshon",
+        "scope": "period",
+        "form": "metal",
+        "ore_class": "HARD ROCK ORE (OR REEF)",
+        "ore_recorded": "5070000 T",
+        "source_ref": "MINOCC-2017:Production:38940:7",
+        "source_table": "Production",
+        "record_id": "SITE_NO 38940, row 7",
+        "source_title": "Queensland Mineral Occurrence Data, MINOCC 2017 (Queensland Mineral Occurrence Data, ds000004; digital data version April 2017)",
+        "source_url": "https://geoscience.data.qld.gov.au/dataset/ds000004",
+        "quote": "Production: 5971.682 KG GOLD FINE 5600 KG SILVER METAL (Ore Amount 5070000 T; Ore Type HARD ROCK ORE (OR REEF))"
+      },
+      {
+        "commodity": "gold",
+        "amount": 7043.771,
+        "unit": "kg",
+        "period_from": 1997,
+        "period_to": 1997,
+        "basis": "reported",
+        "qualifier": null,
+        "entity": "Mount Leyshon",
+        "scope": "period",
+        "form": "fine",
+        "ore_class": "HARD ROCK ORE (OR REEF)",
+        "ore_recorded": "5492000 T",
+        "converted": {
+          "amount": 226462,
+          "unit": "troy oz",
+          "basis": "explicit conversion for reading only: 1 troy oz = 31.1034768 g; the recorded value is 7043.771 kg"
+        },
+        "source_ref": "MINOCC-2017:Production:38940:8",
+        "source_table": "Production",
+        "record_id": "SITE_NO 38940, row 8",
+        "source_title": "Queensland Mineral Occurrence Data, MINOCC 2017 (Queensland Mineral Occurrence Data, ds000004; digital data version April 2017)",
+        "source_url": "https://geoscience.data.qld.gov.au/dataset/ds000004",
+        "quote": "Production: 7043.771 KG GOLD FINE 6600 KG SILVER METAL (Ore Amount 5492000 T; Ore Type HARD ROCK ORE (OR REEF))"
+      },
+      {
+        "commodity": "silver",
+        "amount": 6600,
+        "unit": "kg",
+        "period_from": 1997,
+        "period_to": 1997,
+        "basis": "reported",
+        "qualifier": null,
+        "entity": "Mount Leyshon",
+        "scope": "period",
+        "form": "metal",
+        "ore_class": "HARD ROCK ORE (OR REEF)",
+        "ore_recorded": "5492000 T",
+        "source_ref": "MINOCC-2017:Production:38940:8",
+        "source_table": "Production",
+        "record_id": "SITE_NO 38940, row 8",
+        "source_title": "Queensland Mineral Occurrence Data, MINOCC 2017 (Queensland Mineral Occurrence Data, ds000004; digital data version April 2017)",
+        "source_url": "https://geoscience.data.qld.gov.au/dataset/ds000004",
+        "quote": "Production: 7043.771 KG GOLD FINE 6600 KG SILVER METAL (Ore Amount 5492000 T; Ore Type HARD ROCK ORE (OR REEF))"
+      },
+      {
+        "commodity": "gold",
+        "amount": 7620.235,
+        "unit": "kg",
+        "period_from": 1998,
+        "period_to": 1998,
+        "basis": "reported",
+        "qualifier": null,
+        "entity": "Mount Leyshon",
+        "scope": "period",
+        "form": "fine",
+        "ore_class": "HARD ROCK ORE (OR REEF)",
+        "ore_recorded": "5475000 T",
+        "converted": {
+          "amount": 244996,
+          "unit": "troy oz",
+          "basis": "explicit conversion for reading only: 1 troy oz = 31.1034768 g; the recorded value is 7620.235 kg"
+        },
+        "source_ref": "MINOCC-2017:Production:38940:9",
+        "source_table": "Production",
+        "record_id": "SITE_NO 38940, row 9",
+        "source_title": "Queensland Mineral Occurrence Data, MINOCC 2017 (Queensland Mineral Occurrence Data, ds000004; digital data version April 2017)",
+        "source_url": "https://geoscience.data.qld.gov.au/dataset/ds000004",
+        "quote": "Production: 7620.235 KG GOLD FINE 7100 KG SILVER METAL (Ore Amount 5475000 T; Ore Type HARD ROCK ORE (OR REEF))"
+      },
+      {
+        "commodity": "silver",
+        "amount": 7100,
+        "unit": "kg",
+        "period_from": 1998,
+        "period_to": 1998,
+        "basis": "reported",
+        "qualifier": null,
+        "entity": "Mount Leyshon",
+        "scope": "period",
+        "form": "metal",
+        "ore_class": "HARD ROCK ORE (OR REEF)",
+        "ore_recorded": "5475000 T",
+        "source_ref": "MINOCC-2017:Production:38940:9",
+        "source_table": "Production",
+        "record_id": "SITE_NO 38940, row 9",
+        "source_title": "Queensland Mineral Occurrence Data, MINOCC 2017 (Queensland Mineral Occurrence Data, ds000004; digital data version April 2017)",
+        "source_url": "https://geoscience.data.qld.gov.au/dataset/ds000004",
+        "quote": "Production: 7620.235 KG GOLD FINE 7100 KG SILVER METAL (Ore Amount 5475000 T; Ore Type HARD ROCK ORE (OR REEF))"
+      },
+      {
+        "commodity": "gold",
+        "amount": 9784.2,
+        "unit": "kg",
+        "period_from": 1998,
+        "period_to": 1999,
+        "basis": "reported",
+        "qualifier": null,
+        "entity": "Mount Leyshon",
+        "scope": "period",
+        "form": "bullion",
+        "grade": "2 G/T",
+        "ore_class": "HARD ROCK ORE (OR REEF)",
+        "ore_recorded": "5421000 T",
+        "converted": {
+          "amount": 314569,
+          "unit": "troy oz",
+          "basis": "explicit conversion for reading only: 1 troy oz = 31.1034768 g; the recorded value is 9784.2 kg"
+        },
+        "source_ref": "MINOCC-2017:Production:38940:10",
+        "source_table": "Production",
+        "record_id": "SITE_NO 38940, row 10",
+        "source_title": "Queensland Mineral Occurrence Data, MINOCC 2017 (Queensland Mineral Occurrence Data, ds000004; digital data version April 2017)",
+        "source_url": "https://geoscience.data.qld.gov.au/dataset/ds000004",
+        "quote": "Production: 9784.2 KG GOLD BULLION 2 G/T (Ore Amount 5421000 T; Ore Type HARD ROCK ORE (OR REEF))"
+      },
+      {
+        "commodity": "gold",
+        "amount": 8801.74,
+        "unit": "kg",
+        "period_from": 1999,
+        "period_to": 2000,
+        "basis": "reported",
+        "qualifier": null,
+        "entity": "Mount Leyshon",
+        "scope": "period",
+        "form": "bullion",
+        "ore_class": "HARD ROCK ORE (OR REEF)",
+        "ore_recorded": "5705600 T",
+        "comment": "Production for financial year.",
+        "converted": {
+          "amount": 282983,
+          "unit": "troy oz",
+          "basis": "explicit conversion for reading only: 1 troy oz = 31.1034768 g; the recorded value is 8801.74 kg"
+        },
+        "source_ref": "MINOCC-2017:Production:38940:11",
+        "source_table": "Production",
+        "record_id": "SITE_NO 38940, row 11",
+        "source_title": "Queensland Mineral Occurrence Data, MINOCC 2017 (Queensland Mineral Occurrence Data, ds000004; digital data version April 2017)",
+        "source_url": "https://geoscience.data.qld.gov.au/dataset/ds000004",
+        "quote": "Production: 8801.74 KG GOLD BULLION (Ore Amount 5705600 T; Ore Type HARD ROCK ORE (OR REEF))"
+      },
+      {
+        "commodity": "gold",
+        "amount": 7270.78,
+        "unit": "kg",
+        "period_from": 2000,
+        "period_to": 2001,
+        "basis": "reported",
+        "qualifier": null,
+        "entity": "Mount Leyshon",
+        "scope": "period",
+        "form": "bullion",
+        "ore_class": "HARD ROCK ORE (OR REEF)",
+        "ore_recorded": "5669475 T",
+        "converted": {
+          "amount": 233761,
+          "unit": "troy oz",
+          "basis": "explicit conversion for reading only: 1 troy oz = 31.1034768 g; the recorded value is 7270.78 kg"
+        },
+        "source_ref": "MINOCC-2017:Production:38940:12",
+        "source_table": "Production",
+        "record_id": "SITE_NO 38940, row 12",
+        "source_title": "Queensland Mineral Occurrence Data, MINOCC 2017 (Queensland Mineral Occurrence Data, ds000004; digital data version April 2017)",
+        "source_url": "https://geoscience.data.qld.gov.au/dataset/ds000004",
+        "quote": "Production: 7270.78 KG GOLD BULLION (Ore Amount 5669475 T; Ore Type HARD ROCK ORE (OR REEF))"
+      },
+      {
+        "commodity": "gold",
+        "amount": 2087.76,
+        "unit": "kg",
+        "period_from": 2001,
+        "period_to": 2002,
+        "basis": "reported",
+        "qualifier": null,
+        "entity": "Mount Leyshon",
+        "scope": "period",
+        "form": "bullion",
+        "ore_class": "HARD ROCK ORE (OR REEF)",
+        "ore_recorded": "T",
+        "converted": {
+          "amount": 67123,
+          "unit": "troy oz",
+          "basis": "explicit conversion for reading only: 1 troy oz = 31.1034768 g; the recorded value is 2087.76 kg"
+        },
+        "source_ref": "MINOCC-2017:Production:38940:13",
+        "source_table": "Production",
+        "record_id": "SITE_NO 38940, row 13",
+        "source_title": "Queensland Mineral Occurrence Data, MINOCC 2017 (Queensland Mineral Occurrence Data, ds000004; digital data version April 2017)",
+        "source_url": "https://geoscience.data.qld.gov.au/dataset/ds000004",
+        "quote": "Production: 2087.76 KG GOLD BULLION (Ore Amount T; Ore Type HARD ROCK ORE (OR REEF))"
+      }
+    ],
+    "closure": [
+      {
+        "year": 2002,
+        "reason_text": null,
+        "reason_class": "unknown",
+        "entity": "Mount Leyshon",
+        "scope": "site",
+        "source_ref": "MINOCC-2017:MineHist:38940:2",
+        "source_table": "MineHist",
+        "record_id": "SITE_NO 38940, row 2",
+        "basis_note": "latest End Year recorded in the MineHist table (end of the last recorded period of working)",
+        "page": null,
+        "source_title": "Queensland Mineral Occurrence Data, MINOCC 2017 (Queensland Mineral Occurrence Data, ds000004; digital data version April 2017)",
+        "source_url": "https://geoscience.data.qld.gov.au/dataset/ds000004",
+        "quote": "MineHist #2: Start Year 1986, End Year 2002, Large low grade potential discovered in 1980s. Normandy Mt Leyshon Limited commenced mining in 1986 open cutting the site of the historical mine workings. Mining concluded in June 2001 with stockpile milling continuing until Feb 2002."
+      }
+    ],
+    "years_worked": [
+      {
+        "periods": [
+          {
+            "seq": 1,
+            "start_year": 1872,
+            "end_year": 1916,
+            "comment": "Mosman, Clarke and Fraser discovery gold at Mount Leyshon in 1871. Mining commenced soon after with lode and alluvial operations completing by 1912.",
+            "mine_life_flag": null
+          },
+          {
+            "seq": 2,
+            "start_year": 1986,
+            "end_year": 2002,
+            "comment": "Large low grade potential discovered in 1980s. Normandy Mt Leyshon Limited commenced mining in 1986 open cutting the site of the historical mine workings. Mining concluded in June 2001 with stockpile milling continuing until Feb 2002.",
+            "mine_life_flag": null
+          }
+        ],
+        "entity": "Mount Leyshon",
+        "source_ref": "MINOCC-2017:MineHist:38940",
+        "source_table": "MineHist",
+        "record_id": "SITE_NO 38940",
+        "source_title": "Queensland Mineral Occurrence Data, MINOCC 2017 (Queensland Mineral Occurrence Data, ds000004; digital data version April 2017)",
+        "source_url": "https://geoscience.data.qld.gov.au/dataset/ds000004",
+        "quote": "MineHist: #1: 1872-1916 Mosman, Clarke and Fraser discovery gold at Mount Leyshon in 1871. Mining commenced soon after with lode and alluvial operations completing by 1912. | #2: 1986-2002 Large low grade potential discovered in 1980s. Normandy Mt Leyshon Limited commenced mining in 1986 open cutting the site of the historical mine workings. Mining concluded in June 2001 with stockpile milling continuing until Feb 2002."
+      }
+    ],
+    "ownership": [
+      {
+        "owner": "Leyshon Resources Limited",
+        "role": "principal holder of mining lease 10144 (MINOCC Tenure table, as at the 2017 release; no dates recorded)",
+        "period_from": null,
+        "period_to": null,
+        "entity": "Mount Leyshon",
+        "source_ref": "MINOCC-2017:Tenure:38940",
+        "source_table": "Tenure",
+        "record_id": "SITE_NO 38940",
+        "tenures": [
+          {
+            "type": "MINING LEASE",
+            "number": 10144
+          }
+        ],
+        "source_title": "Queensland Mineral Occurrence Data, MINOCC 2017 (Queensland Mineral Occurrence Data, ds000004; digital data version April 2017)",
+        "source_url": "https://geoscience.data.qld.gov.au/dataset/ds000004",
+        "quote": "Tenure: Principal Holder Name LEYSHON RESOURCES LIMITED; MINING LEASE 10144"
+      },
+      {
+        "owner": "Mount Isa Mines Ltd",
+        "role": "exploration tenure EPM 152 (MINOCC Explorer table)",
+        "period_from": 1960,
+        "period_to": 1961,
+        "entity": "Mount Leyshon",
+        "source_ref": "MINOCC-2017:Explorer:38940:1",
+        "source_table": "Explorer",
+        "record_id": "SITE_NO 38940, row 1",
+        "source_title": "Queensland Mineral Occurrence Data, MINOCC 2017 (Queensland Mineral Occurrence Data, ds000004; digital data version April 2017)",
+        "source_url": "https://geoscience.data.qld.gov.au/dataset/ds000004",
+        "quote": "Explorer: EPM 152, Start_Year 1960, End_Year 1961, Company Name MOUNT ISA MINES LTD"
+      }
+    ],
+    "references": [
+      {
+        "cr_numbers": [
+          497,
+          2823,
+          12412,
+          12413,
+          15066,
+          30415,
+          31111,
+          32302,
+          32990
+        ],
+        "source_ref": "MINOCC-2017:Company reports:38940",
+        "source_table": "Company reports",
+        "record_id": "SITE_NO 38940",
+        "source_title": "Queensland Mineral Occurrence Data, MINOCC 2017 (Queensland Mineral Occurrence Data, ds000004; digital data version April 2017)",
+        "source_url": "https://geoscience.data.qld.gov.au/dataset/ds000004",
+        "quote": "Company reports: CR 497, CR 2823, CR 12412, CR 12413, CR 15066, CR 30415, CR 31111, CR 32302, CR 32990"
+      }
+    ],
+    "conflicts": [],
+    "not_found": [
+      "closure reason: the indexed sources give a closure year but quote no reason"
+    ],
+    "other_sites_with_same_name": [],
+    "dataset": {
+      "gsq_minocc_fetched": "2026-11-20",
+      "index_built": "2026-11-20",
+      "minocc_2017": {
+        "title": "Queensland Mineral Occurrence Data, MINOCC 2017 (Queensland Mineral Occurrence Data, ds000004; digital data version April 2017)",
+        "url": "https://geoscience.data.qld.gov.au/dataset/ds000004",
+        "licence": "CC BY 4.0 (as listed on the GSQ Open Data Portal / data.qld.gov.au dataset listing); (c) State of Queensland (Department of Natural Resources and Mines). The download's own PDFs state no licence."
+      },
+      "licence_note": "GSQ MINOCC: CC BY 4.0, State of Queensland; evidence records carry their own source licence"
+    }
+  },
+  "rederived_at": "2026-11-22T07:09:06.500Z",
+  "provenance": {
+    "prefix": {
+      "prov": "http://www.w3.org/ns/prov#",
+      "takar": "https://takar-telegraph.vercel.app/ns#",
+      "tg": "https://devnode.telegraphprotocol.com/engine/v1/signal/"
+    },
+    "entity": {
+      "takar:production-minocc-2017-total-ores-prod-38940-1986-2002": {
+        "prov:type": "takar:ProductionFigure",
+        "takar:tonnes": 107.670417,
+        "takar:scope": "site_total",
+        "takar:period": "1986-2002",
+        "prov:label": "Queensland Mineral Occurrence Data, MINOCC 2017 (Queensland Mineral Occurrence Data, ds000004; digital data version April 2017)"
+      },
+      "takar:source-minocc-2017-total-ores-prod-38940": {
+        "prov:type": "takar:CitedSource",
+        "prov:location": "https://geoscience.data.qld.gov.au/dataset/ds000004"
+      },
+      "takar:production-minocc-2017-production-38940-1-1986-1991": {
+        "prov:type": "takar:ProductionFigure",
+        "takar:tonnes": 24.793,
+        "takar:scope": "period",
+        "takar:period": "1986-1991",
+        "prov:label": "Queensland Mineral Occurrence Data, MINOCC 2017 (Queensland Mineral Occurrence Data, ds000004; digital data version April 2017)"
+      },
+      "takar:source-minocc-2017-production-38940-1": {
+        "prov:type": "takar:CitedSource",
+        "prov:location": "https://geoscience.data.qld.gov.au/dataset/ds000004"
+      },
+      "takar:production-minocc-2017-production-38940-2-1991-1991": {
+        "prov:type": "takar:ProductionFigure",
+        "takar:tonnes": 6.115223,
+        "takar:scope": "period",
+        "takar:period": "1991-1991",
+        "prov:label": "Queensland Mineral Occurrence Data, MINOCC 2017 (Queensland Mineral Occurrence Data, ds000004; digital data version April 2017)"
+      },
+      "takar:source-minocc-2017-production-38940-2": {
+        "prov:type": "takar:CitedSource",
+        "prov:location": "https://geoscience.data.qld.gov.au/dataset/ds000004"
+      },
+      "takar:production-minocc-2017-production-38940-3-1992-1992": {
+        "prov:type": "takar:ProductionFigure",
+        "takar:tonnes": 6.719118000000001,
+        "takar:scope": "period",
+        "takar:period": "1992-1992",
+        "prov:label": "Queensland Mineral Occurrence Data, MINOCC 2017 (Queensland Mineral Occurrence Data, ds000004; digital data version April 2017)"
+      },
+      "takar:source-minocc-2017-production-38940-3": {
+        "prov:type": "takar:CitedSource",
+        "prov:location": "https://geoscience.data.qld.gov.au/dataset/ds000004"
+      },
+      "takar:production-minocc-2017-production-38940-4-1993-1993": {
+        "prov:type": "takar:ProductionFigure",
+        "takar:tonnes": 6.823469,
+        "takar:scope": "period",
+        "takar:period": "1993-1993",
+        "prov:label": "Queensland Mineral Occurrence Data, MINOCC 2017 (Queensland Mineral Occurrence Data, ds000004; digital data version April 2017)"
+      },
+      "takar:source-minocc-2017-production-38940-4": {
+        "prov:type": "takar:CitedSource",
+        "prov:location": "https://geoscience.data.qld.gov.au/dataset/ds000004"
+      },
+      "takar:production-minocc-2017-production-38940-5-1994-1994": {
+        "prov:type": "takar:ProductionFigure",
+        "takar:tonnes": 7.26327,
+        "takar:scope": "period",
+        "takar:period": "1994-1994",
+        "prov:label": "Queensland Mineral Occurrence Data, MINOCC 2017 (Queensland Mineral Occurrence Data, ds000004; digital data version April 2017)"
+      },
+      "takar:source-minocc-2017-production-38940-5": {
+        "prov:type": "takar:CitedSource",
+        "prov:location": "https://geoscience.data.qld.gov.au/dataset/ds000004"
+      },
+      "takar:production-minocc-2017-production-38940-6-1995-1995": {
+        "prov:type": "takar:ProductionFigure",
+        "takar:tonnes": 7.376169,
+        "takar:scope": "period",
+        "takar:period": "1995-1995",
+        "prov:label": "Queensland Mineral Occurrence Data, MINOCC 2017 (Queensland Mineral Occurrence Data, ds000004; digital data version April 2017)"
+      },
+      "takar:source-minocc-2017-production-38940-6": {
+        "prov:type": "takar:CitedSource",
+        "prov:location": "https://geoscience.data.qld.gov.au/dataset/ds000004"
+      },
+      "takar:production-minocc-2017-production-38940-7-1996-1996": {
+        "prov:type": "takar:ProductionFigure",
+        "takar:tonnes": 5.9716819999999995,
+        "takar:scope": "period",
+        "takar:period": "1996-1996",
+        "prov:label": "Queensland Mineral Occurrence Data, MINOCC 2017 (Queensland Mineral Occurrence Data, ds000004; digital data version April 2017)"
+      },
+      "takar:source-minocc-2017-production-38940-7": {
+        "prov:type": "takar:CitedSource",
+        "prov:location": "https://geoscience.data.qld.gov.au/dataset/ds000004"
+      },
+      "takar:production-minocc-2017-production-38940-8-1997-1997": {
+        "prov:type": "takar:ProductionFigure",
+        "takar:tonnes": 7.043771,
+        "takar:scope": "period",
+        "takar:period": "1997-1997",
+        "prov:label": "Queensland Mineral Occurrence Data, MINOCC 2017 (Queensland Mineral Occurrence Data, ds000004; digital data version April 2017)"
+      },
+      "takar:source-minocc-2017-production-38940-8": {
+        "prov:type": "takar:CitedSource",
+        "prov:location": "https://geoscience.data.qld.gov.au/dataset/ds000004"
+      },
+      "takar:production-minocc-2017-production-38940-9-1998-1998": {
+        "prov:type": "takar:ProductionFigure",
+        "takar:tonnes": 7.620235,
+        "takar:scope": "period",
+        "takar:period": "1998-1998",
+        "prov:label": "Queensland Mineral Occurrence Data, MINOCC 2017 (Queensland Mineral Occurrence Data, ds000004; digital data version April 2017)"
+      },
+      "takar:source-minocc-2017-production-38940-9": {
+        "prov:type": "takar:CitedSource",
+        "prov:location": "https://geoscience.data.qld.gov.au/dataset/ds000004"
+      },
+      "takar:production-minocc-2017-production-38940-10-1998-1999": {
+        "prov:type": "takar:ProductionFigure",
+        "takar:tonnes": 9.7842,
+        "takar:scope": "period",
+        "takar:period": "1998-1999",
+        "prov:label": "Queensland Mineral Occurrence Data, MINOCC 2017 (Queensland Mineral Occurrence Data, ds000004; digital data version April 2017)"
+      },
+      "takar:source-minocc-2017-production-38940-10": {
+        "prov:type": "takar:CitedSource",
+        "prov:location": "https://geoscience.data.qld.gov.au/dataset/ds000004"
+      },
+      "takar:production-minocc-2017-production-38940-11-1999-2000": {
+        "prov:type": "takar:ProductionFigure",
+        "takar:tonnes": 8.80174,
+        "takar:scope": "period",
+        "takar:period": "1999-2000",
+        "prov:label": "Queensland Mineral Occurrence Data, MINOCC 2017 (Queensland Mineral Occurrence Data, ds000004; digital data version April 2017)"
+      },
+      "takar:source-minocc-2017-production-38940-11": {
+        "prov:type": "takar:CitedSource",
+        "prov:location": "https://geoscience.data.qld.gov.au/dataset/ds000004"
+      },
+      "takar:production-minocc-2017-production-38940-12-2000-2001": {
+        "prov:type": "takar:ProductionFigure",
+        "takar:tonnes": 7.27078,
+        "takar:scope": "period",
+        "takar:period": "2000-2001",
+        "prov:label": "Queensland Mineral Occurrence Data, MINOCC 2017 (Queensland Mineral Occurrence Data, ds000004; digital data version April 2017)"
+      },
+      "takar:source-minocc-2017-production-38940-12": {
+        "prov:type": "takar:CitedSource",
+        "prov:location": "https://geoscience.data.qld.gov.au/dataset/ds000004"
+      },
+      "takar:production-minocc-2017-production-38940-13-2001-2002": {
+        "prov:type": "takar:ProductionFigure",
+        "takar:tonnes": 2.0877600000000003,
+        "takar:scope": "period",
+        "takar:period": "2001-2002",
+        "prov:label": "Queensland Mineral Occurrence Data, MINOCC 2017 (Queensland Mineral Occurrence Data, ds000004; digital data version April 2017)"
+      },
+      "takar:source-minocc-2017-production-38940-13": {
+        "prov:type": "takar:CitedSource",
+        "prov:location": "https://geoscience.data.qld.gov.au/dataset/ds000004"
+      },
+      "takar:tenure-ml-10144": {
+        "prov:type": "takar:Tenure",
+        "prov:label": "ML 10144",
+        "takar:holder": "Newmont Landco Pty Ltd",
+        "takar:status": "Granted",
+        "takar:expiry": "2029-09-30"
+      },
+      "takar:tenure-ml-10148": {
+        "prov:type": "takar:Tenure",
+        "prov:label": "ML 10148",
+        "takar:holder": "Newmont Landco Pty Ltd",
+        "takar:status": "Granted",
+        "takar:expiry": "2029-07-31"
+      },
+      "takar:tenure-ml-10172": {
+        "prov:type": "takar:Tenure",
+        "prov:label": "ML 10172",
+        "takar:holder": "Newmont Landco Pty Ltd",
+        "takar:status": "Granted",
+        "takar:expiry": "2029-04-30"
+      },
+      "takar:tenure-ml-10173": {
+        "prov:type": "takar:Tenure",
+        "prov:label": "ML 10173",
+        "takar:holder": "Newmont Landco Pty Ltd",
+        "takar:status": "Granted",
+        "takar:expiry": "2029-04-30"
+      },
+      "takar:native-title-qc2018-002-registered-claim": {
+        "prov:type": "takar:NativeTitleRecord",
+        "prov:label": "QC2018/002 (registered claim)",
+        "takar:name": "Jangga People #2",
+        "takar:status": "Active"
+      },
+      "takar:native-title-qc2023-001-registered-claim": {
+        "prov:type": "takar:NativeTitleRecord",
+        "prov:label": "QC2023/001 (registered claim)",
+        "takar:name": "Gudjala People #3",
+        "takar:status": "Active"
+      },
+      "takar:native-title-qc2018-002-claim-application": {
+        "prov:type": "takar:NativeTitleRecord",
+        "prov:label": "QC2018/002 (claim application)",
+        "takar:name": "Jangga People #2",
+        "takar:status": "Active"
+      },
+      "takar:native-title-qc2023-001-claim-application": {
+        "prov:type": "takar:NativeTitleRecord",
+        "prov:label": "QC2023/001 (claim application)",
+        "takar:name": "Gudjala People #3",
+        "takar:status": "Active"
+      },
+      "takar:native-title-qc2023-001-cultural-heritage-party": {
+        "prov:type": "takar:NativeTitleRecord",
+        "prov:label": "QC2023/001 (cultural heritage party)",
+        "takar:name": "Gudjala People",
+        "takar:status": "REGISTERED"
+      },
+      "takar:native-title-qc2018-002-cultural-heritage-party": {
+        "prov:type": "takar:NativeTitleRecord",
+        "prov:label": "QC2018/002 (cultural heritage party)",
+        "takar:name": "Jangga People #2",
+        "takar:status": "REGISTERED"
+      },
+      "takar:cross-check-praman": {
+        "prov:type": "takar:CrossCheck",
+        "prov:location": "https://praman-desk.vercel.app/api/gold-rush/aggregate",
+        "prov:value": "no usable consensus figure"
+      },
+      "takar:cross-check-nftking-land": {
+        "prov:type": "takar:CrossCheck",
+        "prov:location": "https://goldrush.up.railway.app/ask?question=land%20and%20rights%20at%20site%2038940",
+        "prov:value": "3 of our 4 tenure IDs within 500 m are also in theirs (6 rows to 2 km); not in theirs: ML 10148 (access-area leases, a register layer their reading does not cover); native title QC2018/002, QC2023/001 at the site in both; 3 expiry date(s) one day apart (ML 10144, ML 10172, ML 10173): the register stores midnight Brisbane time (UTC+10), so a date cut in UTC lands on the day before; ours are read in Brisbane time"
+      },
+      "takar:dossier": {
+        "prov:type": "takar:Dossier",
+        "prov:label": "Mount Leyshon",
+        "prov:generatedAtTime": "2026-11-22T07:09:06.500Z"
+      }
+    },
+    "activity": {
+      "tg:0x68944de83c280ca444a7784eaa4a49ccea52dddfa336143e91ecbda480173de4": {
+        "prov:type": "takar:PaidTelegraphAsk",
+        "takar:intent": "RESEARCH_QUERY_GENERAL",
+        "takar:costUsd": 0.01,
+        "takar:rank": "#13 of 30"
+      },
+      "tg:0x1fa7493e51c2f540a2acf204bc682598bd4ecb8f4d4d20288b40bdcfa2fbdc1e": {
+        "prov:type": "takar:PaidTelegraphAsk",
+        "takar:intent": "RESEARCH_QUERY_GENERAL",
+        "takar:costUsd": 0.01,
+        "takar:rank": "#15 of 30"
+      },
+      "tg:0x11a7dc78b1471d5cb192730cebc7b3da72b75ee56145081d9667a28dcb1b8a18": {
+        "prov:type": "takar:PaidTelegraphAsk",
+        "takar:intent": "RESEARCH_QUERY_GENERAL",
+        "takar:costUsd": 0.01,
+        "takar:rank": "#13 of 30"
+      },
+      "tg:0x537da18e8c257b3ff46e883578d1bb18e97e5af07c77c2dcd2947d9069e1cb58": {
+        "prov:type": "takar:PaidTelegraphAsk",
+        "takar:intent": "RESEARCH_QUERY_GENERAL",
+        "takar:costUsd": 0.01,
+        "takar:rank": null
+      },
+      "takar:read-tenure": {
+        "prov:type": "takar:DirectRegisterRead",
+        "prov:location": "https://spatial-gis.information.qld.gov.au/arcgis/rest/services/Economy/MinesPermitsCurrent/MapServer",
+        "prov:startedAtTime": "2026-11-22T07:09:05.038Z",
+        "prov:label": "Queensland resource authorities within 500 m"
+      },
+      "takar:read-native-title": {
+        "prov:type": "takar:DirectRegisterRead",
+        "prov:location": "https://services2.arcgis.com/rzk7fNEt0xoEp3cX/arcgis/rest/services/NNTT_Custodial_AGOL/FeatureServer (National Native Title Tribunal)",
+        "prov:startedAtTime": "2026-11-21T18:46:18.958Z",
+        "prov:label": "Native title and cultural heritage at the site point"
+      }
+    },
+    "agent": {
+      "takar:takar": {
+        "prov:type": "prov:SoftwareAgent",
+        "prov:label": "Takar dossier builder (lib/dossier.mjs)"
+      },
+      "takar:miner-7310050": {
+        "prov:type": "prov:SoftwareAgent",
+        "prov:label": "Gold Rush Queensland Mine History (Telegraph miner 7310050)"
+      },
+      "takar:miner-64176": {
+        "prov:type": "prov:SoftwareAgent",
+        "prov:label": "OathCast Queensland Gold Mines (Telegraph miner 64176)"
+      },
+      "takar:publisher-queensland-government-department-of-resources": {
+        "prov:type": "prov:Organization",
+        "prov:label": "Queensland Government (Department of Resources)"
+      },
+      "takar:publisher-national-native-title-tribunal-and-queensland-government": {
+        "prov:type": "prov:Organization",
+        "prov:label": "National Native Title Tribunal and Queensland Government"
+      },
+      "takar:team-praman": {
+        "prov:type": "prov:SoftwareAgent",
+        "prov:label": "Praman Desk Gold Rush arbitrator (another hackathon team)"
+      },
+      "takar:team-nftking-land": {
+        "prov:type": "prov:SoftwareAgent",
+        "prov:label": "goldrush-qld-history land and rights, NFT KING (another hackathon team)"
+      }
+    },
+    "wasGeneratedBy": {
+      "_:r7": {
+        "prov:entity": "takar:production-minocc-2017-total-ores-prod-38940-1986-2002",
+        "prov:activity": "tg:0x68944de83c280ca444a7784eaa4a49ccea52dddfa336143e91ecbda480173de4"
+      },
+      "_:r9": {
+        "prov:entity": "takar:production-minocc-2017-production-38940-1-1986-1991",
+        "prov:activity": "tg:0x68944de83c280ca444a7784eaa4a49ccea52dddfa336143e91ecbda480173de4"
+      },
+      "_:r11": {
+        "prov:entity": "takar:production-minocc-2017-production-38940-2-1991-1991",
+        "prov:activity": "tg:0x68944de83c280ca444a7784eaa4a49ccea52dddfa336143e91ecbda480173de4"
+      },
+      "_:r13": {
+        "prov:entity": "takar:production-minocc-2017-production-38940-3-1992-1992",
+        "prov:activity": "tg:0x68944de83c280ca444a7784eaa4a49ccea52dddfa336143e91ecbda480173de4"
+      },
+      "_:r15": {
+        "prov:entity": "takar:production-minocc-2017-production-38940-4-1993-1993",
+        "prov:activity": "tg:0x68944de83c280ca444a7784eaa4a49ccea52dddfa336143e91ecbda480173de4"
+      },
+      "_:r17": {
+        "prov:entity": "takar:production-minocc-2017-production-38940-5-1994-1994",
+        "prov:activity": "tg:0x68944de83c280ca444a7784eaa4a49ccea52dddfa336143e91ecbda480173de4"
+      },
+      "_:r19": {
+        "prov:entity": "takar:production-minocc-2017-production-38940-6-1995-1995",
+        "prov:activity": "tg:0x68944de83c280ca444a7784eaa4a49ccea52dddfa336143e91ecbda480173de4"
+      },
+      "_:r21": {
+        "prov:entity": "takar:production-minocc-2017-production-38940-7-1996-1996",
+        "prov:activity": "tg:0x68944de83c280ca444a7784eaa4a49ccea52dddfa336143e91ecbda480173de4"
+      },
+      "_:r23": {
+        "prov:entity": "takar:production-minocc-2017-production-38940-8-1997-1997",
+        "prov:activity": "tg:0x68944de83c280ca444a7784eaa4a49ccea52dddfa336143e91ecbda480173de4"
+      },
+      "_:r25": {
+        "prov:entity": "takar:production-minocc-2017-production-38940-9-1998-1998",
+        "prov:activity": "tg:0x68944de83c280ca444a7784eaa4a49ccea52dddfa336143e91ecbda480173de4"
+      },
+      "_:r27": {
+        "prov:entity": "takar:production-minocc-2017-production-38940-10-1998-1999",
+        "prov:activity": "tg:0x68944de83c280ca444a7784eaa4a49ccea52dddfa336143e91ecbda480173de4"
+      },
+      "_:r29": {
+        "prov:entity": "takar:production-minocc-2017-production-38940-11-1999-2000",
+        "prov:activity": "tg:0x68944de83c280ca444a7784eaa4a49ccea52dddfa336143e91ecbda480173de4"
+      },
+      "_:r31": {
+        "prov:entity": "takar:production-minocc-2017-production-38940-12-2000-2001",
+        "prov:activity": "tg:0x68944de83c280ca444a7784eaa4a49ccea52dddfa336143e91ecbda480173de4"
+      },
+      "_:r33": {
+        "prov:entity": "takar:production-minocc-2017-production-38940-13-2001-2002",
+        "prov:activity": "tg:0x68944de83c280ca444a7784eaa4a49ccea52dddfa336143e91ecbda480173de4"
+      },
+      "_:r35": {
+        "prov:entity": "takar:tenure-ml-10144",
+        "prov:activity": "takar:read-tenure"
+      },
+      "_:r37": {
+        "prov:entity": "takar:tenure-ml-10148",
+        "prov:activity": "takar:read-tenure"
+      },
+      "_:r39": {
+        "prov:entity": "takar:tenure-ml-10172",
+        "prov:activity": "takar:read-tenure"
+      },
+      "_:r41": {
+        "prov:entity": "takar:tenure-ml-10173",
+        "prov:activity": "takar:read-tenure"
+      },
+      "_:r44": {
+        "prov:entity": "takar:native-title-qc2018-002-registered-claim",
+        "prov:activity": "takar:read-native-title"
+      },
+      "_:r46": {
+        "prov:entity": "takar:native-title-qc2023-001-registered-claim",
+        "prov:activity": "takar:read-native-title"
+      },
+      "_:r48": {
+        "prov:entity": "takar:native-title-qc2018-002-claim-application",
+        "prov:activity": "takar:read-native-title"
+      },
+      "_:r50": {
+        "prov:entity": "takar:native-title-qc2023-001-claim-application",
+        "prov:activity": "takar:read-native-title"
+      },
+      "_:r52": {
+        "prov:entity": "takar:native-title-qc2023-001-cultural-heritage-party",
+        "prov:activity": "takar:read-native-title"
+      },
+      "_:r54": {
+        "prov:entity": "takar:native-title-qc2018-002-cultural-heritage-party",
+        "prov:activity": "takar:read-native-title"
+      }
+    },
+    "wasAssociatedWith": {
+      "_:r1": {
+        "prov:activity": "tg:0x68944de83c280ca444a7784eaa4a49ccea52dddfa336143e91ecbda480173de4",
+        "prov:agent": "takar:miner-7310050"
+      },
+      "_:r2": {
+        "prov:activity": "tg:0x1fa7493e51c2f540a2acf204bc682598bd4ecb8f4d4d20288b40bdcfa2fbdc1e",
+        "prov:agent": "takar:miner-64176"
+      },
+      "_:r3": {
+        "prov:activity": "tg:0x11a7dc78b1471d5cb192730cebc7b3da72b75ee56145081d9667a28dcb1b8a18",
+        "prov:agent": "takar:miner-7310050"
+      },
+      "_:r4": {
+        "prov:activity": "tg:0x537da18e8c257b3ff46e883578d1bb18e97e5af07c77c2dcd2947d9069e1cb58",
+        "prov:agent": "takar:miner-7310050"
+      },
+      "_:r5": {
+        "prov:activity": "tg:0x537da18e8c257b3ff46e883578d1bb18e97e5af07c77c2dcd2947d9069e1cb58",
+        "prov:agent": "takar:miner-7310050"
+      },
+      "_:r34": {
+        "prov:activity": "takar:read-tenure",
+        "prov:agent": "takar:takar"
+      },
+      "_:r43": {
+        "prov:activity": "takar:read-native-title",
+        "prov:agent": "takar:takar"
+      }
+    },
+    "wasDerivedFrom": {
+      "_:r6": {
+        "prov:generatedEntity": "takar:production-minocc-2017-total-ores-prod-38940-1986-2002",
+        "prov:usedEntity": "takar:source-minocc-2017-total-ores-prod-38940"
+      },
+      "_:r8": {
+        "prov:generatedEntity": "takar:production-minocc-2017-production-38940-1-1986-1991",
+        "prov:usedEntity": "takar:source-minocc-2017-production-38940-1"
+      },
+      "_:r10": {
+        "prov:generatedEntity": "takar:production-minocc-2017-production-38940-2-1991-1991",
+        "prov:usedEntity": "takar:source-minocc-2017-production-38940-2"
+      },
+      "_:r12": {
+        "prov:generatedEntity": "takar:production-minocc-2017-production-38940-3-1992-1992",
+        "prov:usedEntity": "takar:source-minocc-2017-production-38940-3"
+      },
+      "_:r14": {
+        "prov:generatedEntity": "takar:production-minocc-2017-production-38940-4-1993-1993",
+        "prov:usedEntity": "takar:source-minocc-2017-production-38940-4"
+      },
+      "_:r16": {
+        "prov:generatedEntity": "takar:production-minocc-2017-production-38940-5-1994-1994",
+        "prov:usedEntity": "takar:source-minocc-2017-production-38940-5"
+      },
+      "_:r18": {
+        "prov:generatedEntity": "takar:production-minocc-2017-production-38940-6-1995-1995",
+        "prov:usedEntity": "takar:source-minocc-2017-production-38940-6"
+      },
+      "_:r20": {
+        "prov:generatedEntity": "takar:production-minocc-2017-production-38940-7-1996-1996",
+        "prov:usedEntity": "takar:source-minocc-2017-production-38940-7"
+      },
+      "_:r22": {
+        "prov:generatedEntity": "takar:production-minocc-2017-production-38940-8-1997-1997",
+        "prov:usedEntity": "takar:source-minocc-2017-production-38940-8"
+      },
+      "_:r24": {
+        "prov:generatedEntity": "takar:production-minocc-2017-production-38940-9-1998-1998",
+        "prov:usedEntity": "takar:source-minocc-2017-production-38940-9"
+      },
+      "_:r26": {
+        "prov:generatedEntity": "takar:production-minocc-2017-production-38940-10-1998-1999",
+        "prov:usedEntity": "takar:source-minocc-2017-production-38940-10"
+      },
+      "_:r28": {
+        "prov:generatedEntity": "takar:production-minocc-2017-production-38940-11-1999-2000",
+        "prov:usedEntity": "takar:source-minocc-2017-production-38940-11"
+      },
+      "_:r30": {
+        "prov:generatedEntity": "takar:production-minocc-2017-production-38940-12-2000-2001",
+        "prov:usedEntity": "takar:source-minocc-2017-production-38940-12"
+      },
+      "_:r32": {
+        "prov:generatedEntity": "takar:production-minocc-2017-production-38940-13-2001-2002",
+        "prov:usedEntity": "takar:source-minocc-2017-production-38940-13"
+      },
+      "_:r59": {
+        "prov:generatedEntity": "takar:dossier",
+        "prov:usedEntity": "takar:production-minocc-2017-total-ores-prod-38940-1986-2002"
+      },
+      "_:r60": {
+        "prov:generatedEntity": "takar:dossier",
+        "prov:usedEntity": "takar:source-minocc-2017-total-ores-prod-38940"
+      },
+      "_:r61": {
+        "prov:generatedEntity": "takar:dossier",
+        "prov:usedEntity": "takar:production-minocc-2017-production-38940-1-1986-1991"
+      },
+      "_:r62": {
+        "prov:generatedEntity": "takar:dossier",
+        "prov:usedEntity": "takar:source-minocc-2017-production-38940-1"
+      },
+      "_:r63": {
+        "prov:generatedEntity": "takar:dossier",
+        "prov:usedEntity": "takar:production-minocc-2017-production-38940-2-1991-1991"
+      },
+      "_:r64": {
+        "prov:generatedEntity": "takar:dossier",
+        "prov:usedEntity": "takar:source-minocc-2017-production-38940-2"
+      },
+      "_:r65": {
+        "prov:generatedEntity": "takar:dossier",
+        "prov:usedEntity": "takar:production-minocc-2017-production-38940-3-1992-1992"
+      },
+      "_:r66": {
+        "prov:generatedEntity": "takar:dossier",
+        "prov:usedEntity": "takar:source-minocc-2017-production-38940-3"
+      },
+      "_:r67": {
+        "prov:generatedEntity": "takar:dossier",
+        "prov:usedEntity": "takar:production-minocc-2017-production-38940-4-1993-1993"
+      },
+      "_:r68": {
+        "prov:generatedEntity": "takar:dossier",
+        "prov:usedEntity": "takar:source-minocc-2017-production-38940-4"
+      },
+      "_:r69": {
+        "prov:generatedEntity": "takar:dossier",
+        "prov:usedEntity": "takar:production-minocc-2017-production-38940-5-1994-1994"
+      },
+      "_:r70": {
+        "prov:generatedEntity": "takar:dossier",
+        "prov:usedEntity": "takar:source-minocc-2017-production-38940-5"
+      },
+      "_:r71": {
+        "prov:generatedEntity": "takar:dossier",
+        "prov:usedEntity": "takar:production-minocc-2017-production-38940-6-1995-1995"
+      },
+      "_:r72": {
+        "prov:generatedEntity": "takar:dossier",
+        "prov:usedEntity": "takar:source-minocc-2017-production-38940-6"
+      },
+      "_:r73": {
+        "prov:generatedEntity": "takar:dossier",
+        "prov:usedEntity": "takar:production-minocc-2017-production-38940-7-1996-1996"
+      },
+      "_:r74": {
+        "prov:generatedEntity": "takar:dossier",
+        "prov:usedEntity": "takar:source-minocc-2017-production-38940-7"
+      },
+      "_:r75": {
+        "prov:generatedEntity": "takar:dossier",
+        "prov:usedEntity": "takar:production-minocc-2017-production-38940-8-1997-1997"
+      },
+      "_:r76": {
+        "prov:generatedEntity": "takar:dossier",
+        "prov:usedEntity": "takar:source-minocc-2017-production-38940-8"
+      },
+      "_:r77": {
+        "prov:generatedEntity": "takar:dossier",
+        "prov:usedEntity": "takar:production-minocc-2017-production-38940-9-1998-1998"
+      },
+      "_:r78": {
+        "prov:generatedEntity": "takar:dossier",
+        "prov:usedEntity": "takar:source-minocc-2017-production-38940-9"
+      },
+      "_:r79": {
+        "prov:generatedEntity": "takar:dossier",
+        "prov:usedEntity": "takar:production-minocc-2017-production-38940-10-1998-1999"
+      },
+      "_:r80": {
+        "prov:generatedEntity": "takar:dossier",
+        "prov:usedEntity": "takar:source-minocc-2017-production-38940-10"
+      },
+      "_:r81": {
+        "prov:generatedEntity": "takar:dossier",
+        "prov:usedEntity": "takar:production-minocc-2017-production-38940-11-1999-2000"
+      },
+      "_:r82": {
+        "prov:generatedEntity": "takar:dossier",
+        "prov:usedEntity": "takar:source-minocc-2017-production-38940-11"
+      },
+      "_:r83": {
+        "prov:generatedEntity": "takar:dossier",
+        "prov:usedEntity": "takar:production-minocc-2017-production-38940-12-2000-2001"
+      },
+      "_:r84": {
+        "prov:generatedEntity": "takar:dossier",
+        "prov:usedEntity": "takar:source-minocc-2017-production-38940-12"
+      },
+      "_:r85": {
+        "prov:generatedEntity": "takar:dossier",
+        "prov:usedEntity": "takar:production-minocc-2017-production-38940-13-2001-2002"
+      },
+      "_:r86": {
+        "prov:generatedEntity": "takar:dossier",
+        "prov:usedEntity": "takar:source-minocc-2017-production-38940-13"
+      },
+      "_:r87": {
+        "prov:generatedEntity": "takar:dossier",
+        "prov:usedEntity": "takar:tenure-ml-10144"
+      },
+      "_:r88": {
+        "prov:generatedEntity": "takar:dossier",
+        "prov:usedEntity": "takar:tenure-ml-10148"
+      },
+      "_:r89": {
+        "prov:generatedEntity": "takar:dossier",
+        "prov:usedEntity": "takar:tenure-ml-10172"
+      },
+      "_:r90": {
+        "prov:generatedEntity": "takar:dossier",
+        "prov:usedEntity": "takar:tenure-ml-10173"
+      },
+      "_:r91": {
+        "prov:generatedEntity": "takar:dossier",
+        "prov:usedEntity": "takar:native-title-qc2018-002-registered-claim"
+      },
+      "_:r92": {
+        "prov:generatedEntity": "takar:dossier",
+        "prov:usedEntity": "takar:native-title-qc2023-001-registered-claim"
+      },
+      "_:r93": {
+        "prov:generatedEntity": "takar:dossier",
+        "prov:usedEntity": "takar:native-title-qc2018-002-claim-application"
+      },
+      "_:r94": {
+        "prov:generatedEntity": "takar:dossier",
+        "prov:usedEntity": "takar:native-title-qc2023-001-claim-application"
+      },
+      "_:r95": {
+        "prov:generatedEntity": "takar:dossier",
+        "prov:usedEntity": "takar:native-title-qc2023-001-cultural-heritage-party"
+      },
+      "_:r96": {
+        "prov:generatedEntity": "takar:dossier",
+        "prov:usedEntity": "takar:native-title-qc2018-002-cultural-heritage-party"
+      },
+      "_:r97": {
+        "prov:generatedEntity": "takar:dossier",
+        "prov:usedEntity": "takar:cross-check-praman"
+      },
+      "_:r98": {
+        "prov:generatedEntity": "takar:dossier",
+        "prov:usedEntity": "takar:cross-check-nftking-land"
+      }
+    },
+    "wasAttributedTo": {
+      "_:r36": {
+        "prov:entity": "takar:tenure-ml-10144",
+        "prov:agent": "takar:publisher-queensland-government-department-of-resources"
+      },
+      "_:r38": {
+        "prov:entity": "takar:tenure-ml-10148",
+        "prov:agent": "takar:publisher-queensland-government-department-of-resources"
+      },
+      "_:r40": {
+        "prov:entity": "takar:tenure-ml-10172",
+        "prov:agent": "takar:publisher-queensland-government-department-of-resources"
+      },
+      "_:r42": {
+        "prov:entity": "takar:tenure-ml-10173",
+        "prov:agent": "takar:publisher-queensland-government-department-of-resources"
+      },
+      "_:r45": {
+        "prov:entity": "takar:native-title-qc2018-002-registered-claim",
+        "prov:agent": "takar:publisher-national-native-title-tribunal-and-queensland-government"
+      },
+      "_:r47": {
+        "prov:entity": "takar:native-title-qc2023-001-registered-claim",
+        "prov:agent": "takar:publisher-national-native-title-tribunal-and-queensland-government"
+      },
+      "_:r49": {
+        "prov:entity": "takar:native-title-qc2018-002-claim-application",
+        "prov:agent": "takar:publisher-national-native-title-tribunal-and-queensland-government"
+      },
+      "_:r51": {
+        "prov:entity": "takar:native-title-qc2023-001-claim-application",
+        "prov:agent": "takar:publisher-national-native-title-tribunal-and-queensland-government"
+      },
+      "_:r53": {
+        "prov:entity": "takar:native-title-qc2023-001-cultural-heritage-party",
+        "prov:agent": "takar:publisher-national-native-title-tribunal-and-queensland-government"
+      },
+      "_:r55": {
+        "prov:entity": "takar:native-title-qc2018-002-cultural-heritage-party",
+        "prov:agent": "takar:publisher-national-native-title-tribunal-and-queensland-government"
+      },
+      "_:r56": {
+        "prov:entity": "takar:cross-check-praman",
+        "prov:agent": "takar:team-praman"
+      },
+      "_:r57": {
+        "prov:entity": "takar:cross-check-nftking-land",
+        "prov:agent": "takar:team-nftking-land"
+      },
+      "_:r58": {
+        "prov:entity": "takar:dossier",
+        "prov:agent": "takar:takar"
+      }
+    },
+    "summary": {
+      "entities": 41,
+      "activities": 6,
+      "agents": 7,
+      "paid_asks": 5
+    }
+  },
+  "attestation": {
+    "algorithm": "ed25519",
+    "sha256": "0c4414e4461cafedf41268db1c0e98adcb08e3a0dcc88e59fce75700cb7f2df2",
+    "signature": "aZ/+orkeRuakNq9uYuu7qXfDdflTiMZScYS4YEMSpzG7tmaAAIGCnUqYlIkS/cYTD0ABfDuTmN+bXYdmWAqDBw==",
+    "public_key": "MCowBQYDK2VwAyEA3Hx7R/RFow5HcbXTPXlbw0gS4eX7xliuos4D9uyQa5I="
+  }
+}

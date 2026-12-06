@@ -1,0 +1,2910 @@
+{
+  "title": "Gold Rush dossier: Mount Morgan",
+  "method": "Telegraph miners asked directly by id; structured rows from goldrush-qld-history's registered endpoint, tied to the paid answer; checks by Takar (lib/dossier.mjs). Figures are never merged or estimated.",
+  "generated_at": "2026-11-21T16:14:19.801Z",
+  "network": "Ethereum Sepolia testnet (test USDC)",
+  "dossier": {
+    "mine": "Mount Morgan",
+    "identity": {
+      "history_site_no": 494270,
+      "survey_site_no": 494270,
+      "same_site": true,
+      "name": "Mount Morgan",
+      "location": "36 KM SOUTH-WEST OF ROCKHAMPTON, 90KM WNW OF GLADSTONE.",
+      "status": "ABANDONED MINE",
+      "nearby_workings": 37,
+      "size_band": ">150 TONNES"
+    },
+    "production": {
+      "gold": [
+        {
+          "t": 250,
+          "amount": 250,
+          "unit": "t",
+          "from": 1882,
+          "to": 1990,
+          "entity": "Mount Morgan mine",
+          "scope": "site_total",
+          "source": "QLDGOV-MM",
+          "source_title": "Mount Morgan mine - abandoned mine remediation project (Queensland Government)",
+          "source_url": "https://www.qld.gov.au/environment/land/management/abandoned-mines/remediation-projects/mount-morgan",
+          "record": null,
+          "quote": "with about 250 tonnes of gold and 360,000 tonnes of copper extracted from the mine"
+        },
+        {
+          "t": 262,
+          "amount": 262,
+          "unit": "t",
+          "from": 1882,
+          "to": 1981,
+          "entity": "Mount Morgan mine",
+          "scope": "site_total",
+          "source": "WP-MM",
+          "source_title": "Mount Morgan Mine (Wikipedia), revision 1368226293 of 2026-08-07",
+          "source_url": "https://en.wikipedia.org/w/index.php?title=Mount_Morgan_Mine&oldid=1368226293",
+          "record": null,
+          "quote": "the mine yielded approximately 262 metric tons"
+        },
+        {
+          "t": 294.056,
+          "amount": 294056,
+          "unit": "kg",
+          "from": null,
+          "to": 1990,
+          "entity": "Mount Morgan",
+          "scope": "site_total",
+          "source": "MINOCC-2017:Total_Ores_Prod:494270",
+          "source_title": "Queensland Mineral Occurrence Data, MINOCC 2017 (Queensland Mineral Occurrence Data, ds000004; digital data version April 2017)",
+          "source_url": "https://geoscience.data.qld.gov.au/dataset/ds000004",
+          "record": "SITE_NO 494270",
+          "quote": "Total_Ores_Prod: 294056 KG Au 36842 KG Ag 360616 T Cu (Ore Amount 102000000 tonnes)",
+          "derived_to": true
+        },
+        {
+          "t": 1.835,
+          "amount": 1835,
+          "unit": "kg",
+          "from": null,
+          "to": null,
+          "entity": "Mount Morgan",
+          "scope": "period",
+          "source": "MINOCC-2017:Production:494270:1",
+          "source_title": "Queensland Mineral Occurrence Data, MINOCC 2017 (Queensland Mineral Occurrence Data, ds000004; digital data version April 2017)",
+          "source_url": "https://geoscience.data.qld.gov.au/dataset/ds000004",
+          "record": "SITE_NO 494270, row 1",
+          "quote": "Production: 1835 KG GOLD BULLION (Ore Amount T; Ore Type OXIDE ORE)"
+        },
+        {
+          "t": 157.273,
+          "amount": 157273,
+          "unit": "kg",
+          "from": null,
+          "to": 1927,
+          "entity": "Mount Morgan",
+          "scope": "period",
+          "source": "MINOCC-2017:Production:494270:2",
+          "source_title": "Queensland Mineral Occurrence Data, MINOCC 2017 (Queensland Mineral Occurrence Data, ds000004; digital data version April 2017)",
+          "source_url": "https://geoscience.data.qld.gov.au/dataset/ds000004",
+          "record": "SITE_NO 494270, row 2",
+          "quote": "Production: 157273 KG GOLD BULLION 116175 T COPPER MATTE (Ore Amount 8600000 T; Ore Type SULPHIDE ORE)"
+        },
+        {
+          "t": 78.788,
+          "amount": 78788,
+          "unit": "kg",
+          "from": 1929,
+          "to": 1982,
+          "entity": "Mount Morgan",
+          "scope": "period",
+          "source": "MINOCC-2017:Production:494270:3",
+          "source_title": "Queensland Mineral Occurrence Data, MINOCC 2017 (Queensland Mineral Occurrence Data, ds000004; digital data version April 2017)",
+          "source_url": "https://geoscience.data.qld.gov.au/dataset/ds000004",
+          "record": "SITE_NO 494270, row 3",
+          "quote": "Production: 78788 KG GOLD FINE 244441 T COPPER MATTE 36842 KG SILVER METAL 568000 T PYRITE METALLURGICAL ORE (Ore Amount 41400000 T; Ore Type SULPHIDE ORE)"
+        },
+        {
+          "t": 56.160000000000004,
+          "amount": 56160,
+          "unit": "kg",
+          "from": 1983,
+          "to": 1990,
+          "entity": "Mount Morgan",
+          "scope": "period",
+          "source": "MINOCC-2017:Production:494270:4",
+          "source_title": "Queensland Mineral Occurrence Data, MINOCC 2017 (Queensland Mineral Occurrence Data, ds000004; digital data version April 2017)",
+          "source_url": "https://geoscience.data.qld.gov.au/dataset/ds000004",
+          "record": "SITE_NO 494270, row 4",
+          "quote": "Production: 56160 KG GOLD BULLION 1.08 G/T (Ore Amount 52000000 T; Ore Type DUMP)"
+        }
+      ],
+      "sums": [
+        {
+          "register": "MINOCC-2017",
+          "rows": 4,
+          "sum_t": 294.1,
+          "site_total_t": 294.1,
+          "consistent": true,
+          "to": 1990
+        }
+      ],
+      "pairs": [
+        {
+          "a": "QLDGOV-MM",
+          "b": "WP-MM",
+          "relation": "close",
+          "why": "within 5% (250 t and 262 t) over different periods (1882–1990 and 1882–1981); the shorter period reports slightly more, so they may count differently"
+        },
+        {
+          "a": "QLDGOV-MM",
+          "b": "MINOCC-2017:Total_Ores_Prod:494270",
+          "relation": "conflict",
+          "why": "same period (1882–1990), 250 t against 294.1 t, 15% apart. Candidate explanation: MINOCC-2017 includes 56.2 t from dumps or tailings (1983–1990); without it, 237.9 t, 5% from 250 t. Needs the record to confirm"
+        },
+        {
+          "a": "WP-MM",
+          "b": "MINOCC-2017:Total_Ores_Prod:494270",
+          "relation": "not comparable",
+          "why": "different periods (1882–1981 and ?–1990)"
+        }
+      ],
+      "cumulative": [
+        {
+          "register": "MINOCC-2017",
+          "to": 1990,
+          "cumulative_t": 294.1,
+          "against": "QLDGOV-MM",
+          "against_t": 250
+        },
+        {
+          "register": "MINOCC-2017",
+          "to": 1982,
+          "cumulative_t": 237.9,
+          "against": "WP-MM",
+          "against_t": 262
+        }
+      ],
+      "band": {
+        "band": "giant, over 150 t",
+        "range_t": [
+          150,
+          null
+        ],
+        "total_t": 294.1,
+        "consistent": true
+      },
+      "band_source": "OathCast (live MINOCC)"
+    },
+    "closures": [
+      {
+        "year": 1927,
+        "sources": [
+          {
+            "source": "WP-MM",
+            "title": "Mount Morgan Mine (Wikipedia), revision 1368226293 of 2026-08-07",
+            "url": "https://en.wikipedia.org/w/index.php?title=Mount_Morgan_Mine&oldid=1368226293",
+            "quote": "until 1927 when fire destroyed underground workings",
+            "entity": "Mount Morgan Gold Mining Company underground workings"
+          }
+        ],
+        "reasons": [
+          {
+            "text": "The Mount Morgan Gold Mining Company Limited operated using underground mining methods until 1927 when fire destroyed underground workings. The company deliberately flooded its underground workings in response to the fire and went into liquidation.",
+            "cls": "not geological (fire)",
+            "source": "WP-MM"
+          }
+        ],
+        "status": "single source",
+        "reason": [
+          {
+            "text": "The Mount Morgan Gold Mining Company Limited operated using underground mining methods until 1927 when fire destroyed underground workings. The company deliberately flooded its underground workings in response to the fire and went into liquidation.",
+            "cls": "not geological (fire)",
+            "source": "WP-MM"
+          }
+        ]
+      },
+      {
+        "year": 1981,
+        "sources": [
+          {
+            "source": "WP-MM",
+            "title": "Mount Morgan Mine (Wikipedia), revision 1368226293 of 2026-08-07",
+            "url": "https://en.wikipedia.org/w/index.php?title=Mount_Morgan_Mine&oldid=1368226293",
+            "quote": "until it reached the end of its ore body in 1981",
+            "entity": "Mount Morgan mine"
+          }
+        ],
+        "reasons": [
+          {
+            "text": "Mount Morgan Limited progressively scaled back its workforce and operations until it reached the end of its ore body in 1981.",
+            "cls": "geological exhaustion",
+            "source": "WP-MM"
+          }
+        ],
+        "status": "single source",
+        "reason": [
+          {
+            "text": "Mount Morgan Limited progressively scaled back its workforce and operations until it reached the end of its ore body in 1981.",
+            "cls": "geological exhaustion",
+            "source": "WP-MM"
+          }
+        ]
+      },
+      {
+        "year": 1990,
+        "sources": [
+          {
+            "source": "QLDGOV-MM",
+            "title": "Mount Morgan mine - abandoned mine remediation project (Queensland Government)",
+            "url": "https://www.qld.gov.au/environment/land/management/abandoned-mines/remediation-projects/mount-morgan",
+            "quote": "with its mining operations continuing until November 1990",
+            "entity": "Mount Morgan mine"
+          },
+          {
+            "source": "MINOCC-2017:MineHist:494270:6",
+            "title": "Queensland Mineral Occurrence Data, MINOCC 2017 (Queensland Mineral Occurrence Data, ds000004; digital data version April 2017)",
+            "url": "https://geoscience.data.qld.gov.au/dataset/ds000004",
+            "quote": "MineHist #6: Start Year 1981, End Year 1990, Tailings retreated by Mount Morgan Ltd.",
+            "entity": "Mount Morgan"
+          }
+        ],
+        "reasons": [],
+        "status": "two sources",
+        "reason": "no source states a reason"
+      }
+    ],
+    "years_worked": [
+      {
+        "periods": [
+          {
+            "seq": 1,
+            "start_year": 1882,
+            "end_year": 1903,
+            "comment": "Mining by a variety of owners the most famous being W.K.D'Arcy who with the wealth generated from Mount Morgan went on to discover oil in Iran (Persia) and formed British Petroleum.",
+            "mine_life_flag": null
+          },
+          {
+            "seq": 2,
+            "start_year": 1903,
+            "end_year": null,
+            "comment": "First smelter built and mining focused on the copper ore.",
+            "mine_life_flag": null
+          },
+          {
+            "seq": 3,
+            "start_year": 1925,
+            "end_year": 1927,
+            "comment": "Mine workings devastated by fire in 1925 and in conjunction with worker unrest mine closed in 1927",
+            "mine_life_flag": null
+          },
+          {
+            "seq": 4,
+            "start_year": 1929,
+            "end_year": 1968,
+            "comment": "Mine reopen using opencut mining techniques.",
+            "mine_life_flag": null
+          },
+          {
+            "seq": 5,
+            "start_year": 1968,
+            "end_year": 1981,
+            "comment": "Peko-Wallsend purchased the mine and continued mining operations until July 1981.",
+            "mine_life_flag": null
+          },
+          {
+            "seq": 6,
+            "start_year": 1981,
+            "end_year": 1990,
+            "comment": "Tailings retreated by Mount Morgan Ltd.",
+            "mine_life_flag": null
+          },
+          {
+            "seq": 7,
+            "start_year": 1882,
+            "end_year": null,
+            "comment": "Discovery",
+            "mine_life_flag": null
+          }
+        ],
+        "entity": "Mount Morgan",
+        "source_ref": "MINOCC-2017:MineHist:494270",
+        "source_table": "MineHist",
+        "record_id": "SITE_NO 494270",
+        "source_title": "Queensland Mineral Occurrence Data, MINOCC 2017 (Queensland Mineral Occurrence Data, ds000004; digital data version April 2017)",
+        "source_url": "https://geoscience.data.qld.gov.au/dataset/ds000004",
+        "quote": "MineHist: #1: 1882-1903 Mining by a variety of owners the most famous being W.K.D'Arcy who with the wealth generated from Mount Morgan went on to discover oil in Iran (Persia) and formed British Petroleum. | #2: 1903-? First smelter built and mining focused on the copper ore. | #3: 1925-1927 Mine workings devastated by fire in 1925 and in conjunction with worker unrest mine closed in 1927 | #4: 1929-1968 Mine reopen using opencut mining techniques. | #5: 1968-1981 Peko-Wallsend purchased the mine and continued mining operations until July 1981. | #6: 1981-1990 Tailings retreated by Mount Morgan Ltd. | #7: 1882-? Discovery"
+      }
+    ],
+    "ownership": [
+      {
+        "owner": "Norton Gold Fields Limited",
+        "role": "principal holder of mining lease 5589, mining lease 5602, mining lease 5608, mining lease 5609, mining lease 5612, mining lease 5613, mining lease 5616, mining lease 5618, mining lease 5620, mining lease 5623, mining lease 5624, mining lease 5625, mining lease 5633, mining lease 5634, mining lease 5659, mining lease 5660, mining lease 6692 (MINOCC Tenure table, as at the 2017 release; no dates recorded)",
+        "from": null,
+        "to": null,
+        "entity": "Mount Morgan",
+        "source": "MINOCC-2017:Tenure:494270",
+        "quote": "Tenure: Principal Holder Name NORTON GOLD FIELDS LIMITED; MINING LEASE 5589, MINING LEASE 5602, MINING LEASE 5608, MINING LEASE 5609, MINING LEASE 5612, MINING LEASE 5613, MINING LEASE 5616, MINING LEASE 5618, MINING LEASE 5620, MINING LEASE 5623, MINING LEASE 5624, MINING LEASE 5625, MINING LEASE 5633, MINING LEASE 5634, MINING LEASE 5659, MINING LEASE 5660, MINING LEASE 6692"
+      },
+      {
+        "owner": "Heritage Minerals Pty Ltd",
+        "role": "company listed by Geoscience Australia (status: historic mine)",
+        "from": null,
+        "to": null,
+        "entity": "Mount Morgan",
+        "source": "GA-MINERALDEPOSITS-333486",
+        "quote": "COMPANIES: Heritage Minerals Pty Ltd"
+      },
+      {
+        "owner": "Heritage Minerals Pty Ltd",
+        "role": "mining lease holder (transfer of mining leases in 2020)",
+        "from": 2020,
+        "to": null,
+        "entity": "Mount Morgan mine",
+        "source": "QLDGOV-MM",
+        "quote": "as part of the transfer of mining leases to Heritage Minerals in 2020"
+      },
+      {
+        "owner": "Norton Gold Fields",
+        "role": "lease holder",
+        "from": 2007,
+        "to": null,
+        "entity": "Mount Morgan mine",
+        "source": "WP-MM",
+        "quote": "Since 2007 the mine and mining leases have been owned by Norton Gold Fields"
+      },
+      {
+        "owner": "Queensland Government (legacy site management)",
+        "role": "site manager",
+        "from": 1993,
+        "to": null,
+        "entity": "Mount Morgan mine",
+        "source": "QLDGOV-MM",
+        "quote": "We subsequently took over management of the legacy issues at the mine in January 1993"
+      },
+      {
+        "owner": "Peko-Wallsend (parent of Mount Morgan Limited)",
+        "role": "parent company",
+        "from": 1968,
+        "to": null,
+        "entity": "Mount Morgan mine",
+        "source": "WP-MM",
+        "quote": "Mount Morgan Limited became a subsidiary of Peko-Wallsend in 1968"
+      },
+      {
+        "owner": "Mount Morgan Limited",
+        "role": "operator",
+        "from": 1928,
+        "to": 1990,
+        "entity": "Mount Morgan mine",
+        "source": "WP-MM",
+        "quote": "operating as Mount Morgan Limited"
+      },
+      {
+        "owner": "Mount Morgan Gold Mining Company Limited",
+        "role": "operator",
+        "from": 1886,
+        "to": 1928,
+        "entity": "Mount Morgan mine",
+        "source": "WP-MM",
+        "quote": "In October 1886, the syndicate became the Mount Morgan Gold Mining Company Limited"
+      }
+    ],
+    "references": [],
+    "gold_price": {
+      "year": 1990,
+      "then": "US$410 per ounce (Gold, monthly average per troy ounce (World Bank Pink Sheet, nominal US dollars) from 1960)",
+      "now": "US$4105 per ounce in October 2026 (Gold, monthly average per troy ounce (World Bank Pink Sheet, nominal US dollars) from 1960), single source",
+      "ratio": 10,
+      "note": "Nominal dollars, not adjusted for inflation; the closure-year figure may be an official price rather than a market one (see its text).",
+      "receipt": {
+        "miner": "Gold Rush Queensland Mine History",
+        "id": "7310050",
+        "intent": "RESEARCH_QUERY_GENERAL",
+        "signal": "0x8d880417bb026548a329097fe1e82c85ff27d297ed828fd4f913bd40eb7fad94",
+        "cost": 0.01,
+        "shape": "intent"
+      },
+      "real": {
+        "cpi_then": 130.66,
+        "cpi_now": 337.511,
+        "inflation": 2.58,
+        "real_ratio": 3.88
+      },
+      "cpi_source": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=CPIAUCNS"
+    },
+    "control": [
+      {
+        "company": "Norton Gold Fields Limited",
+        "verdict": "insufficient",
+        "active": null,
+        "legal_name": null,
+        "registration_id": null,
+        "other_differences": [],
+        "why": "fewer than two usable answers",
+        "miners": [],
+        "signals": [],
+        "cost": 0.01
+      },
+      {
+        "company": "Heritage Minerals Pty Ltd",
+        "verdict": "agree",
+        "active": true,
+        "legal_name": "HERITAGE MINERALS PTY LTD",
+        "registration_id": null,
+        "other_differences": [],
+        "why": null,
+        "miners": [
+          "20260828",
+          "6110114"
+        ],
+        "signals": [
+          "0xee8be668388ea360eedf4917452f2be72b20eb041658c91108dd395f6f14d5dc",
+          "0x6355c332a940deb984a1fe3bb1b8f576fc97cf30582b1c4055f46c5b0b3197c0"
+        ],
+        "cost": 0.02
+      },
+      {
+        "company": "Mount Morgan Limited",
+        "verdict": "insufficient",
+        "active": null,
+        "legal_name": null,
+        "registration_id": null,
+        "other_differences": [],
+        "why": "fewer than two usable answers",
+        "miners": [],
+        "signals": [],
+        "cost": 0.01
+      }
+    ],
+    "closure_research": [
+      {
+        "year": 1990,
+        "status": "single source",
+        "shared": [],
+        "answers": [
+          {
+            "miner": "TxLens",
+            "causes": [
+              "ore exhausted",
+              "price, cost or capital"
+            ],
+            "quote": "The Mount Morgan gold mine in Queensland ceased operations in 1990 because its ore bodies were largely exhausted and the remaining reserves could not be mined profitably. By the late 1980s production had fallen sharply, and falling gold prices combined with high operating costs made further extracti",
+            "signal": "0x128ce8b5180d6e1c20cdc0b2edf46545e7ee0987aa467798062dbc977f8bafed"
+          }
+        ],
+        "cost": 0.02
+      }
+    ],
+    "tenure": {
+      "checked_at": "2026-11-22T07:08:54.721Z",
+      "source": "https://spatial-gis.information.qld.gov.au/arcgis/rest/services/Economy/MinesPermitsCurrent/MapServer (Queensland Government, open data), read directly",
+      "authorities": 24,
+      "holders": {
+        "HERITAGE MINERALS PTY LTD": 24
+      },
+      "kinds": {
+        "ML granted": 14,
+        "ML granted (access)": 10
+      },
+      "native_title": {
+        "No Registered Native Title Claimants": 17,
+        "Granted before 1 January 1994": 7
+      },
+      "expired_but_granted": 24,
+      "note": "24 authorities show an expiry date in the past with status \"Granted\": usually a renewal is pending. The ground is not available on the register's word alone; confirm with the Department of Resources.",
+      "rows": [
+        {
+          "id": "ML 5612",
+          "kind": "ML granted",
+          "status": "Granted",
+          "holder": "HERITAGE MINERALS PTY LTD",
+          "approved": "1954-01-01",
+          "expiry": "2025-08-31",
+          "native_title": "No Registered Native Title Claimants",
+          "minerals": "CU,MO,ZN,PY,AG,AU"
+        },
+        {
+          "id": "ML 5613",
+          "kind": "ML granted",
+          "status": "Granted",
+          "holder": "HERITAGE MINERALS PTY LTD",
+          "approved": "1974-01-07",
+          "expiry": "2025-08-31",
+          "native_title": "Granted before 1 January 1994",
+          "minerals": "CU,MO,ZN,PY,AG,AU"
+        },
+        {
+          "id": "ML 5614",
+          "kind": "ML granted",
+          "status": "Granted",
+          "holder": "HERITAGE MINERALS PTY LTD",
+          "approved": "1977-07-18",
+          "expiry": "2025-08-31",
+          "native_title": "Granted before 1 January 1994",
+          "minerals": "CU,MO,ZN,PY,AG,AU"
+        },
+        {
+          "id": "ML 5615",
+          "kind": "ML granted",
+          "status": "Granted",
+          "holder": "HERITAGE MINERALS PTY LTD",
+          "approved": "1977-07-18",
+          "expiry": "2025-08-31",
+          "native_title": "No Registered Native Title Claimants",
+          "minerals": "CU,MO,ZN,PY,AG,AU"
+        },
+        {
+          "id": "ML 5616",
+          "kind": "ML granted",
+          "status": "Granted",
+          "holder": "HERITAGE MINERALS PTY LTD",
+          "approved": "1985-04-22",
+          "expiry": "2025-08-31",
+          "native_title": "Granted before 1 January 1994",
+          "minerals": "CU,MO,ZN,PY,AG,AU"
+        },
+        {
+          "id": "ML 5618",
+          "kind": "ML granted",
+          "status": "Granted",
+          "holder": "HERITAGE MINERALS PTY LTD",
+          "approved": "1974-05-16",
+          "expiry": "2025-08-31",
+          "native_title": "No Registered Native Title Claimants",
+          "minerals": "CU,MO,ZN,PY,AG,AU"
+        },
+        {
+          "id": "ML 5619",
+          "kind": "ML granted",
+          "status": "Granted",
+          "holder": "HERITAGE MINERALS PTY LTD",
+          "approved": "1974-05-16",
+          "expiry": "2025-08-31",
+          "native_title": "No Registered Native Title Claimants",
+          "minerals": "CU,MO,ZN,PY,AG,AU"
+        },
+        {
+          "id": "ML 5621",
+          "kind": "ML granted",
+          "status": "Granted",
+          "holder": "HERITAGE MINERALS PTY LTD",
+          "approved": "2011-04-07",
+          "expiry": "2025-08-31",
+          "native_title": "No Registered Native Title Claimants",
+          "minerals": "CU,MO,ZN,PY,AG,AU"
+        },
+        {
+          "id": "ML 5623",
+          "kind": "ML granted",
+          "status": "Granted",
+          "holder": "HERITAGE MINERALS PTY LTD",
+          "approved": "1974-05-16",
+          "expiry": "2025-08-31",
+          "native_title": "No Registered Native Title Claimants",
+          "minerals": "CU,MO,ZN,PY,AG,AU"
+        },
+        {
+          "id": "ML 5624",
+          "kind": "ML granted",
+          "status": "Granted",
+          "holder": "HERITAGE MINERALS PTY LTD",
+          "approved": "1974-05-16",
+          "expiry": "2025-08-31",
+          "native_title": "Granted before 1 January 1994",
+          "minerals": "CU,MO,ZN,PY,AG,AU"
+        },
+        {
+          "id": "ML 5625",
+          "kind": "ML granted",
+          "status": "Granted",
+          "holder": "HERITAGE MINERALS PTY LTD",
+          "approved": "1975-01-29",
+          "expiry": "2025-08-31",
+          "native_title": "No Registered Native Title Claimants",
+          "minerals": "CU,MO,ZN,PY,AG,AU"
+        },
+        {
+          "id": "ML 5649",
+          "kind": "ML granted",
+          "status": "Granted",
+          "holder": "HERITAGE MINERALS PTY LTD",
+          "approved": "1976-02-12",
+          "expiry": "2025-08-31",
+          "native_title": "No Registered Native Title Claimants",
+          "minerals": "CU,MO,ZN,PY,AG,AU"
+        },
+        {
+          "id": "ML 5660",
+          "kind": "ML granted",
+          "status": "Granted",
+          "holder": "HERITAGE MINERALS PTY LTD",
+          "approved": "1984-04-16",
+          "expiry": "2025-08-31",
+          "native_title": "Granted before 1 January 1994",
+          "minerals": "CU,MO,ZN,PY,AG,AU"
+        },
+        {
+          "id": "ML 6692",
+          "kind": "ML granted",
+          "status": "Granted",
+          "holder": "HERITAGE MINERALS PTY LTD",
+          "approved": "1977-04-19",
+          "expiry": "2025-08-31",
+          "native_title": "No Registered Native Title Claimants",
+          "minerals": "CU,MO,ZN,PY,AG,AU"
+        },
+        {
+          "id": "ML 5658",
+          "kind": "ML granted (access)",
+          "status": "Granted",
+          "holder": "HERITAGE MINERALS PTY LTD",
+          "approved": "1983-12-15",
+          "expiry": "2025-08-31",
+          "native_title": "Granted before 1 January 1994",
+          "minerals": "CU,PY,AG,AU"
+        },
+        {
+          "id": "ML 5633",
+          "kind": "ML granted (access)",
+          "status": "Granted",
+          "holder": "HERITAGE MINERALS PTY LTD",
+          "approved": "1974-04-04",
+          "expiry": "2025-08-31",
+          "native_title": "No Registered Native Title Claimants",
+          "minerals": "CU,MO,PY,AG,AU"
+        },
+        {
+          "id": "ML 5634",
+          "kind": "ML granted (access)",
+          "status": "Granted",
+          "holder": "HERITAGE MINERALS PTY LTD",
+          "approved": "1974-05-02",
+          "expiry": "2025-08-31",
+          "native_title": "No Registered Native Title Claimants",
+          "minerals": "CU,MO,PY,AG,AU"
+        },
+        {
+          "id": "ML 5648",
+          "kind": "ML granted (access)",
+          "status": "Granted",
+          "holder": "HERITAGE MINERALS PTY LTD",
+          "approved": "1976-02-12",
+          "expiry": "2025-08-31",
+          "native_title": "No Registered Native Title Claimants",
+          "minerals": "CU,MO,ZN,PY,AG,AU"
+        },
+        {
+          "id": "ML 5608",
+          "kind": "ML granted (access)",
+          "status": "Granted",
+          "holder": "HERITAGE MINERALS PTY LTD",
+          "approved": "1974-05-16",
+          "expiry": "2025-08-31",
+          "native_title": "No Registered Native Title Claimants",
+          "minerals": "CU,MO,ZN,PY,AG,AU"
+        },
+        {
+          "id": "ML 5609",
+          "kind": "ML granted (access)",
+          "status": "Granted",
+          "holder": "HERITAGE MINERALS PTY LTD",
+          "approved": "1974-05-16",
+          "expiry": "2025-08-31",
+          "native_title": "No Registered Native Title Claimants",
+          "minerals": "CU,MO,ZN,PY,AG,AU"
+        },
+        {
+          "id": "ML 5617",
+          "kind": "ML granted (access)",
+          "status": "Granted",
+          "holder": "HERITAGE MINERALS PTY LTD",
+          "approved": "1985-05-15",
+          "expiry": "2025-08-31",
+          "native_title": "Granted before 1 January 1994",
+          "minerals": "CU,MO,ZN,PY,AG,AU"
+        },
+        {
+          "id": "ML 5622",
+          "kind": "ML granted (access)",
+          "status": "Granted",
+          "holder": "HERITAGE MINERALS PTY LTD",
+          "approved": "1972-04-01",
+          "expiry": "2025-08-31",
+          "native_title": "No Registered Native Title Claimants",
+          "minerals": "CU,MO,ZN,PY,AG,AU"
+        },
+        {
+          "id": "ML 5626",
+          "kind": "ML granted (access)",
+          "status": "Granted",
+          "holder": "HERITAGE MINERALS PTY LTD",
+          "approved": "1975-01-29",
+          "expiry": "2025-08-31",
+          "native_title": "No Registered Native Title Claimants",
+          "minerals": "CU,MO,ZN,PY,AG,AU"
+        },
+        {
+          "id": "ML 5627",
+          "kind": "ML granted (access)",
+          "status": "Granted",
+          "holder": "HERITAGE MINERALS PTY LTD",
+          "approved": "1975-01-29",
+          "expiry": "2025-08-31",
+          "native_title": "No Registered Native Title Claimants",
+          "minerals": "CU,MO,ZN,PY,AG,AU"
+        }
+      ]
+    },
+    "nearby": {
+      "radius_km": 20,
+      "authorities": 16,
+      "holders": [
+        {
+          "holder": "GBM RESOURCES LIMITED",
+          "granted": 4,
+          "applications": 0
+        },
+        {
+          "holder": "MT MORGAN SOUTH PTY LTD",
+          "granted": 2,
+          "applications": 1
+        },
+        {
+          "holder": "PTR RESOURCES PTY LTD",
+          "granted": 0,
+          "applications": 2
+        },
+        {
+          "holder": "CENTRAL QUEENSLAND METALS PTY LTD",
+          "granted": 0,
+          "applications": 1
+        },
+        {
+          "holder": "MT MORGAN PTY LTD",
+          "granted": 1,
+          "applications": 0
+        },
+        {
+          "holder": "HERITAGE MINERALS PTY LTD",
+          "granted": 1,
+          "applications": 0
+        },
+        {
+          "holder": "DEVONIAN GOLD PTY LTD",
+          "granted": 1,
+          "applications": 0
+        },
+        {
+          "holder": "ROCKY COPPER PTY LTD",
+          "granted": 1,
+          "applications": 0
+        },
+        {
+          "holder": "NORTH STAR EXPLORATION PTY LTD",
+          "granted": 1,
+          "applications": 0
+        },
+        {
+          "holder": "RAPKI RESOURCES PTY LTD",
+          "granted": 1,
+          "applications": 0
+        }
+      ],
+      "newest": [
+        {
+          "id": "EPM 29490",
+          "kind": "EPM granted",
+          "holder": "RAPKI RESOURCES PTY LTD",
+          "approved": "2026-06-11",
+          "lodged": "2026-04-01",
+          "expiry": "2031-06-10",
+          "minerals": "AMOC"
+        },
+        {
+          "id": "EPM 29471",
+          "kind": "EPM granted",
+          "holder": "NORTH STAR EXPLORATION PTY LTD",
+          "approved": "2026-05-20",
+          "lodged": "2026-03-13",
+          "expiry": "2031-05-19",
+          "minerals": "AMOC"
+        },
+        {
+          "id": "EPM 29380",
+          "kind": "EPM granted",
+          "holder": "ROCKY COPPER PTY LTD",
+          "approved": "2026-04-16",
+          "lodged": "2026-01-20",
+          "expiry": "2031-04-15",
+          "minerals": "AMOC"
+        },
+        {
+          "id": "EPM 29487",
+          "kind": "EPM application",
+          "holder": "CENTRAL QUEENSLAND METALS PTY LTD",
+          "approved": null,
+          "lodged": "2026-04-01",
+          "expiry": null,
+          "minerals": "AMOC"
+        },
+        {
+          "id": "EPM 29440",
+          "kind": "EPM application",
+          "holder": "MT MORGAN SOUTH PTY LTD",
+          "approved": null,
+          "lodged": "2026-03-02",
+          "expiry": null,
+          "minerals": "AMOC"
+        }
+      ]
+    },
+    "native_title": {
+      "checked_at": "2026-11-21T18:46:13.331Z",
+      "sources": [
+        "https://services2.arcgis.com/rzk7fNEt0xoEp3cX/arcgis/rest/services/NNTT_Custodial_AGOL/FeatureServer (National Native Title Tribunal)",
+        "https://spatial-gis.information.qld.gov.au/arcgis/rest/services/Boundaries/CulturalHeritageBoundaries/MapServer (Queensland Government)"
+      ],
+      "entries": [
+        {
+          "kind": "registered claim",
+          "name": "Gaangalu Nation People",
+          "id": "QC2012/009",
+          "status": "Active",
+          "lodged": "2012-08-20",
+          "determined": null
+        },
+        {
+          "kind": "claim application",
+          "name": "Gaangalu Nation People",
+          "id": "QC2012/009",
+          "status": "Active",
+          "lodged": "2012-08-20",
+          "determined": null
+        },
+        {
+          "kind": "representative body area",
+          "name": "Southern and Western Queensland Region",
+          "id": null,
+          "status": null,
+          "lodged": null,
+          "determined": null
+        },
+        {
+          "kind": "cultural heritage party",
+          "name": "Gaangalu Nation People",
+          "id": "QC2012/009",
+          "status": "PREVIOUSLY_REGISTERED",
+          "lodged": null,
+          "determined": null
+        },
+        {
+          "kind": "cultural heritage body",
+          "name": "GNP Holdings Pty Ltd",
+          "id": "CHB024004",
+          "status": null,
+          "lodged": null,
+          "determined": "2024-07-05"
+        }
+      ],
+      "errors": [],
+      "active_claims": 2,
+      "note": "A registered native title claim covers this point. A lease's own native-title category describes the position when it was granted; today's claim still matters for any new grant or access. Confirm with the claimants' representative and a lawyer."
+    },
+    "heritage": [
+      {
+        "ref": "645613",
+        "name": "Adolphus William Copper Smelter and Dee Township",
+        "suburb": "MOUNT MORGAN",
+        "entered": "2011-05-13",
+        "why": "name"
+      },
+      {
+        "ref": "600751",
+        "name": "Mount Morgan Mine Site",
+        "suburb": "MOUNT MORGAN",
+        "entered": "1992-10-21",
+        "why": "name"
+      }
+    ],
+    "cross_check": {
+      "source": "https://praman-desk.vercel.app/api/gold-rush/aggregate",
+      "claim": "8.4M oz",
+      "tonnes": 261.3,
+      "status": "SYNTHESIS_ARBITRATED",
+      "matches": [
+        {
+          "source": "QLDGOV-MM",
+          "t": 250,
+          "period": "1882–1990"
+        },
+        {
+          "source": "WP-MM",
+          "t": 262,
+          "period": "1882–1981"
+        }
+      ],
+      "note": "matches QLDGOV-MM (250 t, 1882–1990) and WP-MM (262 t, 1882–1981)"
+    },
+    "land_check": {
+      "source": "https://goldrush.up.railway.app/ask?question=land%20and%20rights%20at%20site%20494270",
+      "miner": "7310050 goldrush-qld-history (NFT KING)",
+      "tenure": {
+        "ours": 24,
+        "theirs": 26,
+        "both": 20,
+        "only_ours": [
+          "ML 5649",
+          "ML 5660",
+          "ML 6692",
+          "ML 5658"
+        ],
+        "at_point_missed_by_us": [],
+        "their_list_truncated": true,
+        "only_ours_are_access_leases": false
+      },
+      "expiry": {
+        "same": 0,
+        "one_day_apart": [
+          "ML 5612",
+          "ML 5613",
+          "ML 5614",
+          "ML 5615",
+          "ML 5616",
+          "ML 5618",
+          "ML 5619",
+          "ML 5621",
+          "ML 5623",
+          "ML 5624",
+          "ML 5625",
+          "ML 5633",
+          "ML 5634",
+          "ML 5648",
+          "ML 5608",
+          "ML 5609",
+          "ML 5617",
+          "ML 5622",
+          "ML 5626",
+          "ML 5627"
+        ]
+      },
+      "renewal_lodged": 20,
+      "native_title_at_point": {
+        "both": [
+          "QC2012/009"
+        ],
+        "only_theirs": [],
+        "only_ours": []
+      },
+      "checked_at": "2026-11-22T07:09:54.586Z",
+      "note": "20 of our 24 tenure IDs within 500 m are also in theirs (26 rows to 2 km, some layers cut at 25); not in theirs: ML 5649, ML 5660, ML 6692, ML 5658 (their list is cut, so absence there is not a disagreement); native title QC2012/009 at the site in both; their sub-status \"Renewal Lodged\" on 20 shared lease(s) confirms the renewal our reading inferred; 20 expiry date(s) one day apart (ML 5612, ML 5613, ML 5614): the register stores midnight Brisbane time (UTC+10), so a date cut in UTC lands on the day before; ours are read in Brisbane time"
+    },
+    "receipts_tie": {
+      "checked": 7,
+      "in_paid_answer": 3,
+      "rows": [
+        {
+          "source": "QLDGOV-MM",
+          "amount": 250,
+          "unit": "t",
+          "in_paid_answer": true
+        },
+        {
+          "source": "WP-MM",
+          "amount": 262,
+          "unit": "t",
+          "in_paid_answer": true
+        },
+        {
+          "source": "MINOCC-2017:Total_Ores_Prod:494270",
+          "amount": 294056,
+          "unit": "kg",
+          "in_paid_answer": true
+        },
+        {
+          "source": "MINOCC-2017:Production:494270:1",
+          "amount": 1835,
+          "unit": "kg",
+          "in_paid_answer": false
+        },
+        {
+          "source": "MINOCC-2017:Production:494270:2",
+          "amount": 157273,
+          "unit": "kg",
+          "in_paid_answer": false
+        },
+        {
+          "source": "MINOCC-2017:Production:494270:3",
+          "amount": 78788,
+          "unit": "kg",
+          "in_paid_answer": false
+        },
+        {
+          "source": "MINOCC-2017:Production:494270:4",
+          "amount": 56160,
+          "unit": "kg",
+          "in_paid_answer": false
+        }
+      ]
+    },
+    "open_questions": [
+      "why it stopped in 1990: no source quotes a reason; do not assume exhaustion",
+      "tenure: 24 authorities show an expiry date in the past with status \"Granted\": usually a renewal is pending. The ground is not available on the register's word alone; confirm with the Department of Resources.",
+      "native title: A registered native title claim covers this point. A lease's own native-title category describes the position when it was granted; today's claim still matters for any new grant or access. Confirm with the claimants' representative and a lawyer.",
+      "heritage: 2 heritage-listed places belong to this mine or its town; works on them need heritage approval",
+      "who controls it: Norton Gold Fields Limited could not be confirmed in two company registers (fewer than two usable answers); check ASIC directly",
+      "who controls it: Mount Morgan Limited could not be confirmed in two company registers (fewer than two usable answers); check ASIC directly",
+      "production: QLDGOV-MM and MINOCC-2017:Total_Ores_Prod:494270 conflict (same period (1882–1990), 250 t against 294.1 t, 15% apart. Candidate explanation: MINOCC-2017 includes 56.2 t from dumps or tailings (1983–1990); without it, 237.9 t, 5% from 250 t. Needs the record to confirm); check whether they count recovered or contained gold, and whether tailings retreatment is included"
+    ],
+    "miner_conflicts": [
+      {
+        "field": "production gold (Mount Morgan mine)",
+        "values": [
+          {
+            "value": "250 t",
+            "source_ref": "QLDGOV-MM",
+            "period": "1882 to 1990"
+          },
+          {
+            "value": "262 t",
+            "source_ref": "WP-MM",
+            "period": "1882 to 1981"
+          }
+        ]
+      },
+      {
+        "field": "production copper (Mount Morgan mine)",
+        "values": [
+          {
+            "value": "360000 t",
+            "source_ref": "QLDGOV-MM",
+            "period": "1882 to 1990"
+          },
+          {
+            "value": "387000 t",
+            "source_ref": "WP-MM",
+            "period": "1882 to 1981"
+          }
+        ]
+      },
+      {
+        "field": "closure year (Mount Morgan mine)",
+        "values": [
+          {
+            "value": 1990,
+            "source_ref": "QLDGOV-MM"
+          },
+          {
+            "value": 1981,
+            "source_ref": "WP-MM"
+          }
+        ]
+      },
+      {
+        "field": "production gold, whole-site totals across sources (including MINOCC 2017)",
+        "comparison_basis": "compared in tonnes; kg and troy-oz values converted for the comparison only (1 troy oz = 31.1034768 g); a spread over 1% is listed",
+        "values": [
+          {
+            "value": "250 t",
+            "as_tonnes": 250,
+            "source_ref": "QLDGOV-MM",
+            "period": "1882 to 1990"
+          },
+          {
+            "value": "262 t",
+            "as_tonnes": 262,
+            "source_ref": "WP-MM",
+            "period": "1882 to 1981"
+          },
+          {
+            "value": "294056 kg",
+            "as_tonnes": 294.056,
+            "source_ref": "MINOCC-2017:Total_Ores_Prod:494270",
+            "period": "period not stated"
+          }
+        ]
+      },
+      {
+        "field": "production copper, whole-site totals across sources (including MINOCC 2017)",
+        "comparison_basis": "compared in tonnes; kg and troy-oz values converted for the comparison only (1 troy oz = 31.1034768 g); a spread over 1% is listed",
+        "values": [
+          {
+            "value": "360000 t",
+            "as_tonnes": 360000,
+            "source_ref": "QLDGOV-MM",
+            "period": "1882 to 1990"
+          },
+          {
+            "value": "387000 t",
+            "as_tonnes": 387000,
+            "source_ref": "WP-MM",
+            "period": "1882 to 1981"
+          },
+          {
+            "value": "360616 t",
+            "as_tonnes": 360616,
+            "source_ref": "MINOCC-2017:Total_Ores_Prod:494270",
+            "period": "period not stated"
+          }
+        ]
+      },
+      {
+        "field": "closure year, whole site, across sources (including MINOCC 2017)",
+        "values": [
+          {
+            "value": 1990,
+            "source_ref": "QLDGOV-MM"
+          },
+          {
+            "value": 1981,
+            "source_ref": "WP-MM"
+          },
+          {
+            "value": 1990,
+            "source_ref": "MINOCC-2017:MineHist:494270:6"
+          }
+        ]
+      }
+    ]
+  },
+  "receipts": [
+    {
+      "miner": "Gold Rush Queensland Mine History",
+      "id": "7310050",
+      "intent": "RESEARCH_QUERY_GENERAL",
+      "signal": "0x1576211842e39f4e3a2d12374953e30e387ec32cbac6342799c208982d37a296",
+      "cost": 0.01,
+      "shape": "intent",
+      "rank": "#13 of 30"
+    },
+    {
+      "miner": "OathCast Queensland Gold Mines",
+      "id": "64176",
+      "intent": "RESEARCH_QUERY_GENERAL",
+      "signal": "0xbfcb0d3c2b0e8a72b9a2fda9e599ad4a1da0d0f774b79c19af8e2779d9207010",
+      "cost": 0.01,
+      "shape": "intent",
+      "rank": "#15 of 30"
+    },
+    {
+      "miner": "Gold Rush Queensland Mine History",
+      "id": "7310050",
+      "intent": "RESEARCH_QUERY_GENERAL",
+      "signal": "0x8d880417bb026548a329097fe1e82c85ff27d297ed828fd4f913bd40eb7fad94",
+      "cost": 0.01,
+      "shape": "intent",
+      "rank": "#13 of 30"
+    },
+    {
+      "miner": "Gold Rush Queensland Mine History",
+      "id": "7310050",
+      "intent": "RESEARCH_QUERY_GENERAL",
+      "signal": "0x537da18e8c257b3ff46e883578d1bb18e97e5af07c77c2dcd2947d9069e1cb58",
+      "cost": 0.01,
+      "shape": "intent",
+      "rank": "#13 of 30"
+    }
+  ],
+  "paid_answers": {
+    "history": {
+      "answer": "Mount Morgan, a gold mine located 36 km south-west of Rockhampton, is recorded as an abandoned mine with a giant size band of over 150 tonnes. Reported production figures vary across sources, including approximately 250 tonnes of gold (8.04 Moz troy) from 1882 to 1990, approximately 360,000 tonnes of copper from 1882 to 1990, and approximately 262 tonnes of gold (8.42 Moz troy) from 1882 to 1981. Other production records include approximately 37 tonnes of silver from 1882 to 1981, approximately 387,000 tonnes of copper from 1882 to 1981, and 294,056 kg of gold (9.45 Moz troy) with an unspecified period. The mine's closure is recorded as 1990 with no reason quoted, or 1981 when operations were scaled back due to the exhaustion of its ore body. Ownership and tenure changed over time, starting with Mount Morgan Gold Mining Company Limited (1886 to 1928), followed by Mount Morgan Limited (1928 to 1990), Peko-Wallsend (from 1968), Norton Gold Fields (from 2007), the Queensland Government (from 1993), and Heritage Minerals Pty Ltd (from 2020).",
+      "source_count": 5,
+      "sources": null,
+      "brief": "Mount Morgan: gold ~250 t vs ~262 t vs 294,056 kg"
+    },
+    "survey": {
+      "answer": "Mount Morgan (Geological Survey of Queensland site 494270) is recorded as an abandoned mine on the Mount Morgan 1:100,000 sheet (36 km south-west of rockhampton, 90km wnw of gladstone.), at -23.6370, 150.3692, located to within 100 m. The survey classes its gold as giant, over 150 t, and also records copper (large), pyrite (medium), silver (small). Within 5 km it records 37 other historical workings, 36 of them with gold; other commodities nearby: copper, molybdenum, silver. Other records with a similar name: Mount Morgan (479252). The record gives a size band, not production figures, and holds no owners or closure dates.",
+      "source_count": 2,
+      "sources": [
+        "Geological Survey of Queensland, MINOCC historical workings (CC BY 4.0, State of Queensland), site 494270: https://spatial-gis.information.qld.gov.au/arcgis/rest/services/GeoscientificInformation/MiningResources/MapServer/16/query?where=site_no%3D494270&outFields=%2A&f=json",
+        "https://geoscience.data.qld.gov.au/dataset/ds000004"
+      ],
+      "brief": "Mount Morgan: abandoned mine, gold giant"
+    }
+  },
+  "structured_record": {
+    "answer": "Mount Morgan (GSQ site 494270, 36 km south-west of rockhampton, 90km wnw of gladstone) is recorded by the Geological Survey of Queensland as abandoned mine, gold size band giant, >150 t. Reported production: about 250 tonnes gold, about 8.04 Moz troy (converted here; the survey records 250 t) (1882 to 1990, Mount Morgan mine, per Queensland Government (qld.gov.au)); about 360,000 tonnes copper (1882 to 1990, Mount Morgan mine, per Queensland Government (qld.gov.au)); approximately 262 tonnes gold, about 8.42 Moz troy (converted here; the survey records 262 t) (1882 to 1981, Mount Morgan mine, per Wikipedia, Mount Morgan Mine (rev 1368226293)); approximately 37 tonnes silver (1882 to 1981, Mount Morgan mine, per Wikipedia, Mount Morgan Mine (rev 1368226293)); approximately 387,000 tonnes copper (1882 to 1981, Mount Morgan mine, per Wikipedia, Mount Morgan Mine (rev 1368226293)); 294,056 kg gold, about 9.45 Moz troy (converted here; the survey records 294,056 kg) (period not stated, Mount Morgan, per GSQ MINOCC 2017 (Total_Ores_Prod, SITE_NO 494270)); 36,842 kg silver (period not stated, Mount Morgan, per GSQ MINOCC 2017 (Total_Ores_Prod, SITE_NO 494270)); 360,616 tonnes copper (period not stated, Mount Morgan, per GSQ MINOCC 2017 (Total_Ores_Prod, SITE_NO 494270)); 102,000,000 tonnes ore (period not stated, Mount Morgan, per GSQ MINOCC 2017 (Total_Ores_Prod, SITE_NO 494270)). GSQ MINOCC 2017 also lists 4 dated Production rows (gold: 1,835 kg period not stated; 157,273 kg to 1927; 78,788 kg 1929 to 1982; 56,160 kg 1983 to 1990); see production. Closure: 1990 (no reason quoted) [Mount Morgan mine, unknown, per Queensland Government (qld.gov.au)]; 1981 - \"Mount Morgan Limited progressively scaled back its workforce and operations until it reached the end of its ore body in 1981.\" [Mount Morgan mine, exhausted, per Wikipedia, Mount Morgan Mine (rev 1368226293)]; 1927 - \"The Mount Morgan Gold Mining Company Limited operated using underground mining methods until 1927 when fire destroyed underground workings. The company deliberately flooded its underground workings in response to the fire and went into liquidation.\" [Mount Morgan Gold Mining Company underground workings, unknown, per Wikipedia, Mount Morgan Mine (rev 1368226293)]; 1990 (no reason quoted) [Mount Morgan, unknown, per GSQ MINOCC 2017 (MineHist, SITE_NO 494270, row 6)]. Years worked per GSQ MINOCC 2017 (MineHist, SITE_NO 494270): 1882-1903, 1903-(no end year), 1925-1927, 1929-1968, 1968-1981, 1981-1990, 1882-(no end year). Ownership and tenure: Mount Morgan Gold Mining Company Limited (1886 to 1928) per Wikipedia, Mount Morgan Mine (rev 1368226293); Mount Morgan Limited (1928 to 1990) per Wikipedia, Mount Morgan Mine (rev 1368226293); Peko-Wallsend (parent of Mount Morgan Limited) (from 1968) per Wikipedia, Mount Morgan Mine (rev 1368226293); Norton Gold Fields (from 2007) per Wikipedia, Mount Morgan Mine (rev 1368226293); Queensland Government (legacy site management) (from 1993) per Queensland Government (qld.gov.au); Heritage Minerals Pty Ltd (from 2020) per Queensland Government (qld.gov.au); Norton Gold Fields Limited per GSQ MINOCC 2017 (Tenure, SITE_NO 494270); Heritage Minerals Pty Ltd per GA-MINERALDEPOSITS-333486. The recorded figures disagree on production gold (Mount Morgan mine) and production copper (Mount Morgan mine) and closure year (Mount Morgan mine) and production gold, whole-site totals across sources (including MINOCC 2017) and production copper, whole-site totals across sources (including MINOCC 2017) and closure year, whole site, across sources (including MINOCC 2017); every value is kept above, none is merged or chosen. Other GSQ gold sites with the same name (not described here): 479252 (Croydon, very small).",
+    "source_count": 5,
+    "sources": [
+      "https://spatial-gis.information.qld.gov.au/arcgis/rest/services/GeoscientificInformation/MiningResources/MapServer/16/query?where=site_no%3D494270&outFields=%2A&f=json",
+      "https://www.qld.gov.au/environment/land/management/abandoned-mines/remediation-projects/mount-morgan",
+      "https://en.wikipedia.org/w/index.php?title=Mount_Morgan_Mine&oldid=1368226293",
+      "https://geoscience.data.qld.gov.au/dataset/ds000004",
+      "https://services.ga.gov.au/gis/earthresource/wfs?service=WFS&version=2.0.0&request=GetFeature&typeNames=ama%3AMineralDeposits&outputFormat=application%2Fjson&cql_filter=ENO%3D333486"
+    ],
+    "brief": "Mount Morgan: gold ~250 t vs ~262 t vs 294,056 kg",
+    "site_no": 494270,
+    "site_name": "Mount Morgan",
+    "matched_by": "name",
+    "gsq_record": {
+      "source_ref": "GSQ-MINOCC",
+      "source_url": "https://spatial-gis.information.qld.gov.au/arcgis/rest/services/GeoscientificInformation/MiningResources/MapServer/16/query?where=site_no%3D494270&outFields=%2A&f=json",
+      "mine_status": "ABANDONED MINE",
+      "size_band": "GIANT",
+      "size_definition": ">150 TONNES",
+      "latitude": -23.637039,
+      "longitude": 150.369186,
+      "location_accuracy_m": 100,
+      "locality": "36 KM SOUTH-WEST OF ROCKHAMPTON, 90KM WNW OF GLADSTONE.",
+      "map_sheet_100k": "MOUNT MORGAN",
+      "commodities": "Au(g);Cu(l);Py(m);Ag(s);S(unk)",
+      "record_current_to": "2018-07-11"
+    },
+    "production": [
+      {
+        "commodity": "gold",
+        "amount": 250,
+        "unit": "t",
+        "period_from": 1882,
+        "period_to": 1990,
+        "basis": "reported",
+        "qualifier": "about",
+        "entity": "Mount Morgan mine",
+        "scope": "site_total",
+        "converted": {
+          "amount": 8037687,
+          "unit": "troy oz",
+          "basis": "explicit conversion for reading only: 1 troy oz = 31.1034768 g; the recorded value is 250 t"
+        },
+        "source_ref": "QLDGOV-MM",
+        "source_title": "Mount Morgan mine - abandoned mine remediation project (Queensland Government)",
+        "source_url": "https://www.qld.gov.au/environment/land/management/abandoned-mines/remediation-projects/mount-morgan",
+        "quote": "with about 250 tonnes of gold and 360,000 tonnes of copper extracted from the mine"
+      },
+      {
+        "commodity": "copper",
+        "amount": 360000,
+        "unit": "t",
+        "period_from": 1882,
+        "period_to": 1990,
+        "basis": "reported",
+        "qualifier": "about",
+        "entity": "Mount Morgan mine",
+        "scope": "site_total",
+        "source_ref": "QLDGOV-MM",
+        "source_title": "Mount Morgan mine - abandoned mine remediation project (Queensland Government)",
+        "source_url": "https://www.qld.gov.au/environment/land/management/abandoned-mines/remediation-projects/mount-morgan",
+        "quote": "with about 250 tonnes of gold and 360,000 tonnes of copper extracted from the mine"
+      },
+      {
+        "commodity": "gold",
+        "amount": 262,
+        "unit": "t",
+        "period_from": 1882,
+        "period_to": 1981,
+        "basis": "reported",
+        "qualifier": "approximately",
+        "entity": "Mount Morgan mine",
+        "scope": "site_total",
+        "converted": {
+          "amount": 8423496,
+          "unit": "troy oz",
+          "basis": "explicit conversion for reading only: 1 troy oz = 31.1034768 g; the recorded value is 262 t"
+        },
+        "source_ref": "WP-MM",
+        "source_title": "Mount Morgan Mine (Wikipedia), revision 1368226293 of 2026-08-07",
+        "source_url": "https://en.wikipedia.org/w/index.php?title=Mount_Morgan_Mine&oldid=1368226293",
+        "quote": "the mine yielded approximately 262 metric tons"
+      },
+      {
+        "commodity": "silver",
+        "amount": 37,
+        "unit": "t",
+        "period_from": 1882,
+        "period_to": 1981,
+        "basis": "reported",
+        "qualifier": "approximately",
+        "entity": "Mount Morgan mine",
+        "scope": "site_total",
+        "source_ref": "WP-MM",
+        "source_title": "Mount Morgan Mine (Wikipedia), revision 1368226293 of 2026-08-07",
+        "source_url": "https://en.wikipedia.org/w/index.php?title=Mount_Morgan_Mine&oldid=1368226293",
+        "quote": "37 metric tons (36 long tons; 41 short tons) of silver"
+      },
+      {
+        "commodity": "copper",
+        "amount": 387000,
+        "unit": "t",
+        "period_from": 1882,
+        "period_to": 1981,
+        "basis": "reported",
+        "qualifier": "approximately",
+        "entity": "Mount Morgan mine",
+        "scope": "site_total",
+        "source_ref": "WP-MM",
+        "source_title": "Mount Morgan Mine (Wikipedia), revision 1368226293 of 2026-08-07",
+        "source_url": "https://en.wikipedia.org/w/index.php?title=Mount_Morgan_Mine&oldid=1368226293",
+        "quote": "387,000 metric tons (381,000 long tons; 427,000 short tons) of copper"
+      },
+      {
+        "commodity": "gold",
+        "amount": 294056,
+        "unit": "kg",
+        "period_from": null,
+        "period_to": null,
+        "basis": "reported",
+        "qualifier": null,
+        "entity": "Mount Morgan",
+        "scope": "site_total",
+        "commodity_code": "AU",
+        "ore_class": "ore (hard rock, dumps, tailings and other)",
+        "converted": {
+          "amount": 9454120,
+          "unit": "troy oz",
+          "basis": "explicit conversion for reading only: 1 troy oz = 31.1034768 g; the recorded value is 294056 kg"
+        },
+        "source_ref": "MINOCC-2017:Total_Ores_Prod:494270",
+        "source_table": "Total_Ores_Prod",
+        "record_id": "SITE_NO 494270",
+        "source_title": "Queensland Mineral Occurrence Data, MINOCC 2017 (Queensland Mineral Occurrence Data, ds000004; digital data version April 2017)",
+        "source_url": "https://geoscience.data.qld.gov.au/dataset/ds000004",
+        "quote": "Total_Ores_Prod: 294056 KG Au 36842 KG Ag 360616 T Cu (Ore Amount 102000000 tonnes)"
+      },
+      {
+        "commodity": "silver",
+        "amount": 36842,
+        "unit": "kg",
+        "period_from": null,
+        "period_to": null,
+        "basis": "reported",
+        "qualifier": null,
+        "entity": "Mount Morgan",
+        "scope": "site_total",
+        "commodity_code": "AG",
+        "ore_class": "ore (hard rock, dumps, tailings and other)",
+        "source_ref": "MINOCC-2017:Total_Ores_Prod:494270",
+        "source_table": "Total_Ores_Prod",
+        "record_id": "SITE_NO 494270",
+        "source_title": "Queensland Mineral Occurrence Data, MINOCC 2017 (Queensland Mineral Occurrence Data, ds000004; digital data version April 2017)",
+        "source_url": "https://geoscience.data.qld.gov.au/dataset/ds000004",
+        "quote": "Total_Ores_Prod: 294056 KG Au 36842 KG Ag 360616 T Cu (Ore Amount 102000000 tonnes)"
+      },
+      {
+        "commodity": "copper",
+        "amount": 360616,
+        "unit": "t",
+        "period_from": null,
+        "period_to": null,
+        "basis": "reported",
+        "qualifier": null,
+        "entity": "Mount Morgan",
+        "scope": "site_total",
+        "commodity_code": "CU",
+        "ore_class": "ore (hard rock, dumps, tailings and other)",
+        "source_ref": "MINOCC-2017:Total_Ores_Prod:494270",
+        "source_table": "Total_Ores_Prod",
+        "record_id": "SITE_NO 494270",
+        "source_title": "Queensland Mineral Occurrence Data, MINOCC 2017 (Queensland Mineral Occurrence Data, ds000004; digital data version April 2017)",
+        "source_url": "https://geoscience.data.qld.gov.au/dataset/ds000004",
+        "quote": "Total_Ores_Prod: 294056 KG Au 36842 KG Ag 360616 T Cu (Ore Amount 102000000 tonnes)"
+      },
+      {
+        "commodity": "ore",
+        "amount": 102000000,
+        "unit": "t",
+        "period_from": null,
+        "period_to": null,
+        "basis": "reported",
+        "qualifier": null,
+        "entity": "Mount Morgan",
+        "scope": "site_total",
+        "commodity_code": "ORE",
+        "ore_class": "ore (hard rock, dumps, tailings and other)",
+        "source_ref": "MINOCC-2017:Total_Ores_Prod:494270",
+        "source_table": "Total_Ores_Prod",
+        "record_id": "SITE_NO 494270",
+        "source_title": "Queensland Mineral Occurrence Data, MINOCC 2017 (Queensland Mineral Occurrence Data, ds000004; digital data version April 2017)",
+        "source_url": "https://geoscience.data.qld.gov.au/dataset/ds000004",
+        "quote": "Total_Ores_Prod: 294056 KG Au 36842 KG Ag 360616 T Cu (Ore Amount 102000000 tonnes)"
+      },
+      {
+        "commodity": "gold",
+        "amount": 1835,
+        "unit": "kg",
+        "period_from": null,
+        "period_to": null,
+        "basis": "reported",
+        "qualifier": null,
+        "entity": "Mount Morgan",
+        "scope": "period",
+        "form": "bullion",
+        "ore_class": "OXIDE ORE",
+        "ore_recorded": "T",
+        "converted": {
+          "amount": 58997,
+          "unit": "troy oz",
+          "basis": "explicit conversion for reading only: 1 troy oz = 31.1034768 g; the recorded value is 1835 kg"
+        },
+        "source_ref": "MINOCC-2017:Production:494270:1",
+        "source_table": "Production",
+        "record_id": "SITE_NO 494270, row 1",
+        "source_title": "Queensland Mineral Occurrence Data, MINOCC 2017 (Queensland Mineral Occurrence Data, ds000004; digital data version April 2017)",
+        "source_url": "https://geoscience.data.qld.gov.au/dataset/ds000004",
+        "quote": "Production: 1835 KG GOLD BULLION (Ore Amount T; Ore Type OXIDE ORE)"
+      },
+      {
+        "commodity": "gold",
+        "amount": 157273,
+        "unit": "kg",
+        "period_from": null,
+        "period_to": 1927,
+        "basis": "reported",
+        "qualifier": null,
+        "entity": "Mount Morgan",
+        "scope": "period",
+        "form": "bullion",
+        "ore_class": "SULPHIDE ORE",
+        "ore_recorded": "8600000 T",
+        "converted": {
+          "amount": 5056444,
+          "unit": "troy oz",
+          "basis": "explicit conversion for reading only: 1 troy oz = 31.1034768 g; the recorded value is 157273 kg"
+        },
+        "source_ref": "MINOCC-2017:Production:494270:2",
+        "source_table": "Production",
+        "record_id": "SITE_NO 494270, row 2",
+        "source_title": "Queensland Mineral Occurrence Data, MINOCC 2017 (Queensland Mineral Occurrence Data, ds000004; digital data version April 2017)",
+        "source_url": "https://geoscience.data.qld.gov.au/dataset/ds000004",
+        "quote": "Production: 157273 KG GOLD BULLION 116175 T COPPER MATTE (Ore Amount 8600000 T; Ore Type SULPHIDE ORE)"
+      },
+      {
+        "commodity": "copper",
+        "amount": 116175,
+        "unit": "t",
+        "period_from": null,
+        "period_to": 1927,
+        "basis": "reported",
+        "qualifier": null,
+        "entity": "Mount Morgan",
+        "scope": "period",
+        "form": "matte",
+        "ore_class": "SULPHIDE ORE",
+        "ore_recorded": "8600000 T",
+        "source_ref": "MINOCC-2017:Production:494270:2",
+        "source_table": "Production",
+        "record_id": "SITE_NO 494270, row 2",
+        "source_title": "Queensland Mineral Occurrence Data, MINOCC 2017 (Queensland Mineral Occurrence Data, ds000004; digital data version April 2017)",
+        "source_url": "https://geoscience.data.qld.gov.au/dataset/ds000004",
+        "quote": "Production: 157273 KG GOLD BULLION 116175 T COPPER MATTE (Ore Amount 8600000 T; Ore Type SULPHIDE ORE)"
+      },
+      {
+        "commodity": "gold",
+        "amount": 78788,
+        "unit": "kg",
+        "period_from": 1929,
+        "period_to": 1982,
+        "basis": "reported",
+        "qualifier": null,
+        "entity": "Mount Morgan",
+        "scope": "period",
+        "form": "fine",
+        "ore_class": "SULPHIDE ORE",
+        "ore_recorded": "41400000 T",
+        "converted": {
+          "amount": 2533093,
+          "unit": "troy oz",
+          "basis": "explicit conversion for reading only: 1 troy oz = 31.1034768 g; the recorded value is 78788 kg"
+        },
+        "source_ref": "MINOCC-2017:Production:494270:3",
+        "source_table": "Production",
+        "record_id": "SITE_NO 494270, row 3",
+        "source_title": "Queensland Mineral Occurrence Data, MINOCC 2017 (Queensland Mineral Occurrence Data, ds000004; digital data version April 2017)",
+        "source_url": "https://geoscience.data.qld.gov.au/dataset/ds000004",
+        "quote": "Production: 78788 KG GOLD FINE 244441 T COPPER MATTE 36842 KG SILVER METAL 568000 T PYRITE METALLURGICAL ORE (Ore Amount 41400000 T; Ore Type SULPHIDE ORE)"
+      },
+      {
+        "commodity": "copper",
+        "amount": 244441,
+        "unit": "t",
+        "period_from": 1929,
+        "period_to": 1982,
+        "basis": "reported",
+        "qualifier": null,
+        "entity": "Mount Morgan",
+        "scope": "period",
+        "form": "matte",
+        "ore_class": "SULPHIDE ORE",
+        "ore_recorded": "41400000 T",
+        "source_ref": "MINOCC-2017:Production:494270:3",
+        "source_table": "Production",
+        "record_id": "SITE_NO 494270, row 3",
+        "source_title": "Queensland Mineral Occurrence Data, MINOCC 2017 (Queensland Mineral Occurrence Data, ds000004; digital data version April 2017)",
+        "source_url": "https://geoscience.data.qld.gov.au/dataset/ds000004",
+        "quote": "Production: 78788 KG GOLD FINE 244441 T COPPER MATTE 36842 KG SILVER METAL 568000 T PYRITE METALLURGICAL ORE (Ore Amount 41400000 T; Ore Type SULPHIDE ORE)"
+      },
+      {
+        "commodity": "silver",
+        "amount": 36842,
+        "unit": "kg",
+        "period_from": 1929,
+        "period_to": 1982,
+        "basis": "reported",
+        "qualifier": null,
+        "entity": "Mount Morgan",
+        "scope": "period",
+        "form": "metal",
+        "ore_class": "SULPHIDE ORE",
+        "ore_recorded": "41400000 T",
+        "source_ref": "MINOCC-2017:Production:494270:3",
+        "source_table": "Production",
+        "record_id": "SITE_NO 494270, row 3",
+        "source_title": "Queensland Mineral Occurrence Data, MINOCC 2017 (Queensland Mineral Occurrence Data, ds000004; digital data version April 2017)",
+        "source_url": "https://geoscience.data.qld.gov.au/dataset/ds000004",
+        "quote": "Production: 78788 KG GOLD FINE 244441 T COPPER MATTE 36842 KG SILVER METAL 568000 T PYRITE METALLURGICAL ORE (Ore Amount 41400000 T; Ore Type SULPHIDE ORE)"
+      },
+      {
+        "commodity": "pyrite",
+        "amount": 568000,
+        "unit": "t",
+        "period_from": 1929,
+        "period_to": 1982,
+        "basis": "reported",
+        "qualifier": null,
+        "entity": "Mount Morgan",
+        "scope": "period",
+        "form": "metallurgical ore",
+        "ore_class": "SULPHIDE ORE",
+        "ore_recorded": "41400000 T",
+        "source_ref": "MINOCC-2017:Production:494270:3",
+        "source_table": "Production",
+        "record_id": "SITE_NO 494270, row 3",
+        "source_title": "Queensland Mineral Occurrence Data, MINOCC 2017 (Queensland Mineral Occurrence Data, ds000004; digital data version April 2017)",
+        "source_url": "https://geoscience.data.qld.gov.au/dataset/ds000004",
+        "quote": "Production: 78788 KG GOLD FINE 244441 T COPPER MATTE 36842 KG SILVER METAL 568000 T PYRITE METALLURGICAL ORE (Ore Amount 41400000 T; Ore Type SULPHIDE ORE)"
+      },
+      {
+        "commodity": "gold",
+        "amount": 56160,
+        "unit": "kg",
+        "period_from": 1983,
+        "period_to": 1990,
+        "basis": "reported",
+        "qualifier": null,
+        "entity": "Mount Morgan",
+        "scope": "period",
+        "form": "bullion",
+        "grade": "1.08 G/T",
+        "ore_class": "DUMP",
+        "ore_recorded": "52000000 T",
+        "converted": {
+          "amount": 1805586,
+          "unit": "troy oz",
+          "basis": "explicit conversion for reading only: 1 troy oz = 31.1034768 g; the recorded value is 56160 kg"
+        },
+        "source_ref": "MINOCC-2017:Production:494270:4",
+        "source_table": "Production",
+        "record_id": "SITE_NO 494270, row 4",
+        "source_title": "Queensland Mineral Occurrence Data, MINOCC 2017 (Queensland Mineral Occurrence Data, ds000004; digital data version April 2017)",
+        "source_url": "https://geoscience.data.qld.gov.au/dataset/ds000004",
+        "quote": "Production: 56160 KG GOLD BULLION 1.08 G/T (Ore Amount 52000000 T; Ore Type DUMP)"
+      }
+    ],
+    "closure": [
+      {
+        "year": 1990,
+        "reason_text": null,
+        "reason_class": "unknown",
+        "entity": "Mount Morgan mine",
+        "scope": "site",
+        "source_ref": "QLDGOV-MM",
+        "page": null,
+        "source_title": "Mount Morgan mine - abandoned mine remediation project (Queensland Government)",
+        "source_url": "https://www.qld.gov.au/environment/land/management/abandoned-mines/remediation-projects/mount-morgan",
+        "quote": "with its mining operations continuing until November 1990"
+      },
+      {
+        "year": 1981,
+        "reason_text": "Mount Morgan Limited progressively scaled back its workforce and operations until it reached the end of its ore body in 1981.",
+        "reason_class": "exhausted",
+        "entity": "Mount Morgan mine",
+        "scope": "site",
+        "source_ref": "WP-MM",
+        "page": null,
+        "source_title": "Mount Morgan Mine (Wikipedia), revision 1368226293 of 2026-08-07",
+        "source_url": "https://en.wikipedia.org/w/index.php?title=Mount_Morgan_Mine&oldid=1368226293",
+        "quote": "until it reached the end of its ore body in 1981"
+      },
+      {
+        "year": 1927,
+        "reason_text": "The Mount Morgan Gold Mining Company Limited operated using underground mining methods until 1927 when fire destroyed underground workings. The company deliberately flooded its underground workings in response to the fire and went into liquidation.",
+        "reason_class": "unknown",
+        "entity": "Mount Morgan Gold Mining Company underground workings",
+        "scope": null,
+        "source_ref": "WP-MM",
+        "page": null,
+        "source_title": "Mount Morgan Mine (Wikipedia), revision 1368226293 of 2026-08-07",
+        "source_url": "https://en.wikipedia.org/w/index.php?title=Mount_Morgan_Mine&oldid=1368226293",
+        "quote": "until 1927 when fire destroyed underground workings"
+      },
+      {
+        "year": 1990,
+        "reason_text": null,
+        "reason_class": "unknown",
+        "entity": "Mount Morgan",
+        "scope": "site",
+        "source_ref": "MINOCC-2017:MineHist:494270:6",
+        "source_table": "MineHist",
+        "record_id": "SITE_NO 494270, row 6",
+        "basis_note": "latest End Year recorded in the MineHist table (end of the last recorded period of working)",
+        "page": null,
+        "source_title": "Queensland Mineral Occurrence Data, MINOCC 2017 (Queensland Mineral Occurrence Data, ds000004; digital data version April 2017)",
+        "source_url": "https://geoscience.data.qld.gov.au/dataset/ds000004",
+        "quote": "MineHist #6: Start Year 1981, End Year 1990, Tailings retreated by Mount Morgan Ltd."
+      }
+    ],
+    "years_worked": [
+      {
+        "periods": [
+          {
+            "seq": 1,
+            "start_year": 1882,
+            "end_year": 1903,
+            "comment": "Mining by a variety of owners the most famous being W.K.D'Arcy who with the wealth generated from Mount Morgan went on to discover oil in Iran (Persia) and formed British Petroleum.",
+            "mine_life_flag": null
+          },
+          {
+            "seq": 2,
+            "start_year": 1903,
+            "end_year": null,
+            "comment": "First smelter built and mining focused on the copper ore.",
+            "mine_life_flag": null
+          },
+          {
+            "seq": 3,
+            "start_year": 1925,
+            "end_year": 1927,
+            "comment": "Mine workings devastated by fire in 1925 and in conjunction with worker unrest mine closed in 1927",
+            "mine_life_flag": null
+          },
+          {
+            "seq": 4,
+            "start_year": 1929,
+            "end_year": 1968,
+            "comment": "Mine reopen using opencut mining techniques.",
+            "mine_life_flag": null
+          },
+          {
+            "seq": 5,
+            "start_year": 1968,
+            "end_year": 1981,
+            "comment": "Peko-Wallsend purchased the mine and continued mining operations until July 1981.",
+            "mine_life_flag": null
+          },
+          {
+            "seq": 6,
+            "start_year": 1981,
+            "end_year": 1990,
+            "comment": "Tailings retreated by Mount Morgan Ltd.",
+            "mine_life_flag": null
+          },
+          {
+            "seq": 7,
+            "start_year": 1882,
+            "end_year": null,
+            "comment": "Discovery",
+            "mine_life_flag": null
+          }
+        ],
+        "entity": "Mount Morgan",
+        "source_ref": "MINOCC-2017:MineHist:494270",
+        "source_table": "MineHist",
+        "record_id": "SITE_NO 494270",
+        "source_title": "Queensland Mineral Occurrence Data, MINOCC 2017 (Queensland Mineral Occurrence Data, ds000004; digital data version April 2017)",
+        "source_url": "https://geoscience.data.qld.gov.au/dataset/ds000004",
+        "quote": "MineHist: #1: 1882-1903 Mining by a variety of owners the most famous being W.K.D'Arcy who with the wealth generated from Mount Morgan went on to discover oil in Iran (Persia) and formed British Petroleum. | #2: 1903-? First smelter built and mining focused on the copper ore. | #3: 1925-1927 Mine workings devastated by fire in 1925 and in conjunction with worker unrest mine closed in 1927 | #4: 1929-1968 Mine reopen using opencut mining techniques. | #5: 1968-1981 Peko-Wallsend purchased the mine and continued mining operations until July 1981. | #6: 1981-1990 Tailings retreated by Mount Morgan Ltd. | #7: 1882-? Discovery"
+      }
+    ],
+    "ownership": [
+      {
+        "owner": "Norton Gold Fields Limited",
+        "role": "principal holder of mining lease 5589, mining lease 5602, mining lease 5608, mining lease 5609, mining lease 5612, mining lease 5613, mining lease 5616, mining lease 5618, mining lease 5620, mining lease 5623, mining lease 5624, mining lease 5625, mining lease 5633, mining lease 5634, mining lease 5659, mining lease 5660, mining lease 6692 (MINOCC Tenure table, as at the 2017 release; no dates recorded)",
+        "period_from": null,
+        "period_to": null,
+        "entity": "Mount Morgan",
+        "source_ref": "MINOCC-2017:Tenure:494270",
+        "source_table": "Tenure",
+        "record_id": "SITE_NO 494270",
+        "tenures": [
+          {
+            "type": "MINING LEASE",
+            "number": 5589
+          },
+          {
+            "type": "MINING LEASE",
+            "number": 5602
+          },
+          {
+            "type": "MINING LEASE",
+            "number": 5608
+          },
+          {
+            "type": "MINING LEASE",
+            "number": 5609
+          },
+          {
+            "type": "MINING LEASE",
+            "number": 5612
+          },
+          {
+            "type": "MINING LEASE",
+            "number": 5613
+          },
+          {
+            "type": "MINING LEASE",
+            "number": 5616
+          },
+          {
+            "type": "MINING LEASE",
+            "number": 5618
+          },
+          {
+            "type": "MINING LEASE",
+            "number": 5620
+          },
+          {
+            "type": "MINING LEASE",
+            "number": 5623
+          },
+          {
+            "type": "MINING LEASE",
+            "number": 5624
+          },
+          {
+            "type": "MINING LEASE",
+            "number": 5625
+          },
+          {
+            "type": "MINING LEASE",
+            "number": 5633
+          },
+          {
+            "type": "MINING LEASE",
+            "number": 5634
+          },
+          {
+            "type": "MINING LEASE",
+            "number": 5659
+          },
+          {
+            "type": "MINING LEASE",
+            "number": 5660
+          },
+          {
+            "type": "MINING LEASE",
+            "number": 6692
+          }
+        ],
+        "source_title": "Queensland Mineral Occurrence Data, MINOCC 2017 (Queensland Mineral Occurrence Data, ds000004; digital data version April 2017)",
+        "source_url": "https://geoscience.data.qld.gov.au/dataset/ds000004",
+        "quote": "Tenure: Principal Holder Name NORTON GOLD FIELDS LIMITED; MINING LEASE 5589, MINING LEASE 5602, MINING LEASE 5608, MINING LEASE 5609, MINING LEASE 5612, MINING LEASE 5613, MINING LEASE 5616, MINING LEASE 5618, MINING LEASE 5620, MINING LEASE 5623, MINING LEASE 5624, MINING LEASE 5625, MINING LEASE 5633, MINING LEASE 5634, MINING LEASE 5659, MINING LEASE 5660, MINING LEASE 6692"
+      },
+      {
+        "owner": "Heritage Minerals Pty Ltd",
+        "role": "company listed by Geoscience Australia (status: historic mine)",
+        "period_from": null,
+        "period_to": null,
+        "entity": "Mount Morgan",
+        "source_ref": "GA-MINERALDEPOSITS-333486",
+        "source_title": "Geoscience Australia Mineral Deposits and Mineral Resources WFS (ama:MineralDeposits), Queensland gold",
+        "source_url": "https://services.ga.gov.au/gis/earthresource/wfs?service=WFS&version=2.0.0&request=GetFeature&typeNames=ama%3AMineralDeposits&outputFormat=application%2Fjson&cql_filter=ENO%3D333486",
+        "quote": "COMPANIES: Heritage Minerals Pty Ltd",
+        "link_basis": "GA deposit with the same name within 5 km of the GSQ site"
+      },
+      {
+        "owner": "Heritage Minerals Pty Ltd",
+        "role": "mining lease holder (transfer of mining leases in 2020)",
+        "period_from": 2020,
+        "period_to": null,
+        "entity": "Mount Morgan mine",
+        "source_ref": "QLDGOV-MM",
+        "source_title": "Mount Morgan mine - abandoned mine remediation project (Queensland Government)",
+        "source_url": "https://www.qld.gov.au/environment/land/management/abandoned-mines/remediation-projects/mount-morgan",
+        "quote": "as part of the transfer of mining leases to Heritage Minerals in 2020"
+      },
+      {
+        "owner": "Norton Gold Fields",
+        "role": "lease holder",
+        "period_from": 2007,
+        "period_to": null,
+        "entity": "Mount Morgan mine",
+        "source_ref": "WP-MM",
+        "source_title": "Mount Morgan Mine (Wikipedia), revision 1368226293 of 2026-08-07",
+        "source_url": "https://en.wikipedia.org/w/index.php?title=Mount_Morgan_Mine&oldid=1368226293",
+        "quote": "Since 2007 the mine and mining leases have been owned by Norton Gold Fields"
+      },
+      {
+        "owner": "Queensland Government (legacy site management)",
+        "role": "site manager",
+        "period_from": 1993,
+        "period_to": null,
+        "entity": "Mount Morgan mine",
+        "source_ref": "QLDGOV-MM",
+        "source_title": "Mount Morgan mine - abandoned mine remediation project (Queensland Government)",
+        "source_url": "https://www.qld.gov.au/environment/land/management/abandoned-mines/remediation-projects/mount-morgan",
+        "quote": "We subsequently took over management of the legacy issues at the mine in January 1993"
+      },
+      {
+        "owner": "Peko-Wallsend (parent of Mount Morgan Limited)",
+        "role": "parent company",
+        "period_from": 1968,
+        "period_to": null,
+        "entity": "Mount Morgan mine",
+        "source_ref": "WP-MM",
+        "source_title": "Mount Morgan Mine (Wikipedia), revision 1368226293 of 2026-08-07",
+        "source_url": "https://en.wikipedia.org/w/index.php?title=Mount_Morgan_Mine&oldid=1368226293",
+        "quote": "Mount Morgan Limited became a subsidiary of Peko-Wallsend in 1968"
+      },
+      {
+        "owner": "Mount Morgan Limited",
+        "role": "operator",
+        "period_from": 1928,
+        "period_to": 1990,
+        "entity": "Mount Morgan mine",
+        "source_ref": "WP-MM",
+        "source_title": "Mount Morgan Mine (Wikipedia), revision 1368226293 of 2026-08-07",
+        "source_url": "https://en.wikipedia.org/w/index.php?title=Mount_Morgan_Mine&oldid=1368226293",
+        "quote": "operating as Mount Morgan Limited"
+      },
+      {
+        "owner": "Mount Morgan Gold Mining Company Limited",
+        "role": "operator",
+        "period_from": 1886,
+        "period_to": 1928,
+        "entity": "Mount Morgan mine",
+        "source_ref": "WP-MM",
+        "source_title": "Mount Morgan Mine (Wikipedia), revision 1368226293 of 2026-08-07",
+        "source_url": "https://en.wikipedia.org/w/index.php?title=Mount_Morgan_Mine&oldid=1368226293",
+        "quote": "In October 1886, the syndicate became the Mount Morgan Gold Mining Company Limited"
+      }
+    ],
+    "references": [],
+    "conflicts": [
+      {
+        "field": "production gold (Mount Morgan mine)",
+        "values": [
+          {
+            "value": "250 t",
+            "source_ref": "QLDGOV-MM",
+            "period": "1882 to 1990"
+          },
+          {
+            "value": "262 t",
+            "source_ref": "WP-MM",
+            "period": "1882 to 1981"
+          }
+        ]
+      },
+      {
+        "field": "production copper (Mount Morgan mine)",
+        "values": [
+          {
+            "value": "360000 t",
+            "source_ref": "QLDGOV-MM",
+            "period": "1882 to 1990"
+          },
+          {
+            "value": "387000 t",
+            "source_ref": "WP-MM",
+            "period": "1882 to 1981"
+          }
+        ]
+      },
+      {
+        "field": "closure year (Mount Morgan mine)",
+        "values": [
+          {
+            "value": 1990,
+            "source_ref": "QLDGOV-MM"
+          },
+          {
+            "value": 1981,
+            "source_ref": "WP-MM"
+          }
+        ]
+      },
+      {
+        "field": "production gold, whole-site totals across sources (including MINOCC 2017)",
+        "comparison_basis": "compared in tonnes; kg and troy-oz values converted for the comparison only (1 troy oz = 31.1034768 g); a spread over 1% is listed",
+        "values": [
+          {
+            "value": "250 t",
+            "as_tonnes": 250,
+            "source_ref": "QLDGOV-MM",
+            "period": "1882 to 1990"
+          },
+          {
+            "value": "262 t",
+            "as_tonnes": 262,
+            "source_ref": "WP-MM",
+            "period": "1882 to 1981"
+          },
+          {
+            "value": "294056 kg",
+            "as_tonnes": 294.056,
+            "source_ref": "MINOCC-2017:Total_Ores_Prod:494270",
+            "period": "period not stated"
+          }
+        ]
+      },
+      {
+        "field": "production copper, whole-site totals across sources (including MINOCC 2017)",
+        "comparison_basis": "compared in tonnes; kg and troy-oz values converted for the comparison only (1 troy oz = 31.1034768 g); a spread over 1% is listed",
+        "values": [
+          {
+            "value": "360000 t",
+            "as_tonnes": 360000,
+            "source_ref": "QLDGOV-MM",
+            "period": "1882 to 1990"
+          },
+          {
+            "value": "387000 t",
+            "as_tonnes": 387000,
+            "source_ref": "WP-MM",
+            "period": "1882 to 1981"
+          },
+          {
+            "value": "360616 t",
+            "as_tonnes": 360616,
+            "source_ref": "MINOCC-2017:Total_Ores_Prod:494270",
+            "period": "period not stated"
+          }
+        ]
+      },
+      {
+        "field": "closure year, whole site, across sources (including MINOCC 2017)",
+        "values": [
+          {
+            "value": 1990,
+            "source_ref": "QLDGOV-MM"
+          },
+          {
+            "value": 1981,
+            "source_ref": "WP-MM"
+          },
+          {
+            "value": 1990,
+            "source_ref": "MINOCC-2017:MineHist:494270:6"
+          }
+        ]
+      }
+    ],
+    "not_found": [],
+    "other_sites_with_same_name": [
+      {
+        "site_no": 479252,
+        "map_sheet_100k": "CROYDON",
+        "size_band": "VERY SMALL"
+      }
+    ],
+    "dataset": {
+      "gsq_minocc_fetched": "2026-11-20",
+      "index_built": "2026-11-20",
+      "minocc_2017": {
+        "title": "Queensland Mineral Occurrence Data, MINOCC 2017 (Queensland Mineral Occurrence Data, ds000004; digital data version April 2017)",
+        "url": "https://geoscience.data.qld.gov.au/dataset/ds000004",
+        "licence": "CC BY 4.0 (as listed on the GSQ Open Data Portal / data.qld.gov.au dataset listing); (c) State of Queensland (Department of Natural Resources and Mines). The download's own PDFs state no licence."
+      },
+      "licence_note": "GSQ MINOCC: CC BY 4.0, State of Queensland; evidence records carry their own source licence"
+    }
+  },
+  "rederived_at": "2026-11-22T07:08:55.147Z",
+  "provenance": {
+    "prefix": {
+      "prov": "http://www.w3.org/ns/prov#",
+      "takar": "https://takar-telegraph.vercel.app/ns#",
+      "tg": "https://devnode.telegraphprotocol.com/engine/v1/signal/"
+    },
+    "entity": {
+      "takar:production-qldgov-mm-1882-1990": {
+        "prov:type": "takar:ProductionFigure",
+        "takar:tonnes": 250,
+        "takar:scope": "site_total",
+        "takar:period": "1882-1990",
+        "prov:label": "Mount Morgan mine - abandoned mine remediation project (Queensland Government)"
+      },
+      "takar:source-qldgov-mm": {
+        "prov:type": "takar:CitedSource",
+        "prov:location": "https://www.qld.gov.au/environment/land/management/abandoned-mines/remediation-projects/mount-morgan"
+      },
+      "takar:production-wp-mm-1882-1981": {
+        "prov:type": "takar:ProductionFigure",
+        "takar:tonnes": 262,
+        "takar:scope": "site_total",
+        "takar:period": "1882-1981",
+        "prov:label": "Mount Morgan Mine (Wikipedia), revision 1368226293 of 2026-08-07"
+      },
+      "takar:source-wp-mm": {
+        "prov:type": "takar:CitedSource",
+        "prov:location": "https://en.wikipedia.org/w/index.php?title=Mount_Morgan_Mine&oldid=1368226293"
+      },
+      "takar:production-minocc-2017-total-ores-prod-494270-x-1990": {
+        "prov:type": "takar:ProductionFigure",
+        "takar:tonnes": 294.056,
+        "takar:scope": "site_total",
+        "takar:period": "?-1990",
+        "prov:label": "Queensland Mineral Occurrence Data, MINOCC 2017 (Queensland Mineral Occurrence Data, ds000004; digital data version April 2017)"
+      },
+      "takar:source-minocc-2017-total-ores-prod-494270": {
+        "prov:type": "takar:CitedSource",
+        "prov:location": "https://geoscience.data.qld.gov.au/dataset/ds000004"
+      },
+      "takar:production-minocc-2017-production-494270-1-x-x": {
+        "prov:type": "takar:ProductionFigure",
+        "takar:tonnes": 1.835,
+        "takar:scope": "period",
+        "takar:period": "?-?",
+        "prov:label": "Queensland Mineral Occurrence Data, MINOCC 2017 (Queensland Mineral Occurrence Data, ds000004; digital data version April 2017)"
+      },
+      "takar:source-minocc-2017-production-494270-1": {
+        "prov:type": "takar:CitedSource",
+        "prov:location": "https://geoscience.data.qld.gov.au/dataset/ds000004"
+      },
+      "takar:production-minocc-2017-production-494270-2-x-1927": {
+        "prov:type": "takar:ProductionFigure",
+        "takar:tonnes": 157.273,
+        "takar:scope": "period",
+        "takar:period": "?-1927",
+        "prov:label": "Queensland Mineral Occurrence Data, MINOCC 2017 (Queensland Mineral Occurrence Data, ds000004; digital data version April 2017)"
+      },
+      "takar:source-minocc-2017-production-494270-2": {
+        "prov:type": "takar:CitedSource",
+        "prov:location": "https://geoscience.data.qld.gov.au/dataset/ds000004"
+      },
+      "takar:production-minocc-2017-production-494270-3-1929-1982": {
+        "prov:type": "takar:ProductionFigure",
+        "takar:tonnes": 78.788,
+        "takar:scope": "period",
+        "takar:period": "1929-1982",
+        "prov:label": "Queensland Mineral Occurrence Data, MINOCC 2017 (Queensland Mineral Occurrence Data, ds000004; digital data version April 2017)"
+      },
+      "takar:source-minocc-2017-production-494270-3": {
+        "prov:type": "takar:CitedSource",
+        "prov:location": "https://geoscience.data.qld.gov.au/dataset/ds000004"
+      },
+      "takar:production-minocc-2017-production-494270-4-1983-1990": {
+        "prov:type": "takar:ProductionFigure",
+        "takar:tonnes": 56.160000000000004,
+        "takar:scope": "period",
+        "takar:period": "1983-1990",
+        "prov:label": "Queensland Mineral Occurrence Data, MINOCC 2017 (Queensland Mineral Occurrence Data, ds000004; digital data version April 2017)"
+      },
+      "takar:source-minocc-2017-production-494270-4": {
+        "prov:type": "takar:CitedSource",
+        "prov:location": "https://geoscience.data.qld.gov.au/dataset/ds000004"
+      },
+      "takar:tenure-ml-5612": {
+        "prov:type": "takar:Tenure",
+        "prov:label": "ML 5612",
+        "takar:holder": "HERITAGE MINERALS PTY LTD",
+        "takar:status": "Granted",
+        "takar:expiry": "2025-08-31"
+      },
+      "takar:tenure-ml-5613": {
+        "prov:type": "takar:Tenure",
+        "prov:label": "ML 5613",
+        "takar:holder": "HERITAGE MINERALS PTY LTD",
+        "takar:status": "Granted",
+        "takar:expiry": "2025-08-31"
+      },
+      "takar:tenure-ml-5614": {
+        "prov:type": "takar:Tenure",
+        "prov:label": "ML 5614",
+        "takar:holder": "HERITAGE MINERALS PTY LTD",
+        "takar:status": "Granted",
+        "takar:expiry": "2025-08-31"
+      },
+      "takar:tenure-ml-5615": {
+        "prov:type": "takar:Tenure",
+        "prov:label": "ML 5615",
+        "takar:holder": "HERITAGE MINERALS PTY LTD",
+        "takar:status": "Granted",
+        "takar:expiry": "2025-08-31"
+      },
+      "takar:tenure-ml-5616": {
+        "prov:type": "takar:Tenure",
+        "prov:label": "ML 5616",
+        "takar:holder": "HERITAGE MINERALS PTY LTD",
+        "takar:status": "Granted",
+        "takar:expiry": "2025-08-31"
+      },
+      "takar:tenure-ml-5618": {
+        "prov:type": "takar:Tenure",
+        "prov:label": "ML 5618",
+        "takar:holder": "HERITAGE MINERALS PTY LTD",
+        "takar:status": "Granted",
+        "takar:expiry": "2025-08-31"
+      },
+      "takar:tenure-ml-5619": {
+        "prov:type": "takar:Tenure",
+        "prov:label": "ML 5619",
+        "takar:holder": "HERITAGE MINERALS PTY LTD",
+        "takar:status": "Granted",
+        "takar:expiry": "2025-08-31"
+      },
+      "takar:tenure-ml-5621": {
+        "prov:type": "takar:Tenure",
+        "prov:label": "ML 5621",
+        "takar:holder": "HERITAGE MINERALS PTY LTD",
+        "takar:status": "Granted",
+        "takar:expiry": "2025-08-31"
+      },
+      "takar:tenure-ml-5623": {
+        "prov:type": "takar:Tenure",
+        "prov:label": "ML 5623",
+        "takar:holder": "HERITAGE MINERALS PTY LTD",
+        "takar:status": "Granted",
+        "takar:expiry": "2025-08-31"
+      },
+      "takar:tenure-ml-5624": {
+        "prov:type": "takar:Tenure",
+        "prov:label": "ML 5624",
+        "takar:holder": "HERITAGE MINERALS PTY LTD",
+        "takar:status": "Granted",
+        "takar:expiry": "2025-08-31"
+      },
+      "takar:tenure-ml-5625": {
+        "prov:type": "takar:Tenure",
+        "prov:label": "ML 5625",
+        "takar:holder": "HERITAGE MINERALS PTY LTD",
+        "takar:status": "Granted",
+        "takar:expiry": "2025-08-31"
+      },
+      "takar:tenure-ml-5649": {
+        "prov:type": "takar:Tenure",
+        "prov:label": "ML 5649",
+        "takar:holder": "HERITAGE MINERALS PTY LTD",
+        "takar:status": "Granted",
+        "takar:expiry": "2025-08-31"
+      },
+      "takar:tenure-ml-5660": {
+        "prov:type": "takar:Tenure",
+        "prov:label": "ML 5660",
+        "takar:holder": "HERITAGE MINERALS PTY LTD",
+        "takar:status": "Granted",
+        "takar:expiry": "2025-08-31"
+      },
+      "takar:tenure-ml-6692": {
+        "prov:type": "takar:Tenure",
+        "prov:label": "ML 6692",
+        "takar:holder": "HERITAGE MINERALS PTY LTD",
+        "takar:status": "Granted",
+        "takar:expiry": "2025-08-31"
+      },
+      "takar:tenure-ml-5658": {
+        "prov:type": "takar:Tenure",
+        "prov:label": "ML 5658",
+        "takar:holder": "HERITAGE MINERALS PTY LTD",
+        "takar:status": "Granted",
+        "takar:expiry": "2025-08-31"
+      },
+      "takar:tenure-ml-5633": {
+        "prov:type": "takar:Tenure",
+        "prov:label": "ML 5633",
+        "takar:holder": "HERITAGE MINERALS PTY LTD",
+        "takar:status": "Granted",
+        "takar:expiry": "2025-08-31"
+      },
+      "takar:tenure-ml-5634": {
+        "prov:type": "takar:Tenure",
+        "prov:label": "ML 5634",
+        "takar:holder": "HERITAGE MINERALS PTY LTD",
+        "takar:status": "Granted",
+        "takar:expiry": "2025-08-31"
+      },
+      "takar:tenure-ml-5648": {
+        "prov:type": "takar:Tenure",
+        "prov:label": "ML 5648",
+        "takar:holder": "HERITAGE MINERALS PTY LTD",
+        "takar:status": "Granted",
+        "takar:expiry": "2025-08-31"
+      },
+      "takar:tenure-ml-5608": {
+        "prov:type": "takar:Tenure",
+        "prov:label": "ML 5608",
+        "takar:holder": "HERITAGE MINERALS PTY LTD",
+        "takar:status": "Granted",
+        "takar:expiry": "2025-08-31"
+      },
+      "takar:tenure-ml-5609": {
+        "prov:type": "takar:Tenure",
+        "prov:label": "ML 5609",
+        "takar:holder": "HERITAGE MINERALS PTY LTD",
+        "takar:status": "Granted",
+        "takar:expiry": "2025-08-31"
+      },
+      "takar:tenure-ml-5617": {
+        "prov:type": "takar:Tenure",
+        "prov:label": "ML 5617",
+        "takar:holder": "HERITAGE MINERALS PTY LTD",
+        "takar:status": "Granted",
+        "takar:expiry": "2025-08-31"
+      },
+      "takar:tenure-ml-5622": {
+        "prov:type": "takar:Tenure",
+        "prov:label": "ML 5622",
+        "takar:holder": "HERITAGE MINERALS PTY LTD",
+        "takar:status": "Granted",
+        "takar:expiry": "2025-08-31"
+      },
+      "takar:tenure-ml-5626": {
+        "prov:type": "takar:Tenure",
+        "prov:label": "ML 5626",
+        "takar:holder": "HERITAGE MINERALS PTY LTD",
+        "takar:status": "Granted",
+        "takar:expiry": "2025-08-31"
+      },
+      "takar:tenure-ml-5627": {
+        "prov:type": "takar:Tenure",
+        "prov:label": "ML 5627",
+        "takar:holder": "HERITAGE MINERALS PTY LTD",
+        "takar:status": "Granted",
+        "takar:expiry": "2025-08-31"
+      },
+      "takar:native-title-qc2012-009-registered-claim": {
+        "prov:type": "takar:NativeTitleRecord",
+        "prov:label": "QC2012/009 (registered claim)",
+        "takar:name": "Gaangalu Nation People",
+        "takar:status": "Active"
+      },
+      "takar:native-title-qc2012-009-claim-application": {
+        "prov:type": "takar:NativeTitleRecord",
+        "prov:label": "QC2012/009 (claim application)",
+        "takar:name": "Gaangalu Nation People",
+        "takar:status": "Active"
+      },
+      "takar:native-title-qc2012-009-cultural-heritage-party": {
+        "prov:type": "takar:NativeTitleRecord",
+        "prov:label": "QC2012/009 (cultural heritage party)",
+        "takar:name": "Gaangalu Nation People",
+        "takar:status": "PREVIOUSLY_REGISTERED"
+      },
+      "takar:native-title-chb024004-cultural-heritage-body": {
+        "prov:type": "takar:NativeTitleRecord",
+        "prov:label": "CHB024004 (cultural heritage body)",
+        "takar:name": "GNP Holdings Pty Ltd",
+        "takar:status": null
+      },
+      "takar:heritage-645613": {
+        "prov:type": "takar:HeritagePlace",
+        "prov:label": "Adolphus William Copper Smelter and Dee Township",
+        "takar:ref": "645613"
+      },
+      "takar:heritage-600751": {
+        "prov:type": "takar:HeritagePlace",
+        "prov:label": "Mount Morgan Mine Site",
+        "takar:ref": "600751"
+      },
+      "takar:cross-check-praman": {
+        "prov:type": "takar:CrossCheck",
+        "prov:location": "https://praman-desk.vercel.app/api/gold-rush/aggregate",
+        "prov:value": "matches QLDGOV-MM (250 t, 1882–1990) and WP-MM (262 t, 1882–1981)"
+      },
+      "takar:cross-check-nftking-land": {
+        "prov:type": "takar:CrossCheck",
+        "prov:location": "https://goldrush.up.railway.app/ask?question=land%20and%20rights%20at%20site%20494270",
+        "prov:value": "20 of our 24 tenure IDs within 500 m are also in theirs (26 rows to 2 km, some layers cut at 25); not in theirs: ML 5649, ML 5660, ML 6692, ML 5658 (their list is cut, so absence there is not a disagreement); native title QC2012/009 at the site in both; their sub-status \"Renewal Lodged\" on 20 shared lease(s) confirms the renewal our reading inferred; 20 expiry date(s) one day apart (ML 5612, ML 5613, ML 5614): the register stores midnight Brisbane time (UTC+10), so a date cut in UTC lands on the day before; ours are read in Brisbane time"
+      },
+      "takar:dossier": {
+        "prov:type": "takar:Dossier",
+        "prov:label": "Mount Morgan",
+        "prov:generatedAtTime": "2026-11-22T07:08:55.147Z"
+      }
+    },
+    "activity": {
+      "tg:0x1576211842e39f4e3a2d12374953e30e387ec32cbac6342799c208982d37a296": {
+        "prov:type": "takar:PaidTelegraphAsk",
+        "takar:intent": "RESEARCH_QUERY_GENERAL",
+        "takar:costUsd": 0.01,
+        "takar:rank": "#13 of 30"
+      },
+      "tg:0xbfcb0d3c2b0e8a72b9a2fda9e599ad4a1da0d0f774b79c19af8e2779d9207010": {
+        "prov:type": "takar:PaidTelegraphAsk",
+        "takar:intent": "RESEARCH_QUERY_GENERAL",
+        "takar:costUsd": 0.01,
+        "takar:rank": "#15 of 30"
+      },
+      "tg:0x8d880417bb026548a329097fe1e82c85ff27d297ed828fd4f913bd40eb7fad94": {
+        "prov:type": "takar:PaidTelegraphAsk",
+        "takar:intent": "RESEARCH_QUERY_GENERAL",
+        "takar:costUsd": 0.01,
+        "takar:rank": "#13 of 30"
+      },
+      "tg:0x537da18e8c257b3ff46e883578d1bb18e97e5af07c77c2dcd2947d9069e1cb58": {
+        "prov:type": "takar:PaidTelegraphAsk",
+        "takar:intent": "RESEARCH_QUERY_GENERAL",
+        "takar:costUsd": 0.01,
+        "takar:rank": "#13 of 30"
+      },
+      "takar:read-tenure": {
+        "prov:type": "takar:DirectRegisterRead",
+        "prov:location": "https://spatial-gis.information.qld.gov.au/arcgis/rest/services/Economy/MinesPermitsCurrent/MapServer",
+        "prov:startedAtTime": "2026-11-22T07:08:54.721Z",
+        "prov:label": "Queensland resource authorities within 500 m"
+      },
+      "takar:read-native-title": {
+        "prov:type": "takar:DirectRegisterRead",
+        "prov:location": "https://services2.arcgis.com/rzk7fNEt0xoEp3cX/arcgis/rest/services/NNTT_Custodial_AGOL/FeatureServer (National Native Title Tribunal)",
+        "prov:startedAtTime": "2026-11-21T18:46:13.331Z",
+        "prov:label": "Native title and cultural heritage at the site point"
+      },
+      "takar:read-heritage": {
+        "prov:type": "takar:DirectRegisterRead",
+        "prov:location": "https://www.data.qld.gov.au/dataset/the-queensland-heritage-register",
+        "prov:startedAtTime": null,
+        "prov:label": "Queensland Heritage Register (extract)"
+      }
+    },
+    "agent": {
+      "takar:takar": {
+        "prov:type": "prov:SoftwareAgent",
+        "prov:label": "Takar dossier builder (lib/dossier.mjs)"
+      },
+      "takar:miner-7310050": {
+        "prov:type": "prov:SoftwareAgent",
+        "prov:label": "Gold Rush Queensland Mine History (Telegraph miner 7310050)"
+      },
+      "takar:miner-64176": {
+        "prov:type": "prov:SoftwareAgent",
+        "prov:label": "OathCast Queensland Gold Mines (Telegraph miner 64176)"
+      },
+      "takar:publisher-queensland-government-department-of-resources": {
+        "prov:type": "prov:Organization",
+        "prov:label": "Queensland Government (Department of Resources)"
+      },
+      "takar:publisher-national-native-title-tribunal-and-queensland-government": {
+        "prov:type": "prov:Organization",
+        "prov:label": "National Native Title Tribunal and Queensland Government"
+      },
+      "takar:publisher-queensland-government-heritage-register": {
+        "prov:type": "prov:Organization",
+        "prov:label": "Queensland Government (Heritage Register)"
+      },
+      "takar:team-praman": {
+        "prov:type": "prov:SoftwareAgent",
+        "prov:label": "Praman Desk Gold Rush arbitrator (another hackathon team)"
+      },
+      "takar:team-nftking-land": {
+        "prov:type": "prov:SoftwareAgent",
+        "prov:label": "goldrush-qld-history land and rights, NFT KING (another hackathon team)"
+      }
+    },
+    "wasGeneratedBy": {
+      "_:r6": {
+        "prov:entity": "takar:production-qldgov-mm-1882-1990",
+        "prov:activity": "tg:0x1576211842e39f4e3a2d12374953e30e387ec32cbac6342799c208982d37a296"
+      },
+      "_:r8": {
+        "prov:entity": "takar:production-wp-mm-1882-1981",
+        "prov:activity": "tg:0x1576211842e39f4e3a2d12374953e30e387ec32cbac6342799c208982d37a296"
+      },
+      "_:r10": {
+        "prov:entity": "takar:production-minocc-2017-total-ores-prod-494270-x-1990",
+        "prov:activity": "tg:0x1576211842e39f4e3a2d12374953e30e387ec32cbac6342799c208982d37a296"
+      },
+      "_:r12": {
+        "prov:entity": "takar:production-minocc-2017-production-494270-1-x-x",
+        "prov:activity": "tg:0x1576211842e39f4e3a2d12374953e30e387ec32cbac6342799c208982d37a296"
+      },
+      "_:r14": {
+        "prov:entity": "takar:production-minocc-2017-production-494270-2-x-1927",
+        "prov:activity": "tg:0x1576211842e39f4e3a2d12374953e30e387ec32cbac6342799c208982d37a296"
+      },
+      "_:r16": {
+        "prov:entity": "takar:production-minocc-2017-production-494270-3-1929-1982",
+        "prov:activity": "tg:0x1576211842e39f4e3a2d12374953e30e387ec32cbac6342799c208982d37a296"
+      },
+      "_:r18": {
+        "prov:entity": "takar:production-minocc-2017-production-494270-4-1983-1990",
+        "prov:activity": "tg:0x1576211842e39f4e3a2d12374953e30e387ec32cbac6342799c208982d37a296"
+      },
+      "_:r20": {
+        "prov:entity": "takar:tenure-ml-5612",
+        "prov:activity": "takar:read-tenure"
+      },
+      "_:r22": {
+        "prov:entity": "takar:tenure-ml-5613",
+        "prov:activity": "takar:read-tenure"
+      },
+      "_:r24": {
+        "prov:entity": "takar:tenure-ml-5614",
+        "prov:activity": "takar:read-tenure"
+      },
+      "_:r26": {
+        "prov:entity": "takar:tenure-ml-5615",
+        "prov:activity": "takar:read-tenure"
+      },
+      "_:r28": {
+        "prov:entity": "takar:tenure-ml-5616",
+        "prov:activity": "takar:read-tenure"
+      },
+      "_:r30": {
+        "prov:entity": "takar:tenure-ml-5618",
+        "prov:activity": "takar:read-tenure"
+      },
+      "_:r32": {
+        "prov:entity": "takar:tenure-ml-5619",
+        "prov:activity": "takar:read-tenure"
+      },
+      "_:r34": {
+        "prov:entity": "takar:tenure-ml-5621",
+        "prov:activity": "takar:read-tenure"
+      },
+      "_:r36": {
+        "prov:entity": "takar:tenure-ml-5623",
+        "prov:activity": "takar:read-tenure"
+      },
+      "_:r38": {
+        "prov:entity": "takar:tenure-ml-5624",
+        "prov:activity": "takar:read-tenure"
+      },
+      "_:r40": {
+        "prov:entity": "takar:tenure-ml-5625",
+        "prov:activity": "takar:read-tenure"
+      },
+      "_:r42": {
+        "prov:entity": "takar:tenure-ml-5649",
+        "prov:activity": "takar:read-tenure"
+      },
+      "_:r44": {
+        "prov:entity": "takar:tenure-ml-5660",
+        "prov:activity": "takar:read-tenure"
+      },
+      "_:r46": {
+        "prov:entity": "takar:tenure-ml-6692",
+        "prov:activity": "takar:read-tenure"
+      },
+      "_:r48": {
+        "prov:entity": "takar:tenure-ml-5658",
+        "prov:activity": "takar:read-tenure"
+      },
+      "_:r50": {
+        "prov:entity": "takar:tenure-ml-5633",
+        "prov:activity": "takar:read-tenure"
+      },
+      "_:r52": {
+        "prov:entity": "takar:tenure-ml-5634",
+        "prov:activity": "takar:read-tenure"
+      },
+      "_:r54": {
+        "prov:entity": "takar:tenure-ml-5648",
+        "prov:activity": "takar:read-tenure"
+      },
+      "_:r56": {
+        "prov:entity": "takar:tenure-ml-5608",
+        "prov:activity": "takar:read-tenure"
+      },
+      "_:r58": {
+        "prov:entity": "takar:tenure-ml-5609",
+        "prov:activity": "takar:read-tenure"
+      },
+      "_:r60": {
+        "prov:entity": "takar:tenure-ml-5617",
+        "prov:activity": "takar:read-tenure"
+      },
+      "_:r62": {
+        "prov:entity": "takar:tenure-ml-5622",
+        "prov:activity": "takar:read-tenure"
+      },
+      "_:r64": {
+        "prov:entity": "takar:tenure-ml-5626",
+        "prov:activity": "takar:read-tenure"
+      },
+      "_:r66": {
+        "prov:entity": "takar:tenure-ml-5627",
+        "prov:activity": "takar:read-tenure"
+      },
+      "_:r69": {
+        "prov:entity": "takar:native-title-qc2012-009-registered-claim",
+        "prov:activity": "takar:read-native-title"
+      },
+      "_:r71": {
+        "prov:entity": "takar:native-title-qc2012-009-claim-application",
+        "prov:activity": "takar:read-native-title"
+      },
+      "_:r73": {
+        "prov:entity": "takar:native-title-qc2012-009-cultural-heritage-party",
+        "prov:activity": "takar:read-native-title"
+      },
+      "_:r75": {
+        "prov:entity": "takar:native-title-chb024004-cultural-heritage-body",
+        "prov:activity": "takar:read-native-title"
+      },
+      "_:r78": {
+        "prov:entity": "takar:heritage-645613",
+        "prov:activity": "takar:read-heritage"
+      },
+      "_:r80": {
+        "prov:entity": "takar:heritage-600751",
+        "prov:activity": "takar:read-heritage"
+      }
+    },
+    "wasAssociatedWith": {
+      "_:r1": {
+        "prov:activity": "tg:0x1576211842e39f4e3a2d12374953e30e387ec32cbac6342799c208982d37a296",
+        "prov:agent": "takar:miner-7310050"
+      },
+      "_:r2": {
+        "prov:activity": "tg:0xbfcb0d3c2b0e8a72b9a2fda9e599ad4a1da0d0f774b79c19af8e2779d9207010",
+        "prov:agent": "takar:miner-64176"
+      },
+      "_:r3": {
+        "prov:activity": "tg:0x8d880417bb026548a329097fe1e82c85ff27d297ed828fd4f913bd40eb7fad94",
+        "prov:agent": "takar:miner-7310050"
+      },
+      "_:r4": {
+        "prov:activity": "tg:0x537da18e8c257b3ff46e883578d1bb18e97e5af07c77c2dcd2947d9069e1cb58",
+        "prov:agent": "takar:miner-7310050"
+      },
+      "_:r19": {
+        "prov:activity": "takar:read-tenure",
+        "prov:agent": "takar:takar"
+      },
+      "_:r68": {
+        "prov:activity": "takar:read-native-title",
+        "prov:agent": "takar:takar"
+      },
+      "_:r77": {
+        "prov:activity": "takar:read-heritage",
+        "prov:agent": "takar:takar"
+      }
+    },
+    "wasDerivedFrom": {
+      "_:r5": {
+        "prov:generatedEntity": "takar:production-qldgov-mm-1882-1990",
+        "prov:usedEntity": "takar:source-qldgov-mm"
+      },
+      "_:r7": {
+        "prov:generatedEntity": "takar:production-wp-mm-1882-1981",
+        "prov:usedEntity": "takar:source-wp-mm"
+      },
+      "_:r9": {
+        "prov:generatedEntity": "takar:production-minocc-2017-total-ores-prod-494270-x-1990",
+        "prov:usedEntity": "takar:source-minocc-2017-total-ores-prod-494270"
+      },
+      "_:r11": {
+        "prov:generatedEntity": "takar:production-minocc-2017-production-494270-1-x-x",
+        "prov:usedEntity": "takar:source-minocc-2017-production-494270-1"
+      },
+      "_:r13": {
+        "prov:generatedEntity": "takar:production-minocc-2017-production-494270-2-x-1927",
+        "prov:usedEntity": "takar:source-minocc-2017-production-494270-2"
+      },
+      "_:r15": {
+        "prov:generatedEntity": "takar:production-minocc-2017-production-494270-3-1929-1982",
+        "prov:usedEntity": "takar:source-minocc-2017-production-494270-3"
+      },
+      "_:r17": {
+        "prov:generatedEntity": "takar:production-minocc-2017-production-494270-4-1983-1990",
+        "prov:usedEntity": "takar:source-minocc-2017-production-494270-4"
+      },
+      "_:r85": {
+        "prov:generatedEntity": "takar:dossier",
+        "prov:usedEntity": "takar:production-qldgov-mm-1882-1990"
+      },
+      "_:r86": {
+        "prov:generatedEntity": "takar:dossier",
+        "prov:usedEntity": "takar:source-qldgov-mm"
+      },
+      "_:r87": {
+        "prov:generatedEntity": "takar:dossier",
+        "prov:usedEntity": "takar:production-wp-mm-1882-1981"
+      },
+      "_:r88": {
+        "prov:generatedEntity": "takar:dossier",
+        "prov:usedEntity": "takar:source-wp-mm"
+      },
+      "_:r89": {
+        "prov:generatedEntity": "takar:dossier",
+        "prov:usedEntity": "takar:production-minocc-2017-total-ores-prod-494270-x-1990"
+      },
+      "_:r90": {
+        "prov:generatedEntity": "takar:dossier",
+        "prov:usedEntity": "takar:source-minocc-2017-total-ores-prod-494270"
+      },
+      "_:r91": {
+        "prov:generatedEntity": "takar:dossier",
+        "prov:usedEntity": "takar:production-minocc-2017-production-494270-1-x-x"
+      },
+      "_:r92": {
+        "prov:generatedEntity": "takar:dossier",
+        "prov:usedEntity": "takar:source-minocc-2017-production-494270-1"
+      },
+      "_:r93": {
+        "prov:generatedEntity": "takar:dossier",
+        "prov:usedEntity": "takar:production-minocc-2017-production-494270-2-x-1927"
+      },
+      "_:r94": {
+        "prov:generatedEntity": "takar:dossier",
+        "prov:usedEntity": "takar:source-minocc-2017-production-494270-2"
+      },
+      "_:r95": {
+        "prov:generatedEntity": "takar:dossier",
+        "prov:usedEntity": "takar:production-minocc-2017-production-494270-3-1929-1982"
+      },
+      "_:r96": {
+        "prov:generatedEntity": "takar:dossier",
+        "prov:usedEntity": "takar:source-minocc-2017-production-494270-3"
+      },
+      "_:r97": {
+        "prov:generatedEntity": "takar:dossier",
+        "prov:usedEntity": "takar:production-minocc-2017-production-494270-4-1983-1990"
+      },
+      "_:r98": {
+        "prov:generatedEntity": "takar:dossier",
+        "prov:usedEntity": "takar:source-minocc-2017-production-494270-4"
+      },
+      "_:r99": {
+        "prov:generatedEntity": "takar:dossier",
+        "prov:usedEntity": "takar:tenure-ml-5612"
+      },
+      "_:r100": {
+        "prov:generatedEntity": "takar:dossier",
+        "prov:usedEntity": "takar:tenure-ml-5613"
+      },
+      "_:r101": {
+        "prov:generatedEntity": "takar:dossier",
+        "prov:usedEntity": "takar:tenure-ml-5614"
+      },
+      "_:r102": {
+        "prov:generatedEntity": "takar:dossier",
+        "prov:usedEntity": "takar:tenure-ml-5615"
+      },
+      "_:r103": {
+        "prov:generatedEntity": "takar:dossier",
+        "prov:usedEntity": "takar:tenure-ml-5616"
+      },
+      "_:r104": {
+        "prov:generatedEntity": "takar:dossier",
+        "prov:usedEntity": "takar:tenure-ml-5618"
+      },
+      "_:r105": {
+        "prov:generatedEntity": "takar:dossier",
+        "prov:usedEntity": "takar:tenure-ml-5619"
+      },
+      "_:r106": {
+        "prov:generatedEntity": "takar:dossier",
+        "prov:usedEntity": "takar:tenure-ml-5621"
+      },
+      "_:r107": {
+        "prov:generatedEntity": "takar:dossier",
+        "prov:usedEntity": "takar:tenure-ml-5623"
+      },
+      "_:r108": {
+        "prov:generatedEntity": "takar:dossier",
+        "prov:usedEntity": "takar:tenure-ml-5624"
+      },
+      "_:r109": {
+        "prov:generatedEntity": "takar:dossier",
+        "prov:usedEntity": "takar:tenure-ml-5625"
+      },
+      "_:r110": {
+        "prov:generatedEntity": "takar:dossier",
+        "prov:usedEntity": "takar:tenure-ml-5649"
+      },
+      "_:r111": {
+        "prov:generatedEntity": "takar:dossier",
+        "prov:usedEntity": "takar:tenure-ml-5660"
+      },
+      "_:r112": {
+        "prov:generatedEntity": "takar:dossier",
+        "prov:usedEntity": "takar:tenure-ml-6692"
+      },
+      "_:r113": {
+        "prov:generatedEntity": "takar:dossier",
+        "prov:usedEntity": "takar:tenure-ml-5658"
+      },
+      "_:r114": {
+        "prov:generatedEntity": "takar:dossier",
+        "prov:usedEntity": "takar:tenure-ml-5633"
+      },
+      "_:r115": {
+        "prov:generatedEntity": "takar:dossier",
+        "prov:usedEntity": "takar:tenure-ml-5634"
+      },
+      "_:r116": {
+        "prov:generatedEntity": "takar:dossier",
+        "prov:usedEntity": "takar:tenure-ml-5648"
+      },
+      "_:r117": {
+        "prov:generatedEntity": "takar:dossier",
+        "prov:usedEntity": "takar:tenure-ml-5608"
+      },
+      "_:r118": {
+        "prov:generatedEntity": "takar:dossier",
+        "prov:usedEntity": "takar:tenure-ml-5609"
+      },
+      "_:r119": {
+        "prov:generatedEntity": "takar:dossier",
+        "prov:usedEntity": "takar:tenure-ml-5617"
+      },
+      "_:r120": {
+        "prov:generatedEntity": "takar:dossier",
+        "prov:usedEntity": "takar:tenure-ml-5622"
+      },
+      "_:r121": {
+        "prov:generatedEntity": "takar:dossier",
+        "prov:usedEntity": "takar:tenure-ml-5626"
+      },
+      "_:r122": {
+        "prov:generatedEntity": "takar:dossier",
+        "prov:usedEntity": "takar:tenure-ml-5627"
+      },
+      "_:r123": {
+        "prov:generatedEntity": "takar:dossier",
+        "prov:usedEntity": "takar:native-title-qc2012-009-registered-claim"
+      },
+      "_:r124": {
+        "prov:generatedEntity": "takar:dossier",
+        "prov:usedEntity": "takar:native-title-qc2012-009-claim-application"
+      },
+      "_:r125": {
+        "prov:generatedEntity": "takar:dossier",
+        "prov:usedEntity": "takar:native-title-qc2012-009-cultural-heritage-party"
+      },
+      "_:r126": {
+        "prov:generatedEntity": "takar:dossier",
+        "prov:usedEntity": "takar:native-title-chb024004-cultural-heritage-body"
+      },
+      "_:r127": {
+        "prov:generatedEntity": "takar:dossier",
+        "prov:usedEntity": "takar:heritage-645613"
+      },
+      "_:r128": {
+        "prov:generatedEntity": "takar:dossier",
+        "prov:usedEntity": "takar:heritage-600751"
+      },
+      "_:r129": {
+        "prov:generatedEntity": "takar:dossier",
+        "prov:usedEntity": "takar:cross-check-praman"
+      },
+      "_:r130": {
+        "prov:generatedEntity": "takar:dossier",
+        "prov:usedEntity": "takar:cross-check-nftking-land"
+      }
+    },
+    "wasAttributedTo": {
+      "_:r21": {
+        "prov:entity": "takar:tenure-ml-5612",
+        "prov:agent": "takar:publisher-queensland-government-department-of-resources"
+      },
+      "_:r23": {
+        "prov:entity": "takar:tenure-ml-5613",
+        "prov:agent": "takar:publisher-queensland-government-department-of-resources"
+      },
+      "_:r25": {
+        "prov:entity": "takar:tenure-ml-5614",
+        "prov:agent": "takar:publisher-queensland-government-department-of-resources"
+      },
+      "_:r27": {
+        "prov:entity": "takar:tenure-ml-5615",
+        "prov:agent": "takar:publisher-queensland-government-department-of-resources"
+      },
+      "_:r29": {
+        "prov:entity": "takar:tenure-ml-5616",
+        "prov:agent": "takar:publisher-queensland-government-department-of-resources"
+      },
+      "_:r31": {
+        "prov:entity": "takar:tenure-ml-5618",
+        "prov:agent": "takar:publisher-queensland-government-department-of-resources"
+      },
+      "_:r33": {
+        "prov:entity": "takar:tenure-ml-5619",
+        "prov:agent": "takar:publisher-queensland-government-department-of-resources"
+      },
+      "_:r35": {
+        "prov:entity": "takar:tenure-ml-5621",
+        "prov:agent": "takar:publisher-queensland-government-department-of-resources"
+      },
+      "_:r37": {
+        "prov:entity": "takar:tenure-ml-5623",
+        "prov:agent": "takar:publisher-queensland-government-department-of-resources"
+      },
+      "_:r39": {
+        "prov:entity": "takar:tenure-ml-5624",
+        "prov:agent": "takar:publisher-queensland-government-department-of-resources"
+      },
+      "_:r41": {
+        "prov:entity": "takar:tenure-ml-5625",
+        "prov:agent": "takar:publisher-queensland-government-department-of-resources"
+      },
+      "_:r43": {
+        "prov:entity": "takar:tenure-ml-5649",
+        "prov:agent": "takar:publisher-queensland-government-department-of-resources"
+      },
+      "_:r45": {
+        "prov:entity": "takar:tenure-ml-5660",
+        "prov:agent": "takar:publisher-queensland-government-department-of-resources"
+      },
+      "_:r47": {
+        "prov:entity": "takar:tenure-ml-6692",
+        "prov:agent": "takar:publisher-queensland-government-department-of-resources"
+      },
+      "_:r49": {
+        "prov:entity": "takar:tenure-ml-5658",
+        "prov:agent": "takar:publisher-queensland-government-department-of-resources"
+      },
+      "_:r51": {
+        "prov:entity": "takar:tenure-ml-5633",
+        "prov:agent": "takar:publisher-queensland-government-department-of-resources"
+      },
+      "_:r53": {
+        "prov:entity": "takar:tenure-ml-5634",
+        "prov:agent": "takar:publisher-queensland-government-department-of-resources"
+      },
+      "_:r55": {
+        "prov:entity": "takar:tenure-ml-5648",
+        "prov:agent": "takar:publisher-queensland-government-department-of-resources"
+      },
+      "_:r57": {
+        "prov:entity": "takar:tenure-ml-5608",
+        "prov:agent": "takar:publisher-queensland-government-department-of-resources"
+      },
+      "_:r59": {
+        "prov:entity": "takar:tenure-ml-5609",
+        "prov:agent": "takar:publisher-queensland-government-department-of-resources"
+      },
+      "_:r61": {
+        "prov:entity": "takar:tenure-ml-5617",
+        "prov:agent": "takar:publisher-queensland-government-department-of-resources"
+      },
+      "_:r63": {
+        "prov:entity": "takar:tenure-ml-5622",
+        "prov:agent": "takar:publisher-queensland-government-department-of-resources"
+      },
+      "_:r65": {
+        "prov:entity": "takar:tenure-ml-5626",
+        "prov:agent": "takar:publisher-queensland-government-department-of-resources"
+      },
+      "_:r67": {
+        "prov:entity": "takar:tenure-ml-5627",
+        "prov:agent": "takar:publisher-queensland-government-department-of-resources"
+      },
+      "_:r70": {
+        "prov:entity": "takar:native-title-qc2012-009-registered-claim",
+        "prov:agent": "takar:publisher-national-native-title-tribunal-and-queensland-government"
+      },
+      "_:r72": {
+        "prov:entity": "takar:native-title-qc2012-009-claim-application",
+        "prov:agent": "takar:publisher-national-native-title-tribunal-and-queensland-government"
+      },
+      "_:r74": {
+        "prov:entity": "takar:native-title-qc2012-009-cultural-heritage-party",
+        "prov:agent": "takar:publisher-national-native-title-tribunal-and-queensland-government"
+      },
+      "_:r76": {
+        "prov:entity": "takar:native-title-chb024004-cultural-heritage-body",
+        "prov:agent": "takar:publisher-national-native-title-tribunal-and-queensland-government"
+      },
+      "_:r79": {
+        "prov:entity": "takar:heritage-645613",
+        "prov:agent": "takar:publisher-queensland-government-heritage-register"
+      },
+      "_:r81": {
+        "prov:entity": "takar:heritage-600751",
+        "prov:agent": "takar:publisher-queensland-government-heritage-register"
+      },
+      "_:r82": {
+        "prov:entity": "takar:cross-check-praman",
+        "prov:agent": "takar:team-praman"
+      },
+      "_:r83": {
+        "prov:entity": "takar:cross-check-nftking-land",
+        "prov:agent": "takar:team-nftking-land"
+      },
+      "_:r84": {
+        "prov:entity": "takar:dossier",
+        "prov:agent": "takar:takar"
+      }
+    },
+    "summary": {
+      "entities": 47,
+      "activities": 7,
+      "agents": 8,
+      "paid_asks": 4
+    }
+  },
+  "attestation": {
+    "algorithm": "ed25519",
+    "sha256": "fd6287f193c11df74e8aec537dfc55b52fb786f41d917be2ede2671e43a3a9ad",
+    "signature": "QIcsHDQIrvmjsYx1c1d9xpnEseLZkT8wN8MaKEA1XCGwtN5/QW/ilRSv34zesgYdTZBSzY9wuA6R+qQRy0tAAQ==",
+    "public_key": "MCowBQYDK2VwAyEA3Hx7R/RFow5HcbXTPXlbw0gS4eX7xliuos4D9uyQa5I="
+  }
+}

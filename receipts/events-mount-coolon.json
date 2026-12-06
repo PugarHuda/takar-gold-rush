@@ -1,0 +1,638 @@
+{
+  "title": "Mount Coolon: events and people from original records",
+  "mine": "Mount Coolon",
+  "method": "Every sentence of the Queensland Heritage Register entries matched to this mine (by name), plus sentences in other mining entries that name the mine, typed by fixed rules (lib/events.mjs). Quoted word for word with the record ID; nothing summarised. Each event is a capsule signed on its own (Ed25519 over canonical JSON); verify one with lib/sign.mjs verifyDoc(capsule.finding, capsule.attestation).",
+  "generated_at": "2026-11-23T10:43:18.518Z",
+  "summary": {
+    "events": 13,
+    "by_type": {
+      "people": 5,
+      "ownership": 1,
+      "flood or weather": 1,
+      "strike or dispute": 4,
+      "closure": 1,
+      "restart": 1
+    },
+    "people_named": 7,
+    "records": [
+      "602242"
+    ],
+    "checked_by_miners": 4,
+    "corroborated": 0,
+    "contradicted": 0,
+    "disputed": 0
+  },
+  "people": [
+    "Luke Reynolds",
+    "James Barclay",
+    "Doug Hunt",
+    "B.J.Dalton",
+    "James Cook University",
+    "L.F.White",
+    "Cec Hammond"
+  ],
+  "gaps": [
+    "No accident or death is recorded in the register entries; that is not evidence that none happened.",
+    "Political connections and donations are not in the register; not established."
+  ],
+  "capsules": [
+    {
+      "finding": {
+        "mine": "Mount Coolon",
+        "site_no": 41615,
+        "id": "qhr-602242-s2",
+        "types": [
+          "people"
+        ],
+        "year": 1913,
+        "people": [
+          "Luke Reynolds"
+        ],
+        "quote": "Luke Reynolds, a jackeroo from Yacamunda station, discovered gold there in 1913.",
+        "source": {
+          "register": "Queensland Heritage Register",
+          "record_id": "602242",
+          "entry": "Barclay's Battery",
+          "url": "https://apps.des.qld.gov.au/heritage-register/detail/?id=602242",
+          "sentence": 2
+        },
+        "status": "recorded (one register entry)",
+        "source_snapshot": {
+          "file": "data/heritage-history.json",
+          "extracted_at": "2026-11-23",
+          "from": "https://data.des.qld.gov.au/__data/assets/xml_file/0024/404970/heritage-register-2025.xml"
+        }
+      },
+      "attestation": {
+        "algorithm": "ed25519",
+        "sha256": "bdf23cb9554e20a8beb3aaf71d1e2860e811e03579f9881a08b020fb5c7884d0",
+        "signature": "AcaMeiXqs5ti7cM2E68nhalCK83tZp7oMiNEKnPrk8PCjjiDlI61yShbud3ih36euzFZ8nqgzDqJjdgfWXYMAg==",
+        "public_key": "MCowBQYDK2VwAyEA3Hx7R/RFow5HcbXTPXlbw0gS4eX7xliuos4D9uyQa5I="
+      }
+    },
+    {
+      "finding": {
+        "mine": "Mount Coolon",
+        "site_no": 41615,
+        "id": "qhr-602242-s3",
+        "types": [
+          "people"
+        ],
+        "year": 1914,
+        "people": [
+          "James Barclay"
+        ],
+        "quote": "Thomas Coolon was the first to peg a claim in 1914, but other claims were quickly taken up, including one of the most active prospectors, James Barclay.",
+        "source": {
+          "register": "Queensland Heritage Register",
+          "record_id": "602242",
+          "entry": "Barclay's Battery",
+          "url": "https://apps.des.qld.gov.au/heritage-register/detail/?id=602242",
+          "sentence": 3
+        },
+        "status": "recorded (one register entry)",
+        "source_snapshot": {
+          "file": "data/heritage-history.json",
+          "extracted_at": "2026-11-23",
+          "from": "https://data.des.qld.gov.au/__data/assets/xml_file/0024/404970/heritage-register-2025.xml"
+        }
+      },
+      "attestation": {
+        "algorithm": "ed25519",
+        "sha256": "27c634b41be734376b9cff7dffb4e318da88b7de793631f13759c72bc0229850",
+        "signature": "n8lEKjA4iuNQh7E39iPlrbEyPzdLiICPdbnheHp3hRdPJeg3GAjHE7b540CgTOlIZdFttUVpu6jgwBmGqm2nAg==",
+        "public_key": "MCowBQYDK2VwAyEA3Hx7R/RFow5HcbXTPXlbw0gS4eX7xliuos4D9uyQa5I="
+      }
+    },
+    {
+      "finding": {
+        "mine": "Mount Coolon",
+        "site_no": 41615,
+        "id": "qhr-602242-s4",
+        "types": [
+          "people"
+        ],
+        "year": 1914,
+        "people": [
+          "James Barclay"
+        ],
+        "quote": "James Barclay mined gold, at what became the Native Bear lease, from 1914 when he constructed a 5 head battery on the present site at Police Creek, 2.4km from the mine.",
+        "source": {
+          "register": "Queensland Heritage Register",
+          "record_id": "602242",
+          "entry": "Barclay's Battery",
+          "url": "https://apps.des.qld.gov.au/heritage-register/detail/?id=602242",
+          "sentence": 4
+        },
+        "status": "recorded (one register entry)",
+        "source_snapshot": {
+          "file": "data/heritage-history.json",
+          "extracted_at": "2026-11-23",
+          "from": "https://data.des.qld.gov.au/__data/assets/xml_file/0024/404970/heritage-register-2025.xml"
+        }
+      },
+      "attestation": {
+        "algorithm": "ed25519",
+        "sha256": "6a9f6db130e31a6aa66e0a189794f143c00e460c62b762d1fb751195f0634f8f",
+        "signature": "ZS8unQ5NnNXZhLXIZq94f2K4aqx4ZicNIk39xB5txQga6l7NBjGDnBC2mG8LiTDdxW5g4e4I4FyIQLqxYoMSCQ==",
+        "public_key": "MCowBQYDK2VwAyEA3Hx7R/RFow5HcbXTPXlbw0gS4eX7xliuos4D9uyQa5I="
+      }
+    },
+    {
+      "finding": {
+        "mine": "Mount Coolon",
+        "site_no": 41615,
+        "id": "qhr-602242-s20",
+        "types": [
+          "ownership"
+        ],
+        "year": 1932,
+        "people": [],
+        "quote": "By June 1932 Mount Coolon Gold Mines had taken over all the batteries and mines on the lode and built a new dam (the existing one) on Police Creek.",
+        "source": {
+          "register": "Queensland Heritage Register",
+          "record_id": "602242",
+          "entry": "Barclay's Battery",
+          "url": "https://apps.des.qld.gov.au/heritage-register/detail/?id=602242",
+          "sentence": 20
+        },
+        "status": "recorded (one register entry)",
+        "source_snapshot": {
+          "file": "data/heritage-history.json",
+          "extracted_at": "2026-11-23",
+          "from": "https://data.des.qld.gov.au/__data/assets/xml_file/0024/404970/heritage-register-2025.xml"
+        }
+      },
+      "attestation": {
+        "algorithm": "ed25519",
+        "sha256": "a00082e6dfb72ff0014dcb196c055b4a554892162265a04e2a22b4efda80982a",
+        "signature": "/n1K6tVKZvejULN5pPOkbJJCh1j6eBZty1Mg8b2DH+fNRyF+S4V6fv+ysenYStXigEKy++UFXcPX/u41027SAA==",
+        "public_key": "MCowBQYDK2VwAyEA3Hx7R/RFow5HcbXTPXlbw0gS4eX7xliuos4D9uyQa5I="
+      }
+    },
+    {
+      "finding": {
+        "mine": "Mount Coolon",
+        "site_no": 41615,
+        "id": "qhr-602242-s28",
+        "types": [
+          "flood or weather"
+        ],
+        "year": 1934,
+        "people": [],
+        "quote": "The trouble was exacerbated by the oppressive living conditions of this semi-arid region, compounded by the severe drought during the summer of 1934-35.",
+        "source": {
+          "register": "Queensland Heritage Register",
+          "record_id": "602242",
+          "entry": "Barclay's Battery",
+          "url": "https://apps.des.qld.gov.au/heritage-register/detail/?id=602242",
+          "sentence": 28
+        },
+        "status": "register only (fewer than two usable answers)",
+        "source_snapshot": {
+          "file": "data/heritage-history.json",
+          "extracted_at": "2026-11-23",
+          "from": "https://data.des.qld.gov.au/__data/assets/xml_file/0024/404970/heritage-register-2025.xml"
+        },
+        "corroboration": {
+          "question": "Was the Mount Coolon mine in Queensland flooded or damaged by weather in 1934?",
+          "kind": "flood or weather",
+          "at": "2026-11-23T10:49:08.443Z",
+          "verdict": "insufficient",
+          "independence": null,
+          "answers": [
+            {
+              "miner": "PREFLIGHT Infrastructure Signals",
+              "miner_id": "20260828",
+              "usable": false,
+              "outcome": "unresolved",
+              "signal": "0x900790fb12ab3f298eb85ef16b95584577121a1b94a31bf658bd260420c55fe4",
+              "why": "abstained (unresolved)"
+            },
+            {
+              "miner": "Takar Outcome Resolver",
+              "miner_id": "20261117",
+              "usable": false,
+              "outcome": "unresolved",
+              "signal": "0xb0624c7472d49294537c773df6a6150ec45b563158107992b5d4c23e2729f0bc",
+              "why": "abstained (unresolved)"
+            },
+            {
+              "miner": "TxLens",
+              "miner_id": "9002",
+              "usable": true,
+              "outcome": "yes",
+              "signal": "0x9581409f505b1cadce4a319588845e75b22d902dd6ba4587e1a870c6de382d47",
+              "why": null
+            },
+            {
+              "miner": "Polymarket Public Search",
+              "miner_id": "59003",
+              "usable": false,
+              "outcome": null,
+              "signal": "0x9ab436c6d81d845a035045105ee7c3cdf0aacdba8bb9c81d7f4d2e10fec6025a",
+              "why": "no usable answer in the intent's shape"
+            }
+          ],
+          "cost_usd": 0.04
+        }
+      },
+      "attestation": {
+        "algorithm": "ed25519",
+        "sha256": "1f479abfbd33206bf3eb2a4cfcc82a3813f4762849d1f4d92c74a3da8570fe84",
+        "signature": "HkKGSNFKELYr2spvd/ubTVo1g/SqBnbt4oruMHYIIdRDO220QsRhJ8ja17Z88sBp+QwrFJDJhDq0+5Yd278aCg==",
+        "public_key": "MCowBQYDK2VwAyEA3Hx7R/RFow5HcbXTPXlbw0gS4eX7xliuos4D9uyQa5I="
+      }
+    },
+    {
+      "finding": {
+        "mine": "Mount Coolon",
+        "site_no": 41615,
+        "id": "qhr-602242-s14",
+        "types": [
+          "people"
+        ],
+        "year": 1935,
+        "people": [
+          "Doug Hunt",
+          "B.J.Dalton",
+          "James Cook University"
+        ],
+        "quote": "(Doug Hunt, Industrial Conflict at Mount Coolon, 1935 , in B.J.Dalton, ed., Lectures on North Queensland History No.5, James Cook University, 1996, pp.36-37.)\nIn 1921 over 2100 ounces of gold were produced and by 1922 there were 12 adjacent leases on the Mount Coolon lode.",
+        "source": {
+          "register": "Queensland Heritage Register",
+          "record_id": "602242",
+          "entry": "Barclay's Battery",
+          "url": "https://apps.des.qld.gov.au/heritage-register/detail/?id=602242",
+          "sentence": 14
+        },
+        "status": "recorded (one register entry)",
+        "source_snapshot": {
+          "file": "data/heritage-history.json",
+          "extracted_at": "2026-11-23",
+          "from": "https://data.des.qld.gov.au/__data/assets/xml_file/0024/404970/heritage-register-2025.xml"
+        }
+      },
+      "attestation": {
+        "algorithm": "ed25519",
+        "sha256": "15df5807d5a7053e7791df013053a81bbac11b017c0fd9de038f545c648ae58e",
+        "signature": "AEcYJdZLPSwZQHMR6Z/04n8shhMba9Dm+M8RJ1dMHU/1qJFxo50E6C37YeeMoVPRDapvzddVWe8SkXfef81YAw==",
+        "public_key": "MCowBQYDK2VwAyEA3Hx7R/RFow5HcbXTPXlbw0gS4eX7xliuos4D9uyQa5I="
+      }
+    },
+    {
+      "finding": {
+        "mine": "Mount Coolon",
+        "site_no": 41615,
+        "id": "qhr-602242-s27",
+        "types": [
+          "strike or dispute"
+        ],
+        "year": 1935,
+        "people": [],
+        "quote": "This industrial action had been initiated by local action in April 1935, without any reference to the union organisation or leadership at either the district or state level.",
+        "source": {
+          "register": "Queensland Heritage Register",
+          "record_id": "602242",
+          "entry": "Barclay's Battery",
+          "url": "https://apps.des.qld.gov.au/heritage-register/detail/?id=602242",
+          "sentence": 27
+        },
+        "status": "register only (fewer than two usable answers)",
+        "source_snapshot": {
+          "file": "data/heritage-history.json",
+          "extracted_at": "2026-11-23",
+          "from": "https://data.des.qld.gov.au/__data/assets/xml_file/0024/404970/heritage-register-2025.xml"
+        },
+        "corroboration": {
+          "question": "Was there a strike or industrial dispute at the Mount Coolon mine in Queensland in 1935?",
+          "kind": "strike or dispute",
+          "at": "2026-11-23T10:49:08.443Z",
+          "verdict": "insufficient",
+          "independence": null,
+          "answers": [
+            {
+              "miner": "PREFLIGHT Infrastructure Signals",
+              "miner_id": "20260828",
+              "usable": false,
+              "outcome": "unresolved",
+              "signal": "0xda162aacdcdbd5c20ffb83646b7fa9f15ab1a4364779d3fede5efcf552495565",
+              "why": "abstained (unresolved)"
+            },
+            {
+              "miner": "Takar Outcome Resolver",
+              "miner_id": "20261117",
+              "usable": false,
+              "outcome": "unresolved",
+              "signal": "0xd05bb25dade20a36224511f71a9623843ad5a3c327fee2f4eafca1113fda7543",
+              "why": "abstained (unresolved)"
+            },
+            {
+              "miner": "TxLens",
+              "miner_id": "9002",
+              "usable": true,
+              "outcome": "no",
+              "signal": "0x495d503dd300e2df4b4158b4df965963490b59342448e9231dcbf43b4f5a8574",
+              "why": null
+            },
+            {
+              "miner": "Polymarket Public Search",
+              "miner_id": "59003",
+              "usable": false,
+              "outcome": null,
+              "signal": "0x6c1d6b9ecc19e08de3f79bf1e32f94d7769d42371120cb812c2260777729a744",
+              "why": "no filled field in common with the other answer"
+            }
+          ],
+          "cost_usd": 0.04
+        }
+      },
+      "attestation": {
+        "algorithm": "ed25519",
+        "sha256": "7196d35f0983788f2dbef2ed7cb863bbea1fe28eec05cb29554d2798d8b6bde8",
+        "signature": "XdScw5HDFvmKS+tEWS9fvcvPn1GHsO8g7DwXW65nvYWbP1MYZMUbR+ZHyPr7XmU1CB1P5KJpw5Hg0NYDryy/Bw==",
+        "public_key": "MCowBQYDK2VwAyEA3Hx7R/RFow5HcbXTPXlbw0gS4eX7xliuos4D9uyQa5I="
+      }
+    },
+    {
+      "finding": {
+        "mine": "Mount Coolon",
+        "site_no": 41615,
+        "id": "qhr-602242-s30",
+        "types": [
+          "closure"
+        ],
+        "year": 1941,
+        "people": [],
+        "quote": "However, by 1941 those operators left on the field had disposed of most of their machinery and abandoned their leases.",
+        "source": {
+          "register": "Queensland Heritage Register",
+          "record_id": "602242",
+          "entry": "Barclay's Battery",
+          "url": "https://apps.des.qld.gov.au/heritage-register/detail/?id=602242",
+          "sentence": 30
+        },
+        "status": "register only (fewer than two usable answers)",
+        "source_snapshot": {
+          "file": "data/heritage-history.json",
+          "extracted_at": "2026-11-23",
+          "from": "https://data.des.qld.gov.au/__data/assets/xml_file/0024/404970/heritage-register-2025.xml"
+        },
+        "corroboration": {
+          "question": "Did mining at Mount Coolon in Queensland stop or close in 1941?",
+          "kind": "closure",
+          "at": "2026-11-23T10:49:08.443Z",
+          "verdict": "insufficient",
+          "independence": null,
+          "answers": [
+            {
+              "miner": "PREFLIGHT Infrastructure Signals",
+              "miner_id": "20260828",
+              "usable": false,
+              "outcome": "unresolved",
+              "signal": "0x9ef42d60ee42b99360164fe80005aab7ed344493aeb67379c5f16f93908d92bd",
+              "why": "abstained (unresolved)"
+            },
+            {
+              "miner": "Takar Outcome Resolver",
+              "miner_id": "20261117",
+              "usable": false,
+              "outcome": "unresolved",
+              "signal": "0x01ce8ed62854b3df18dd4bc12b03be226a01a5f14b0dd44305fe3e1c6e2c896e",
+              "why": "abstained (unresolved)"
+            },
+            {
+              "miner": "TxLens",
+              "miner_id": "9002",
+              "usable": true,
+              "outcome": null,
+              "signal": "0xc833f6af2d517acafe62bb53baa91ce6d571a9ed0ba3cc9340301a1cfebd9d75",
+              "why": null
+            },
+            {
+              "miner": "Polymarket Public Search",
+              "miner_id": "59003",
+              "usable": false,
+              "outcome": null,
+              "signal": "0x24f13594242eccacc7d58aa0c46d37cf6a8f6d6a3537e3fbf1d77f01b61a2045",
+              "why": "no usable answer in the intent's shape"
+            }
+          ],
+          "cost_usd": 0.04
+        }
+      },
+      "attestation": {
+        "algorithm": "ed25519",
+        "sha256": "670daefa91a71b1be935acfd39530ebe0387de5277c6112c30f9b6dfc3e35fdb",
+        "signature": "9/eW3bvd8N8CRoEeyfzf2oNOpFHcLAo97RT4zdiEaRzgOnJrIurlnKPhvr8UdHQZD8h5NmMCQQiI6K/NpnTqBQ==",
+        "public_key": "MCowBQYDK2VwAyEA3Hx7R/RFow5HcbXTPXlbw0gS4eX7xliuos4D9uyQa5I="
+      }
+    },
+    {
+      "finding": {
+        "mine": "Mount Coolon",
+        "site_no": 41615,
+        "id": "qhr-602242-s31",
+        "types": [
+          "restart"
+        ],
+        "year": 1947,
+        "people": [
+          "L.F.White"
+        ],
+        "quote": "In 1947 prospecting recommenced for alluvial gold and bismuth, and alluvial gold was treated in new plant installed by L.F.White.",
+        "source": {
+          "register": "Queensland Heritage Register",
+          "record_id": "602242",
+          "entry": "Barclay's Battery",
+          "url": "https://apps.des.qld.gov.au/heritage-register/detail/?id=602242",
+          "sentence": 31
+        },
+        "status": "register only (fewer than two usable answers)",
+        "source_snapshot": {
+          "file": "data/heritage-history.json",
+          "extracted_at": "2026-11-23",
+          "from": "https://data.des.qld.gov.au/__data/assets/xml_file/0024/404970/heritage-register-2025.xml"
+        },
+        "corroboration": {
+          "question": "Was mining at Mount Coolon in Queensland restarted or reopened in 1947?",
+          "kind": "restart",
+          "at": "2026-11-23T10:49:08.443Z",
+          "verdict": "insufficient",
+          "independence": null,
+          "answers": [
+            {
+              "miner": "PREFLIGHT Infrastructure Signals",
+              "miner_id": "20260828",
+              "usable": false,
+              "outcome": "unresolved",
+              "signal": "0x706e213b863c460cb53fccdde5dece1a7ed05b3fb0874c71770dfbebe0462074",
+              "why": "abstained (unresolved)"
+            },
+            {
+              "miner": "Takar Outcome Resolver",
+              "miner_id": "20261117",
+              "usable": false,
+              "outcome": "unresolved",
+              "signal": "0xe08bf84ebc2a48ef181b159ee2251a421f064f23d5589e5bdcf259978d59b83e",
+              "why": "abstained (unresolved)"
+            },
+            {
+              "miner": "TxLens",
+              "miner_id": "9002",
+              "usable": true,
+              "outcome": "no",
+              "signal": "0x69a774081725ae5256afa4bee071ef5696fa572c1a87106f41aabcca78e02c07",
+              "why": null
+            },
+            {
+              "miner": "Polymarket Public Search",
+              "miner_id": "59003",
+              "usable": false,
+              "outcome": null,
+              "signal": "0x1a2605742b4154cf03721e772a7c88ce0909684c43eeabb3c58500c2b4fdb023",
+              "why": "no usable answer in the intent's shape"
+            }
+          ],
+          "cost_usd": 0.04
+        }
+      },
+      "attestation": {
+        "algorithm": "ed25519",
+        "sha256": "b5e433ccd18907ee4ee786a481e64c8457cd9f9258d64be42bff29af34886174",
+        "signature": "c5dQgJX66h9BpakDYnlnTeeZ+44WVTONx2E4mEcYiGorBqTqZmtSPuHtctsF5Cnhl0DqcK46qGTWojzeWbbqAw==",
+        "public_key": "MCowBQYDK2VwAyEA3Hx7R/RFow5HcbXTPXlbw0gS4eX7xliuos4D9uyQa5I="
+      }
+    },
+    {
+      "finding": {
+        "mine": "Mount Coolon",
+        "site_no": 41615,
+        "id": "qhr-602242-s21",
+        "types": [
+          "people"
+        ],
+        "year": null,
+        "people": [
+          "Cec Hammond"
+        ],
+        "quote": "Mr Cec Hammond, a teamster carting lime and wood to the company s plant, lived in the cottage near the weir.",
+        "source": {
+          "register": "Queensland Heritage Register",
+          "record_id": "602242",
+          "entry": "Barclay's Battery",
+          "url": "https://apps.des.qld.gov.au/heritage-register/detail/?id=602242",
+          "sentence": 21
+        },
+        "status": "recorded (one register entry)",
+        "source_snapshot": {
+          "file": "data/heritage-history.json",
+          "extracted_at": "2026-11-23",
+          "from": "https://data.des.qld.gov.au/__data/assets/xml_file/0024/404970/heritage-register-2025.xml"
+        }
+      },
+      "attestation": {
+        "algorithm": "ed25519",
+        "sha256": "91d084267eb944d7839b07e2ec0d2fd78102defecf9a6d1f0cda43a6e5e708ec",
+        "signature": "Ku2NY2vnpdnOk/2m4khGyzvHPpdpcjOT3C5gK279lk0FWWQi67XZ4UPKoj8lMdX9hPoE2WJ+poqvxq3eOgW4Bw==",
+        "public_key": "MCowBQYDK2VwAyEA3Hx7R/RFow5HcbXTPXlbw0gS4eX7xliuos4D9uyQa5I="
+      }
+    },
+    {
+      "finding": {
+        "mine": "Mount Coolon",
+        "site_no": 41615,
+        "id": "qhr-602242-s24",
+        "types": [
+          "strike or dispute"
+        ],
+        "year": null,
+        "people": [],
+        "quote": "Analysis of the events leading up to and during this strike ably reveals many of the difficulties and tensions associated with isolated mining operations in semi-arid Australia.",
+        "source": {
+          "register": "Queensland Heritage Register",
+          "record_id": "602242",
+          "entry": "Barclay's Battery",
+          "url": "https://apps.des.qld.gov.au/heritage-register/detail/?id=602242",
+          "sentence": 24
+        },
+        "status": "recorded (one register entry)",
+        "source_snapshot": {
+          "file": "data/heritage-history.json",
+          "extracted_at": "2026-11-23",
+          "from": "https://data.des.qld.gov.au/__data/assets/xml_file/0024/404970/heritage-register-2025.xml"
+        }
+      },
+      "attestation": {
+        "algorithm": "ed25519",
+        "sha256": "ae5da62df53d8f13555b2b5f3969cd7a8e9272e597ef92e0ec1bb082d5978a96",
+        "signature": "QwY7DIFgFCKGgr93dCanFgB/IUsJJU7aKzy0XJ6Ff1mY2IDSI8wUyzyLDfXgfX5zt1UFDOWs9nM2P1qquDzlBw==",
+        "public_key": "MCowBQYDK2VwAyEA3Hx7R/RFow5HcbXTPXlbw0gS4eX7xliuos4D9uyQa5I="
+      }
+    },
+    {
+      "finding": {
+        "mine": "Mount Coolon",
+        "site_no": 41615,
+        "id": "qhr-602242-s25",
+        "types": [
+          "strike or dispute"
+        ],
+        "year": null,
+        "people": [],
+        "quote": "The dispute, which involved only some one hundred employees, also throws a glimmer of light on management tactics; relations between the Australian Workers Union (AWU) and employers; collaboration among mining companies; and the alignment of ideological forces in the Queensland labour movement in the 1930s.",
+        "source": {
+          "register": "Queensland Heritage Register",
+          "record_id": "602242",
+          "entry": "Barclay's Battery",
+          "url": "https://apps.des.qld.gov.au/heritage-register/detail/?id=602242",
+          "sentence": 25
+        },
+        "status": "recorded (one register entry)",
+        "source_snapshot": {
+          "file": "data/heritage-history.json",
+          "extracted_at": "2026-11-23",
+          "from": "https://data.des.qld.gov.au/__data/assets/xml_file/0024/404970/heritage-register-2025.xml"
+        }
+      },
+      "attestation": {
+        "algorithm": "ed25519",
+        "sha256": "7d35c540fbef0e98bacb1f764fc428f63d2868471c42d37bef40bbad629e81b6",
+        "signature": "euvfQQXdyjK43/KaLNCfehhVjS9GtKEt51B4EcHLAPbkxcX/1GarWmUeT0pw0AW731pc0dbvdG/RqmJVQdMMDQ==",
+        "public_key": "MCowBQYDK2VwAyEA3Hx7R/RFow5HcbXTPXlbw0gS4eX7xliuos4D9uyQa5I="
+      }
+    },
+    {
+      "finding": {
+        "mine": "Mount Coolon",
+        "site_no": 41615,
+        "id": "qhr-602242-s26",
+        "types": [
+          "strike or dispute"
+        ],
+        "year": null,
+        "people": [],
+        "quote": "(Hunt, op.cit., p.36.)\nThis strike was to acquire all the hallmarks of a bitter and drawn our industrial action in which rank and file unionists were pitted against not only the mine s management, but also other workers, and more particularly their own union - Australian Workers Union (AWU).",
+        "source": {
+          "register": "Queensland Heritage Register",
+          "record_id": "602242",
+          "entry": "Barclay's Battery",
+          "url": "https://apps.des.qld.gov.au/heritage-register/detail/?id=602242",
+          "sentence": 26
+        },
+        "status": "recorded (one register entry)",
+        "source_snapshot": {
+          "file": "data/heritage-history.json",
+          "extracted_at": "2026-11-23",
+          "from": "https://data.des.qld.gov.au/__data/assets/xml_file/0024/404970/heritage-register-2025.xml"
+        }
+      },
+      "attestation": {
+        "algorithm": "ed25519",
+        "sha256": "154defdbee13cc98c5b65d14fcc6d6e9d960b48beaf05d54d14fbdfe0c0b8732",
+        "signature": "DqPR0kGYJzjGRQYVc4hhJDoafmia5SNB21QDSyXFJAfnL7/PeHAwhkSTBMnDtDgMo6otQJUPzo0YKM3BnA+vAg==",
+        "public_key": "MCowBQYDK2VwAyEA3Hx7R/RFow5HcbXTPXlbw0gS4eX7xliuos4D9uyQa5I="
+      }
+    }
+  ]
+}

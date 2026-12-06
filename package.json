@@ -1,0 +1,14 @@
+{
+  "name": "takar-gold-rush",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "license": "MIT",
+  "description": "Takar gold-rush: split out of https://github.com/PugarHuda/takar",
+  "scripts": {
+    "test": "node lib/dossier.test.mjs"
+  },
+  "dependencies": {
+    "ethers": "^6.13.0"
+  }
+}
